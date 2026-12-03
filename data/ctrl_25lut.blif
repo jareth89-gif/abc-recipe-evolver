@@ -1,0 +1,175 @@
+.model ctrl_sat
+.inputs opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] op_ext[0] op_ext[1]
+.outputs sel_reg_dst[0] sel_reg_dst[1] sel_alu_opB[0] sel_alu_opB[1] alu_op[0] alu_op[1] alu_op[2] alu_op_ext[0] alu_op_ext[1] alu_op_ext[2] alu_op_ext[3] halt reg_write sel_pc_opA sel_pc_opB beqz bnez bgez bltz jump Cin invA invB sign mem_write sel_wb
+.names sign
+1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] sel_reg_dst[0]
+01100 1
+11100 1
+10011 1
+01011 1
+11011 1
+00111 1
+10111 1
+01111 1
+11111 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] sel_reg_dst[1]
+01100 1
+11100 1
+01001 1
+11001 1
+00011 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] sel_alu_opB[0]
+01010 1
+11010 1
+01001 1
+00011 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] sel_alu_opB[1]
+00010 1
+10010 1
+00001 1
+10001 1
+01001 1
+11001 1
+00101 1
+10101 1
+01101 1
+11101 1
+00011 1
+.names opcode[1] opcode[2] opcode[3] opcode[4] op_ext[1] alu_op[1]
+10100 1
+11010 1
+10101 1
+11011 1
+10111 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] alu_op[2]
+00010 1
+10010 1
+01010 1
+11010 1
+00001 1
+10001 1
+01001 1
+11001 1
+11011 1
+00111 1
+10111 1
+01111 1
+11111 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] alu_op_ext[0]
+01100 1
+11100 1
+00011 1
+10111 1
+11111 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] alu_op_ext[1]
+01100 1
+11100 1
+01001 1
+01111 1
+11111 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] alu_op_ext[2]
+01100 1
+11100 1
+01001 1
+00011 1
+10011 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] alu_op_ext[3]
+00010 1
+10010 1
+01010 1
+11010 1
+00001 1
+10001 1
+11001 1
+00101 1
+10101 1
+01101 1
+11101 1
+01011 1
+11011 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] halt
+00000 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] reg_write
+01100 1
+11100 1
+00010 1
+10010 1
+01010 1
+11010 1
+10001 1
+01001 1
+11001 1
+00101 1
+10101 1
+01101 1
+11101 1
+00011 1
+10011 1
+01011 1
+11011 1
+00111 1
+10111 1
+01111 1
+11111 1
+.names opcode[0] opcode[2] opcode[3] opcode[4] sel_pc_opA
+1100 1
+.names opcode[0] opcode[2] opcode[3] opcode[4] sel_pc_opB
+0100 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] beqz
+00110 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] bnez
+10110 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] bgez
+11110 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] bltz
+01110 1
+.names opcode[2] opcode[3] opcode[4] jump
+100 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] op_ext[0] Cin
+100100 1
+110100 1
+001110 1
+101110 1
+011110 1
+100101 1
+110101 1
+110111 1
+001111 1
+101111 1
+011111 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] mem_write
+00001 1
+11001 1
+.names opcode[0] opcode[1] opcode[2] opcode[3] opcode[4] sel_wb
+10001 1
+.names opcode[0] opcode[2] op_ext[0] sel_reg_dst[0] sel_alu_opB[1] alu_op[1] alu_op[0]
+001100 1
+110010 1
+111010 1
+100001 1
+110001 1
+101001 1
+011001 1
+001101 1
+101101 1
+011101 1
+111101 1
+110011 1
+111011 1
+100111 1
+110111 1
+.names opcode[0] sel_alu_opB[1] alu_op_ext[0] Cin alu_op[0] invB
+00010 1
+10110 1
+10001 1
+00101 1
+01101 1
+10011 1
+01011 1
+01111 1
+11111 1
+.names opcode[1] opcode[2] Cin invB invA
+0010 1
+1010 1
+.end
