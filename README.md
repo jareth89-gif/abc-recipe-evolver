@@ -56,6 +56,20 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 
 `abc_evolve` clearly won only on `dec`, and lost badly on `arbiter`, where a long uninterrupted `&deepsyn` run found a much smaller cover. With these five, 19 of 20 circuits are verified; `hyp` remains unverified.
 
+### AWS EC2 Rerun (5 / 20, 8 workers, c7i.2xlarge)
+
+The same five circuits were rerun on a dedicated 8-vCPU on-demand cloud instance (Ubuntu, Berkeley ABC built from current `master`), 150 s budget, **8 workers** for `&deepsyn` and `abc_evolve`. Still not comparable to the 12-worker table. All 15 results passed `cec -n` = `EQUIV`. Raw data: [`data/ec2_8worker_150s_results.json`](data/ec2_8worker_150s_results.json).
+
+| Circuit | `resyn2` | 8x `&deepsyn` | 8x `abc_evolve` | Winner |
+|---|---:|---:|---:|---|
+| `arbiter` | 2,594 | **983** | 2,590 | `&deepsyn` |
+| `bar` | 512 | 512 | 512 | tie |
+| `ctrl` | 27 | 26 | 26 | tie (evolve/deepsyn) |
+| `dec` | 287 | 287 | **264** | `abc_evolve` |
+| `voter` | 1,908 | **1,735** | 1,817 | `&deepsyn` |
+
+The CI and EC2 reruns agree on `dec` (`abc_evolve` wins), `arbiter` (`&deepsyn` wins by a wide margin) and `bar`/`ctrl` (ties). On `voter` the two machines gave different winners (tie on CI, `&deepsyn` on EC2), so that circuit is within run-to-run noise.
+
 ---
 
 ## Key Engineering Findings
