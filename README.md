@@ -1,4 +1,4 @@
-# abc-recipe-evolver
+﻿# abc-recipe-evolver
 
 [![CI](https://github.com/jareth89-gif/abc-recipe-evolver/actions/workflows/ci.yml/badge.svg)](https://github.com/jareth89-gif/abc-recipe-evolver/actions/workflows/ci.yml)
 
@@ -23,7 +23,7 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 
 ![abc_evolve vs 12x &deepsyn 6-LUT reduction across 14 verified EPFL circuits](assets/benchmark_150s.svg)
 
-| Circuit | `resyn2` (1×) | `&deepsyn` (12×) | **`abc_evolve` (12×)** | `evolve` vs `&deepsyn` | Published 2026 | `cec -n` |
+| Circuit | `resyn2` (1Ã—) | `&deepsyn` (12Ã—) | **`abc_evolve` (12Ã—)** | `evolve` vs `&deepsyn` | Published 2026 | `cec -n` |
 |---|---:|---:|---:|---:|---:|:---:|
 | `sqrt` | 5,113 | 3,878 | **3,049** | **-21.4%** | 2,958 | `EQUIV` |
 | `multiplier` | 5,688 | 5,683 | **4,580** | **-19.4%** | 4,282 | `EQUIV` |
@@ -42,7 +42,19 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 
 **Unverified / Timed Out (1 / 20):** `hyp` (214k ANDs) produced 47,389 LUTs under `resyn2`, but `cec -n` timed out at 300 s (`UNKNOWN`), and neither `&deepsyn` nor `abc_evolve` completed a verified candidate within 150 s. It is excluded from the 14 verified circuits above.
 
-**Incomplete (5 / 20):** `arbiter` (`resyn2`: 2,594), `bar` (`resyn2`: 512, `&deepsyn`: 512), `voter` (`resyn2`: 1,908, `&deepsyn`: 1,735), `ctrl`, and `dec` were interrupted when the RunPod Linux instances went offline before the final queue finished. Raw data is stored in [`data/runpod_150s_results.json`](data/runpod_150s_results.json).
+### GitHub Actions CI Runs (5 / 20, 4 workers, shared free Linux runner)
+
+`arbiter`, `bar`, `ctrl`, `dec`, and `voter` were run later via [`bench-remaining.yml`](.github/workflows/bench-remaining.yml) on a free GitHub `ubuntu-latest` runner with **4 workers** (not 12) for `&deepsyn` and `abc_evolve`, and the same 150 s budget. These rows are **not comparable** to the 12-worker table above. Every row below passed `cec -n` = `EQUIV` (and name-matched `cec` = `EQUIV`). Raw data: [`data/github_ci_150s_results.json`](data/github_ci_150s_results.json).
+
+| Circuit | `resyn2` | 4x `&deepsyn` | 4x `abc_evolve` | Winner |
+|---|---:|---:|---:|---|
+| `arbiter` | 2,594 | **1,126** | 2,588 | `&deepsyn` (evolve ~= resyn2) |
+| `bar` | 512 | 512 | 512 | tie |
+| `ctrl` | 27 | 26 | 26 | tie (evolve/deepsyn) |
+| `dec` | 287 | 287 | **264** | `abc_evolve` (hand-built [`dec/`](dec/) netlist: 263) |
+| `voter` | 1,908 | 1,817 | 1,817 | tie (evolve/deepsyn) |
+
+`abc_evolve` clearly won only on `dec`, and lost badly on `arbiter`, where a long uninterrupted `&deepsyn` run found a much smaller cover. With these five, 19 of 20 circuits are verified; `hyp` remains unverified.
 
 ---
 
@@ -50,7 +62,7 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 
 1. **Recipe evolution beats multi-seed `&deepsyn` on 12 of 14 verified circuits** under an identical 150 s / 12-worker budget, especially on arithmetic circuits (`sqrt` -21.4%, `multiplier` -19.4%, `adder` -18.6%, `square` -17.3%, `log2` -14.9%, `sin` -13.8%, `div` -11.3%). Combining LUT-space round-trips (`if -a -K 6; mfs2; lutpack; strash`) and SAT-based remapping (`&satlut`) with short `&deepsyn` passes finds smaller 6-LUT covers than running `&deepsyn` alone followed by a single final map.
 2. **Long uninterrupted `&deepsyn` dominates on `mem_ctrl`.** Because `abc_evolve` caps individual `&deepsyn` genes at 15 s, it scored 7,126 LUTs on `mem_ctrl` while 12-worker `&deepsyn` (135 s per run) reached 3,379 LUTs. In a separate **1-hour AIG AND-count baseline** on `mem_ctrl` (original 46,836 ANDs), a single-process stock `&deepsyn -T 3600 -S 1` run reached **6,995 ANDs** (lev 46, `cec` equivalent in 9.63 s), beating our earlier multi-pod evolutionary braid's **7,244 ANDs** by 249 ANDs.
-3. **ABC `&get`/`&put` I/O name-dropping pitfall.** Running `&deepsyn` via `&get; &deepsyn ...; &put` strips original primary I/O names and replaces them with `pi00`/`po00`. Default name-matched `abc cec` then aborts with a false mismatch (`Primary input #0 is different`) without checking the logic—which silently discarded ~11% of valid candidates during early `router` runs. Using `cec -n` (positional matching) during search and restoring original I/O names before a final name-matched `cec` eliminated the false failures (0 `cec` failures across 7,595 subsequent `router` candidates, reaching 25 LUT-6 on whole `router`).
+3. **ABC `&get`/`&put` I/O name-dropping pitfall.** Running `&deepsyn` via `&get; &deepsyn ...; &put` strips original primary I/O names and replaces them with `pi00`/`po00`. Default name-matched `abc cec` then aborts with a false mismatch (`Primary input #0 is different`) without checking the logicâ€”which silently discarded ~11% of valid candidates during early `router` runs. Using `cec -n` (positional matching) during search and restoring original I/O names before a final name-matched `cec` eliminated the false failures (0 `cec` failures across 7,595 subsequent `router` candidates, reaching 25 LUT-6 on whole `router`).
 4. **Hand-built 263-LUT `dec` construction.** See [`dec/README.md`](dec/README.md) for a closed-form 263-LUT6 netlist (1 LUT below the 2026 published 264, exhaustively verified on all 256 input patterns in Python and by ABC `cec`), along with why it is not a record claim (open PR #42 at 258 LUTs is proven optimal).
 
 ---

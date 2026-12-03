@@ -1,0 +1,411 @@
+﻿[
+    {
+        "circuit":  "arbiter",
+        "method":  "deepsyn",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  1126,
+        "unary":  0,
+        "levels":  13,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "runs":  4,
+                     "wall_s":  139.9,
+                     "all_luts":  [
+                                      1126,
+                                      1149,
+                                      1193,
+                                      1294
+                                  ]
+                 },
+        "published_2026":  259
+    },
+    {
+        "circuit":  "arbiter",
+        "method":  "evolve",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  2588,
+        "unary":  0,
+        "levels":  19,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "candidates":  16,
+                     "improving":  4,
+                     "proved":  4,
+                     "rejected":  0,
+                     "unknown":  0,
+                     "wall_s":  150.0,
+                     "history":  [
+                                     [
+                                         7.0,
+                                         2592
+                                     ],
+                                     [
+                                         16.6,
+                                         2591
+                                     ],
+                                     [
+                                         48.2,
+                                         2590
+                                     ],
+                                     [
+                                         101.6,
+                                         2588
+                                     ]
+                                 ]
+                 },
+        "published_2026":  259
+    },
+    {
+        "circuit":  "arbiter",
+        "method":  "resyn2",
+        "budget_s":  150,
+        "workers":  1,
+        "luts":  2594,
+        "unary":  0,
+        "levels":  19,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "passes":  0,
+                     "wall_s":  1.5
+                 },
+        "published_2026":  259
+    },
+    {
+        "circuit":  "bar",
+        "method":  "deepsyn",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  512,
+        "unary":  0,
+        "levels":  4,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "runs":  4,
+                     "wall_s":  135.9,
+                     "all_luts":  [
+                                      512,
+                                      512,
+                                      512,
+                                      512
+                                  ]
+                 },
+        "published_2026":  512
+    },
+    {
+        "circuit":  "bar",
+        "method":  "evolve",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  512,
+        "unary":  0,
+        "levels":  4,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "candidates":  235,
+                     "improving":  2,
+                     "proved":  2,
+                     "rejected":  0,
+                     "unknown":  0,
+                     "wall_s":  150.0,
+                     "history":  [
+                                     [
+                                         1.3,
+                                         584
+                                     ],
+                                     [
+                                         2.0,
+                                         512
+                                     ]
+                                 ]
+                 },
+        "published_2026":  512
+    },
+    {
+        "circuit":  "bar",
+        "method":  "resyn2",
+        "budget_s":  150,
+        "workers":  1,
+        "luts":  512,
+        "unary":  0,
+        "levels":  4,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "passes":  1,
+                     "wall_s":  0.4
+                 },
+        "published_2026":  512
+    },
+    {
+        "circuit":  "ctrl",
+        "method":  "deepsyn",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  26,
+        "unary":  0,
+        "levels":  3,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "runs":  4,
+                     "wall_s":  135.1,
+                     "all_luts":  [
+                                      26,
+                                      26,
+                                      26,
+                                      27
+                                  ]
+                 },
+        "published_2026":  25
+    },
+    {
+        "circuit":  "ctrl",
+        "method":  "evolve",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  26,
+        "unary":  0,
+        "levels":  2,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "candidates":  379,
+                     "improving":  4,
+                     "proved":  4,
+                     "rejected":  0,
+                     "unknown":  0,
+                     "wall_s":  150.0,
+                     "history":  [
+                                     [
+                                         0.3,
+                                         28
+                                     ],
+                                     [
+                                         0.5,
+                                         27
+                                     ],
+                                     [
+                                         5.1,
+                                         26
+                                     ],
+                                     [
+                                         62.1,
+                                         26
+                                     ]
+                                 ]
+                 },
+        "published_2026":  25
+    },
+    {
+        "circuit":  "ctrl",
+        "method":  "resyn2",
+        "budget_s":  150,
+        "workers":  1,
+        "luts":  27,
+        "unary":  0,
+        "levels":  2,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "passes":  4,
+                     "wall_s":  0.5
+                 },
+        "published_2026":  25
+    },
+    {
+        "circuit":  "dec",
+        "method":  "deepsyn",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  287,
+        "unary":  0,
+        "levels":  2,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "runs":  4,
+                     "wall_s":  135.2,
+                     "all_luts":  [
+                                      287,
+                                      287,
+                                      287,
+                                      287
+                                  ]
+                 },
+        "published_2026":  264
+    },
+    {
+        "circuit":  "dec",
+        "method":  "evolve",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  264,
+        "unary":  0,
+        "levels":  2,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "candidates":  435,
+                     "improving":  5,
+                     "proved":  5,
+                     "rejected":  0,
+                     "unknown":  0,
+                     "wall_s":  150.0,
+                     "history":  [
+                                     [
+                                         0.2,
+                                         287
+                                     ],
+                                     [
+                                         0.6,
+                                         272
+                                     ],
+                                     [
+                                         59.7,
+                                         270
+                                     ],
+                                     [
+                                         83.4,
+                                         267
+                                     ],
+                                     [
+                                         113.1,
+                                         264
+                                     ]
+                                 ]
+                 },
+        "published_2026":  264
+    },
+    {
+        "circuit":  "dec",
+        "method":  "resyn2",
+        "budget_s":  150,
+        "workers":  1,
+        "luts":  287,
+        "unary":  0,
+        "levels":  2,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "passes":  0,
+                     "wall_s":  0.2
+                 },
+        "published_2026":  264
+    },
+    {
+        "circuit":  "voter",
+        "method":  "deepsyn",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  1817,
+        "unary":  0,
+        "levels":  18,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "runs":  4,
+                     "wall_s":  139.1,
+                     "all_luts":  [
+                                      1817,
+                                      1835,
+                                      1838,
+                                      1856
+                                  ]
+                 },
+        "published_2026":  1145
+    },
+    {
+        "circuit":  "voter",
+        "method":  "evolve",
+        "budget_s":  150,
+        "workers":  4,
+        "luts":  1817,
+        "unary":  0,
+        "levels":  20,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "candidates":  2,
+                     "improving":  1,
+                     "proved":  1,
+                     "rejected":  0,
+                     "unknown":  0,
+                     "wall_s":  150.0,
+                     "history":  [
+                                     [
+                                         10.7,
+                                         1817
+                                     ]
+                                 ]
+                 },
+        "published_2026":  1145
+    },
+    {
+        "circuit":  "voter",
+        "method":  "resyn2",
+        "budget_s":  150,
+        "workers":  1,
+        "luts":  1908,
+        "unary":  0,
+        "levels":  19,
+        "verification":  {
+                             "status":  "ok",
+                             "cec_n":  "EQUIV",
+                             "cec_by_name":  "EQUIV"
+                         },
+        "info":  {
+                     "passes":  3,
+                     "wall_s":  3.7
+                 },
+        "published_2026":  1145
+    }
+]
