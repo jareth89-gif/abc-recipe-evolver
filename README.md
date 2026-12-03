@@ -17,7 +17,7 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 
 **Metric:** real 6-LUT count (`.names` nodes with $\ge 1$ fan-in; constant-0/1 output drivers are excluded). Every non-timeout entry below passed ABC `cec -n` (`Networks are equivalent`).
 
-### Completed Circuits (15 / 20)
+### Verified Circuits (14 / 20)
 
 | Circuit | `resyn2` (1×) | `&deepsyn` (12×) | **`abc_evolve` (12×)** | `evolve` vs `&deepsyn` | Published 2026 | `cec -n` |
 |---|---:|---:|---:|---:|---:|:---:|
@@ -35,9 +35,8 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 | `i2c` | 277 | 223 | **213** | **-4.5%** | 173 | `EQUIV` |
 | `int2float` | 43 | **28** | 29 | +3.6% | 17 | `EQUIV` |
 | `mem_ctrl` | 10,170 | **3,379** | 7,126 | +110.9% | 1,669 | `EQUIV` |
-| `hyp` | 47,389* | — | — | — | 36,451 | `UNKNOWN` |
 
-*\*`hyp` is the largest arithmetic circuit (214k ANDs); `resyn2` `cec` timed out at 300 s (`UNKNOWN`), and neither `&deepsyn` nor `abc_evolve` completed a verified candidate within 150 s.*
+**Unverified / Timed Out (1 / 20):** `hyp` (214k ANDs) produced 47,389 LUTs under `resyn2`, but `cec -n` timed out at 300 s (`UNKNOWN`), and neither `&deepsyn` nor `abc_evolve` completed a verified candidate within 150 s. It is excluded from the 14 verified circuits above.
 
 **Incomplete (5 / 20):** `arbiter` (`resyn2`: 2,594), `bar` (`resyn2`: 512, `&deepsyn`: 512), `voter` (`resyn2`: 1,908, `&deepsyn`: 1,735), `ctrl`, and `dec` were interrupted when the RunPod Linux instances went offline before the final queue finished. Raw data is stored in [`data/runpod_150s_results.json`](data/runpod_150s_results.json).
 
@@ -84,5 +83,6 @@ python dec/dec_lut6.py circuits/dec.aig dec/dec_lut6_263.blif
 ## Limitations & Caveats
 
 - **Verification engine:** All `bench.py` and `abc_evolve.py` equivalence proofs use Berkeley ABC's own `cec` engine (`cec -n` + name-restored `cec`). Only `dec` has an independent exhaustive checker.
+- **CPU sharing & cluster conditions:** The 150 s equal-budget benchmark ran after the `router` and 1-hour `&deepsyn` jobs had finished, so pods were dedicated to `bench.py`; however, Pod 3 (27.2 vCPU cgroup) ran two 12-worker queues concurrently (`q3` and `q4`, 24 workers total), and the earlier 1-hour `mem_ctrl` `&deepsyn` baseline shared CPU with the live braid for its first ~17 minutes before the braid worker on Pod 2 was stopped.
 - **No GPU acceleration:** ABC runs strictly on CPU.
 - **Not competitive with exact SAT synthesis:** The 2027 EPFL open-PR frontier uses exact SAT synthesis of subcircuits and custom formal proof checkers (e.g., `mem_ctrl` 1,587 LUTs, `dec` 258 LUTs). Heuristic ABC recipe search closes a large fraction of the gap from stock ABC scripts, not the gap to exact synthesis.
