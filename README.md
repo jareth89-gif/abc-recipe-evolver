@@ -1,5 +1,7 @@
 # abc-recipe-evolver
 
+[![CI](https://github.com/jareth89-gif/abc-recipe-evolver/actions/workflows/ci.yml/badge.svg)](https://github.com/jareth89-gif/abc-recipe-evolver/actions/workflows/ci.yml)
+
 An evolutionary search tool over [Berkeley ABC](https://github.com/berkeley-abc/abc) synthesis recipes that minimizes 6-input LUT count (`LUT-6`) on combinational circuits, with combinational equivalence checking (`cec`) on every reported result.
 
 Includes:
@@ -18,6 +20,8 @@ Each circuit was run from the official AIGER file at pinned commit `82d8cc691041
 **Metric:** real 6-LUT count (`.names` nodes with $\ge 1$ fan-in; constant-0/1 output drivers are excluded). Every non-timeout entry below passed ABC `cec -n` (`Networks are equivalent`).
 
 ### Verified Circuits (14 / 20)
+
+![abc_evolve vs 12x &deepsyn 6-LUT reduction across 14 verified EPFL circuits](assets/benchmark_150s.svg)
 
 | Circuit | `resyn2` (1×) | `&deepsyn` (12×) | **`abc_evolve` (12×)** | `evolve` vs `&deepsyn` | Published 2026 | `cec -n` |
 |---|---:|---:|---:|---:|---:|:---:|

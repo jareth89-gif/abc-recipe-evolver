@@ -1,0 +1,59 @@
+name: Benchmark Remaining EPFL Circuits
+
+on:
+  workflow_dispatch:
+    inputs:
+      circuits:
+        description: "Space-separated EPFL circuits to benchmark"
+        default: "arbiter bar ctrl dec voter"
+      budget:
+        description: "Wall-clock budget in seconds per method per circuit"
+        default: "150"
+      workers:
+        description: "Parallel CPU workers"
+        default: "4"
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache Berkeley ABC binary
+        id: cache-abc
+        uses: actions/cache@v4
+        with:
+          path: ~/abc-bin
+          key: abc-linux-v1
+
+      - name: Build Berkeley ABC (on cache miss)
+        if: steps.cache-abc.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq build-essential libreadline-dev
+          git clone --depth 1 https://github.com/berkeley-abc/abc.git /tmp/abc
+          make -C /tmp/abc -j"$(nproc)" abc
+          mkdir -p ~/abc-bin
+          cp /tmp/abc/abc ~/abc-bin/abc
+
+      - name: Fetch pinned EPFL circuits
+        run: python fetch_circuits.py circuits
+
+      - name: Run equal-budget benchmark
+        run: |
+          ABC_BIN=~/abc-bin/abc python bench.py \
+            --circuits ${{ inputs.circuits }} \
+            --aigs circuits \
+            --results results_ci \
+            --budget ${{ inputs.budget }} \
+            --workers ${{ inputs.workers }}
+
+      - name: Upload verified JSON + BLIF artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: epfl-bench-results
+          path: results_ci/

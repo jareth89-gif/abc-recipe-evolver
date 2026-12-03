@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache Berkeley ABC binary
+        id: cache-abc
+        uses: actions/cache@v4
+        with:
+          path: ~/abc-bin
+          key: abc-linux-v1
+
+      - name: Build Berkeley ABC (on cache miss)
+        if: steps.cache-abc.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq build-essential libreadline-dev
+          git clone --depth 1 https://github.com/berkeley-abc/abc.git /tmp/abc
+          make -C /tmp/abc -j"$(nproc)" abc
+          mkdir -p ~/abc-bin
+          cp /tmp/abc/abc ~/abc-bin/abc
+
+      - name: Fetch pinned EPFL circuits
+        run: python fetch_circuits.py circuits
+
+      - name: Exhaustive + ABC cec verification of 263-LUT dec construction
+        run: |
+          python dec/dec_lut6.py circuits/dec.aig /tmp/dec_263.blif
+          ~/abc-bin/abc -c "read /tmp/dec_263.blif; print_stats; cec circuits/dec.aig /tmp/dec_263.blif" | grep "Networks are equivalent"
+
+      - name: Smoke-test abc_evolve.py and bench.py on ctrl
+        run: |
+          ABC_BIN=~/abc-bin/abc python abc_evolve.py --input circuits/ctrl.aig --work /tmp/w_ctrl --out /tmp/ctrl_best.blif --seconds 15 --workers 2
+          ABC_BIN=~/abc-bin/abc python bench.py --circuits ctrl --aigs circuits --results /tmp/res_ctrl --budget 15 --workers 2

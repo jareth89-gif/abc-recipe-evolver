@@ -2,5 +2,6 @@ __pycache__/
 *.pyc
 circuits/
 results/
+local_runs/
 work_*/
 abc.history

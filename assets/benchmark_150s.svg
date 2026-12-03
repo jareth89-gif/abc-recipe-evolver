@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 498" width="820" height="498">
+<style>
+  .bg { fill: #0d1117; }
+  .title { fill: #e6edf3; font: 600 14.5px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .sub { fill: #8b949e; font: 11px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .lbl { fill: #c9d1d9; font: 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .val { fill: #e6edf3; font: 600 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .grid { stroke: #30363d; stroke-width: 1; stroke-dasharray: 3,3; }
+  .axis { stroke: #8b949e; stroke-width: 1.5; }
+</style>
+<rect class="bg" width="820" height="498" rx="8"/>
+<text class="title" x="20" y="28">abc_evolve vs 12x &amp;deepsyn — 6-LUT Reduction (150s equal budget, 14 verified circuits)</text>
+<text class="sub" x="20" y="46">Green = abc_evolve uses fewer 6-LUTs than 12x &amp;deepsyn | Amber = &amp;deepsyn wins | All rows cec -n EQUIV</text>
+<line class="grid" x1="167.7" y1="58" x2="167.7" y2="460"/>
+<text class="sub" x="167.7" y="476" text-anchor="middle">-100%</text>
+<line class="grid" x1="272.1" y1="58" x2="272.1" y2="460"/>
+<text class="sub" x="272.1" y="476" text-anchor="middle">-75%</text>
+<line class="grid" x1="376.6" y1="58" x2="376.6" y2="460"/>
+<text class="sub" x="376.6" y="476" text-anchor="middle">-50%</text>
+<line class="grid" x1="481.1" y1="58" x2="481.1" y2="460"/>
+<text class="sub" x="481.1" y="476" text-anchor="middle">-25%</text>
+<line class="axis" x1="585.5" y1="58" x2="585.5" y2="460"/>
+<text class="sub" x="585.5" y="476" text-anchor="middle">0%</text>
+<line class="grid" x1="627.3" y1="58" x2="627.3" y2="460"/>
+<text class="sub" x="627.3" y="476" text-anchor="middle">+10%</text>
+<line class="grid" x1="669.1" y1="58" x2="669.1" y2="460"/>
+<text class="sub" x="669.1" y="476" text-anchor="middle">+20%</text>
+<text class="lbl" x="95" y="82" text-anchor="end">sqrt</text>
+<rect x="585.5" y="69" width="89.3" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="680.9" y="82" text-anchor="start">+21.4% (3049 vs 3878)</text>
+<text class="lbl" x="95" y="110" text-anchor="end">multiplier</text>
+<rect x="585.5" y="97" width="81.1" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="672.6" y="110" text-anchor="start">+19.4% (4580 vs 5683)</text>
+<text class="lbl" x="95" y="138" text-anchor="end">adder</text>
+<rect x="585.5" y="125" width="77.9" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="669.4" y="138" text-anchor="start">+18.6% (192 vs 236)</text>
+<text class="lbl" x="95" y="166" text-anchor="end">square</text>
+<rect x="585.5" y="153" width="72.2" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="663.7" y="166" text-anchor="start">+17.3% (3223 vs 3896)</text>
+<text class="lbl" x="95" y="194" text-anchor="end">log2</text>
+<rect x="585.5" y="181" width="62.1" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="653.7" y="194" text-anchor="start">+14.9% (6400 vs 7518)</text>
+<text class="lbl" x="95" y="222" text-anchor="end">sin</text>
+<rect x="585.5" y="209" width="57.7" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="649.3" y="222" text-anchor="start">+13.8% (1229 vs 1426)</text>
+<text class="lbl" x="95" y="250" text-anchor="end">router</text>
+<rect x="585.5" y="237" width="53.9" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="645.5" y="250" text-anchor="start">+12.9% (27 vs 31)</text>
+<text class="lbl" x="95" y="278" text-anchor="end">div</text>
+<rect x="585.5" y="265" width="47.0" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="638.6" y="278" text-anchor="start">+11.3% (3602 vs 4059)</text>
+<text class="lbl" x="95" y="306" text-anchor="end">cavlc</text>
+<rect x="585.5" y="293" width="39.8" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="631.3" y="306" text-anchor="start">+9.5% (95 vs 105)</text>
+<text class="lbl" x="95" y="334" text-anchor="end">max</text>
+<rect x="585.5" y="321" width="25.7" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="617.2" y="334" text-anchor="start">+6.1% (565 vs 602)</text>
+<text class="lbl" x="95" y="362" text-anchor="end">priority</text>
+<rect x="585.5" y="349" width="24.6" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="616.1" y="362" text-anchor="start">+5.9% (112 vs 119)</text>
+<text class="lbl" x="95" y="390" text-anchor="end">i2c</text>
+<rect x="585.5" y="377" width="18.7" height="18" rx="3" fill="#2ea043"/>
+<text class="val" x="610.3" y="390" text-anchor="start">+4.5% (213 vs 223)</text>
+<text class="lbl" x="95" y="418" text-anchor="end">int2float</text>
+<rect x="570.6" y="405" width="14.9" height="18" rx="3" fill="#d29922"/>
+<text class="val" x="564.6" y="418" text-anchor="end">-3.6% (29 vs 28)</text>
+<text class="lbl" x="95" y="446" text-anchor="end">mem_ctrl</text>
+<rect x="122.2" y="433" width="463.4" height="18" rx="3" fill="#d29922"/>
+<text class="val" x="128.2" y="446" text-anchor="start">-110.9% (7126 vs 3379)</text>
+</svg>
