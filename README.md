@@ -70,9 +70,9 @@ The same five circuits were rerun on a dedicated 8-vCPU on-demand cloud instance
 
 The CI and EC2 reruns agree on `dec` (`abc_evolve` wins), `arbiter` (`&deepsyn` wins by a wide margin) and `bar`/`ctrl` (ties). On `voter` the two machines gave different winners (tie on CI, `&deepsyn` on EC2), so that circuit is within run-to-run noise.
 
-### `sqrt`: long single-circuit run (in progress)
+### `sqrt`: long single-circuit run (stopped at ~3 h)
 
-A longer `abc_evolve` run on `sqrt` (8 workers on a c7i.2xlarge, 24 h limit, seed 11) is under way. Snapshot after about 1 h: **3,007 LUT-6**, `cec -n` = `EQUIV` against the official AIG (independent check, 69 s). That is 42 fewer than the 150 s result (3,049) and still 49 (1.7%) above the published 2,958, so it is **not a record**. Netlist: [`data/sqrt_3007lut_snapshot.blif`](data/sqrt_3007lut_snapshot.blif). This section will be updated with the final result.
+A longer `abc_evolve` run on `sqrt` (8 workers on a c7i.2xlarge, seed 11) was stopped after ~3 hours once improvement stalled. Final verified best: **3,004 LUT-6**, `cec -n` = `EQUIV` against the official AIG (independent check, 79 s). That is 45 fewer than the 150 s result (3,049) and still 46 (1.6%) above the published 2,958, so it is **not a record**. Netlist: [`data/sqrt_3004lut.blif`](data/sqrt_3004lut.blif) (supersedes the earlier 1 h snapshot [`data/sqrt_3007lut_snapshot.blif`](data/sqrt_3007lut_snapshot.blif)).
 
 ### `ctrl`: exact multi-output search (25 LUTs, provably minimal)
 
