@@ -1,0 +1,34 @@
+{
+  "experiment": "Equal-budget 6-LUT benchmark: resyn2 vs 12x &deepsyn vs 12x abc_evolve",
+  "date": "2026-12-03",
+  "budget_seconds": 150,
+  "workers": 12,
+  "resyn2_workers": 1,
+  "environment": "Linux RunPod pods (13.6-27.2 vCPU cgroup), Berkeley ABC, REFERENCE_MAP = 'if -a -K 6 -C 16 -F 3; lutpack -S 1; mfs2 -a; lutpack -S 1'",
+  "epfl_commit": "82d8cc6910419298e713a46644ed59fd3df53038",
+  "note": "15 of 20 circuits completed before the RunPod pods went offline (~08:55-09:05 CST). The remaining 5 circuits (bar, ctrl, dec, arbiter, voter) are marked incomplete rather than mixed with a different binary.",
+  "completed": [
+    {"circuit": "adder",      "resyn2": 243,   "deepsyn": 236,  "evolve": 192,  "published_2026": 129,   "cec_n": "EQUIV"},
+    {"circuit": "cavlc",      "resyn2": 112,   "deepsyn": 105,  "evolve": 95,   "published_2026": 46,    "cec_n": "EQUIV"},
+    {"circuit": "div",        "resyn2": 8184,  "deepsyn": 4059, "evolve": 3602, "published_2026": 3082,  "cec_n": "EQUIV"},
+    {"circuit": "hyp",        "resyn2": 47389, "deepsyn": null, "evolve": null, "published_2026": 36451, "cec_n": "UNKNOWN (timeout)"},
+    {"circuit": "i2c",        "resyn2": 277,   "deepsyn": 223,  "evolve": 213,  "published_2026": 173,   "cec_n": "EQUIV"},
+    {"circuit": "int2float",  "resyn2": 43,    "deepsyn": 28,   "evolve": 29,   "published_2026": 17,    "cec_n": "EQUIV"},
+    {"circuit": "log2",       "resyn2": 7679,  "deepsyn": 7518, "evolve": 6400, "published_2026": 5986,  "cec_n": "EQUIV"},
+    {"circuit": "max",        "resyn2": 738,   "deepsyn": 602,  "evolve": 565,  "published_2026": 511,   "cec_n": "EQUIV"},
+    {"circuit": "mem_ctrl",   "resyn2": 10170, "deepsyn": 3379, "evolve": 7126, "published_2026": 1669,  "cec_n": "EQUIV"},
+    {"circuit": "multiplier", "resyn2": 5688,  "deepsyn": 5683, "evolve": 4580, "published_2026": 4282,  "cec_n": "EQUIV"},
+    {"circuit": "priority",   "resyn2": 153,   "deepsyn": 119,  "evolve": 112,  "published_2026": 86,    "cec_n": "EQUIV"},
+    {"circuit": "router",     "resyn2": 42,    "deepsyn": 31,   "evolve": 27,   "published_2026": 18,    "cec_n": "EQUIV"},
+    {"circuit": "sin",        "resyn2": 1464,  "deepsyn": 1426, "evolve": 1229, "published_2026": 994,   "cec_n": "EQUIV"},
+    {"circuit": "sqrt",       "resyn2": 5113,  "deepsyn": 3878, "evolve": 3049, "published_2026": 2958,  "cec_n": "EQUIV"},
+    {"circuit": "square",     "resyn2": 3897,  "deepsyn": 3896, "evolve": 3223, "published_2026": 2894,  "cec_n": "EQUIV"}
+  ],
+  "incomplete_pod_stopped": [
+    {"circuit": "arbiter", "resyn2": 2594, "deepsyn": null, "evolve": null, "published_2026": 259},
+    {"circuit": "bar",     "resyn2": 512,  "deepsyn": 512,  "evolve": null, "published_2026": 512},
+    {"circuit": "ctrl",    "resyn2": null, "deepsyn": null, "evolve": null, "published_2026": 25},
+    {"circuit": "dec",     "resyn2": null, "deepsyn": null, "evolve": null, "published_2026": 264},
+    {"circuit": "voter",   "resyn2": 1908, "deepsyn": 1735, "evolve": null, "published_2026": 1145}
+  ]
+}

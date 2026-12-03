@@ -1,0 +1,147 @@
+{
+    "circuits":  {
+                     "adder":  {
+                                   "outputs":  129,
+                                   "inputs":  256,
+                                   "luts":  129,
+                                   "levels":  126,
+                                   "author":  "T. Besson"
+                               },
+                     "bar":  {
+                                 "outputs":  128,
+                                 "inputs":  135,
+                                 "luts":  512,
+                                 "levels":  4,
+                                 "author":  "R. K. Brayton \u0026 A. Mishchenko"
+                             },
+                     "div":  {
+                                 "outputs":  128,
+                                 "inputs":  128,
+                                 "luts":  3082,
+                                 "levels":  1528,
+                                 "author":  "F.-X. Reichl and F. Slivovsky"
+                             },
+                     "hyp":  {
+                                 "outputs":  128,
+                                 "inputs":  256,
+                                 "luts":  36451,
+                                 "levels":  4899,
+                                 "author":  "F.-X. Reichl and F. Slivovsky"
+                             },
+                     "log2":  {
+                                  "outputs":  32,
+                                  "inputs":  32,
+                                  "luts":  5986,
+                                  "levels":  300,
+                                  "author":  "F.-X. Reichl and F. Slivovsky"
+                              },
+                     "max":  {
+                                 "outputs":  130,
+                                 "inputs":  512,
+                                 "luts":  511,
+                                 "levels":  134,
+                                 "author":  "H. Wang and P. Wang"
+                             },
+                     "multiplier":  {
+                                        "outputs":  128,
+                                        "inputs":  128,
+                                        "luts":  4282,
+                                        "levels":  229,
+                                        "author":  "F.-X. Reichl and F. Slivovsky"
+                                    },
+                     "sin":  {
+                                 "outputs":  25,
+                                 "inputs":  24,
+                                 "luts":  994,
+                                 "levels":  115,
+                                 "author":  "F.-X. Reichl and F. Slivovsky"
+                             },
+                     "sqrt":  {
+                                  "outputs":  64,
+                                  "inputs":  128,
+                                  "luts":  2958,
+                                  "levels":  1440,
+                                  "author":  "F.-X. Reichl and F. Slivovsky"
+                              },
+                     "square":  {
+                                    "outputs":  128,
+                                    "inputs":  64,
+                                    "luts":  2894,
+                                    "levels":  192,
+                                    "author":  "F.-X. Reichl and F. Slivovsky"
+                                },
+                     "arbiter":  {
+                                     "outputs":  129,
+                                     "inputs":  256,
+                                     "luts":  259,
+                                     "levels":  93,
+                                     "author":  "A. Tempia Calvino et al."
+                                 },
+                     "ctrl":  {
+                                  "outputs":  26,
+                                  "inputs":  7,
+                                  "luts":  25,
+                                  "levels":  2,
+                                  "author":  "A. Grosnit, C. Feng, X. Li, et al."
+                              },
+                     "cavlc":  {
+                                   "outputs":  11,
+                                   "inputs":  10,
+                                   "luts":  46,
+                                   "levels":  6,
+                                   "author":  "F.-X. Reichl and F. Slivovsky"
+                               },
+                     "dec":  {
+                                 "outputs":  256,
+                                 "inputs":  8,
+                                 "luts":  264,
+                                 "levels":  2,
+                                 "author":  "L. Machado and J. Cortadella"
+                             },
+                     "i2c":  {
+                                 "outputs":  142,
+                                 "inputs":  147,
+                                 "luts":  173,
+                                 "levels":  8,
+                                 "author":  "F.-X. Reichl and F. Slivovsky"
+                             },
+                     "int2float":  {
+                                       "outputs":  7,
+                                       "inputs":  11,
+                                       "luts":  17,
+                                       "levels":  4,
+                                       "author":  "F.-X. Reichl and F. Slivovsky"
+                                   },
+                     "mem_ctrl":  {
+                                      "outputs":  1231,
+                                      "inputs":  1204,
+                                      "luts":  1669,
+                                      "levels":  27,
+                                      "author":  "F.-X. Reichl and F. Slivovsky"
+                                  },
+                     "priority":  {
+                                      "outputs":  8,
+                                      "inputs":  128,
+                                      "luts":  86,
+                                      "levels":  40,
+                                      "author":  "F.-X. Reichl and F. Slivovsky"
+                                  },
+                     "router":  {
+                                    "outputs":  30,
+                                    "inputs":  60,
+                                    "luts":  18,
+                                    "levels":  8,
+                                    "author":  "F.-X. Reichl and F. Slivovsky"
+                                },
+                     "voter":  {
+                                   "outputs":  1,
+                                   "inputs":  1001,
+                                   "luts":  1145,
+                                   "levels":  33,
+                                   "author":  "F.-X. Reichl and F. Slivovsky"
+                               }
+                 },
+    "retrieved":  "2026-12-03",
+    "metric":  "LUT-6 count, 2026 published size table",
+    "source":  "https://github.com/lsils/benchmarks/blob/master/best_results/README.md"
+}

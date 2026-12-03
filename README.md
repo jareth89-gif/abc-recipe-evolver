@@ -1,0 +1,88 @@
+# abc-recipe-evolver
+
+An evolutionary search tool over [Berkeley ABC](https://github.com/berkeley-abc/abc) synthesis recipes that minimizes 6-input LUT count (`LUT-6`) on combinational circuits, with combinational equivalence checking (`cec`) on every reported result.
+
+Includes:
+- **`abc_evolve.py`**: evolutionary recipe search with positional `cec -n` verification and automatic I/O name restoration.
+- **`bench.py`**: equal-budget benchmark harness comparing `abc_evolve` against stock `resyn2` and multi-seed stock `&deepsyn` on the [EPFL Combinational Benchmark Suite](https://github.com/lsils/benchmarks).
+- **`dec/dec_lut6.py`**: a hand-built, exhaustively verified **263-LUT** netlist for EPFL `dec` ([write-up](dec/README.md)).
+
+> **No world-record claims.** None of the results below beat the 2027 EPFL open-PR frontier, which uses exact SAT synthesis and custom formal proofs. This repository is a reproducible engineering benchmark of automated ABC recipe search against stock ABC scripts under equal wall-clock and CPU budgets.
+
+---
+
+## Equal-Budget EPFL Benchmark (150 s, 12 CPU workers)
+
+Each circuit was run from the official AIGER file at pinned commit `82d8cc6910419298e713a46644ed59fd3df53038` of `lsils/benchmarks`. All three methods share the same 150 s wall-clock budget and the same 6-LUT mapping baseline (`if -a -K 6 -C 16 -F 3; lutpack -S 1; mfs2 -a; lutpack -S 1`). `&deepsyn` and `abc_evolve` both use **12 parallel CPU workers**; `resyn2` is deterministic and runs on 1 worker until convergence or budget expiry.
+
+**Metric:** real 6-LUT count (`.names` nodes with $\ge 1$ fan-in; constant-0/1 output drivers are excluded). Every non-timeout entry below passed ABC `cec -n` (`Networks are equivalent`).
+
+### Completed Circuits (15 / 20)
+
+| Circuit | `resyn2` (1×) | `&deepsyn` (12×) | **`abc_evolve` (12×)** | `evolve` vs `&deepsyn` | Published 2026 | `cec -n` |
+|---|---:|---:|---:|---:|---:|:---:|
+| `sqrt` | 5,113 | 3,878 | **3,049** | **-21.4%** | 2,958 | `EQUIV` |
+| `multiplier` | 5,688 | 5,683 | **4,580** | **-19.4%** | 4,282 | `EQUIV` |
+| `adder` | 243 | 236 | **192** | **-18.6%** | 129 | `EQUIV` |
+| `square` | 3,897 | 3,896 | **3,223** | **-17.3%** | 2,894 | `EQUIV` |
+| `log2` | 7,679 | 7,518 | **6,400** | **-14.9%** | 5,986 | `EQUIV` |
+| `sin` | 1,464 | 1,426 | **1,229** | **-13.8%** | 994 | `EQUIV` |
+| `router` | 42 | 31 | **27** | **-12.9%** | 18 | `EQUIV` |
+| `div` | 8,184 | 4,059 | **3,602** | **-11.3%** | 3,082 | `EQUIV` |
+| `cavlc` | 112 | 105 | **95** | **-9.5%** | 46 | `EQUIV` |
+| `max` | 738 | 602 | **565** | **-6.1%** | 511 | `EQUIV` |
+| `priority` | 153 | 119 | **112** | **-5.9%** | 86 | `EQUIV` |
+| `i2c` | 277 | 223 | **213** | **-4.5%** | 173 | `EQUIV` |
+| `int2float` | 43 | **28** | 29 | +3.6% | 17 | `EQUIV` |
+| `mem_ctrl` | 10,170 | **3,379** | 7,126 | +110.9% | 1,669 | `EQUIV` |
+| `hyp` | 47,389* | — | — | — | 36,451 | `UNKNOWN` |
+
+*\*`hyp` is the largest arithmetic circuit (214k ANDs); `resyn2` `cec` timed out at 300 s (`UNKNOWN`), and neither `&deepsyn` nor `abc_evolve` completed a verified candidate within 150 s.*
+
+**Incomplete (5 / 20):** `arbiter` (`resyn2`: 2,594), `bar` (`resyn2`: 512, `&deepsyn`: 512), `voter` (`resyn2`: 1,908, `&deepsyn`: 1,735), `ctrl`, and `dec` were interrupted when the RunPod Linux instances went offline before the final queue finished. Raw data is stored in [`data/runpod_150s_results.json`](data/runpod_150s_results.json).
+
+---
+
+## Key Engineering Findings
+
+1. **Recipe evolution beats multi-seed `&deepsyn` on 12 of 14 verified circuits** under an identical 150 s / 12-worker budget, especially on arithmetic circuits (`sqrt` -21.4%, `multiplier` -19.4%, `adder` -18.6%, `square` -17.3%, `log2` -14.9%, `sin` -13.8%, `div` -11.3%). Combining LUT-space round-trips (`if -a -K 6; mfs2; lutpack; strash`) and SAT-based remapping (`&satlut`) with short `&deepsyn` passes finds smaller 6-LUT covers than running `&deepsyn` alone followed by a single final map.
+2. **Long uninterrupted `&deepsyn` dominates on `mem_ctrl`.** Because `abc_evolve` caps individual `&deepsyn` genes at 15 s, it scored 7,126 LUTs on `mem_ctrl` while 12-worker `&deepsyn` (135 s per run) reached 3,379 LUTs. In a separate **1-hour AIG AND-count baseline** on `mem_ctrl` (original 46,836 ANDs), a single-process stock `&deepsyn -T 3600 -S 1` run reached **6,995 ANDs** (lev 46, `cec` equivalent in 9.63 s), beating our earlier multi-pod evolutionary braid's **7,244 ANDs** by 249 ANDs.
+3. **ABC `&get`/`&put` I/O name-dropping pitfall.** Running `&deepsyn` via `&get; &deepsyn ...; &put` strips original primary I/O names and replaces them with `pi00`/`po00`. Default name-matched `abc cec` then aborts with a false mismatch (`Primary input #0 is different`) without checking the logic—which silently discarded ~11% of valid candidates during early `router` runs. Using `cec -n` (positional matching) during search and restoring original I/O names before a final name-matched `cec` eliminated the false failures (0 `cec` failures across 7,595 subsequent `router` candidates, reaching 25 LUT-6 on whole `router`).
+4. **Hand-built 263-LUT `dec` construction.** See [`dec/README.md`](dec/README.md) for a closed-form 263-LUT6 netlist (1 LUT below the 2026 published 264, exhaustively verified on all 256 input patterns in Python and by ABC `cec`), along with why it is not a record claim (open PR #42 at 258 LUTs is proven optimal).
+
+---
+
+## Reproducing the Benchmark
+
+Requirements: Python 3.10+ and a compiled Berkeley ABC binary (`ABC_BIN`).
+
+```bash
+# 1. Fetch the 20 EPFL benchmark AIGs from the pinned lsils/benchmarks commit
+python fetch_circuits.py circuits
+
+# 2. Run the equal-budget benchmark (e.g. 150s, 12 workers)
+ABC_BIN=/path/to/abc python bench.py \
+  --aigs circuits \
+  --results results \
+  --budget 150 \
+  --workers 12
+
+# 3. Or evolve recipes for a single circuit
+ABC_BIN=/path/to/abc python abc_evolve.py \
+  --input circuits/sqrt.aig \
+  --work work_sqrt \
+  --out sqrt_best.blif \
+  --seconds 150 \
+  --workers 12
+
+# 4. Build and exhaustively verify the 263-LUT dec netlist (no ABC required)
+python dec/dec_lut6.py circuits/dec.aig dec/dec_lut6_263.blif
+```
+
+---
+
+## Limitations & Caveats
+
+- **Verification engine:** All `bench.py` and `abc_evolve.py` equivalence proofs use Berkeley ABC's own `cec` engine (`cec -n` + name-restored `cec`). Only `dec` has an independent exhaustive checker.
+- **No GPU acceleration:** ABC runs strictly on CPU.
+- **Not competitive with exact SAT synthesis:** The 2027 EPFL open-PR frontier uses exact SAT synthesis of subcircuits and custom formal proof checkers (e.g., `mem_ctrl` 1,587 LUTs, `dec` 258 LUTs). Heuristic ABC recipe search closes a large fraction of the gap from stock ABC scripts, not the gap to exact synthesis.
