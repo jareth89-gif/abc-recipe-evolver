@@ -70,6 +70,10 @@ The same five circuits were rerun on a dedicated 8-vCPU on-demand cloud instance
 
 The CI and EC2 reruns agree on `dec` (`abc_evolve` wins), `arbiter` (`&deepsyn` wins by a wide margin) and `bar`/`ctrl` (ties). On `voter` the two machines gave different winners (tie on CI, `&deepsyn` on EC2), so that circuit is within run-to-run noise.
 
+### `sqrt`: long single-circuit run (in progress)
+
+A longer `abc_evolve` run on `sqrt` (8 workers on a c7i.2xlarge, 24 h limit, seed 11) is under way. Snapshot after about 1 h: **3,007 LUT-6**, `cec -n` = `EQUIV` against the official AIG (independent check, 69 s). That is 42 fewer than the 150 s result (3,049) and still 49 (1.7%) above the published 2,958, so it is **not a record**. Netlist: [`data/sqrt_3007lut_snapshot.blif`](data/sqrt_3007lut_snapshot.blif). This section will be updated with the final result.
+
 ### `ctrl`: exact multi-output search (25 LUTs, provably minimal)
 
 `ctrl` has 26 outputs: 1 constant and 25 pairwise-distinct, non-trivial functions (none equals an input or its complement). Each distinct output needs its own LUT, so **25 is a lower bound**. [`ctrl_sat.py`](ctrl_sat.py) (CaDiCaL via `python-sat`) found a 25-LUT netlist in under a second: 22 outputs with 6 or fewer support variables as one LUT each, plus the three 7-variable outputs built from existing outputs with no helper LUTs. ABC `cec -n` against the official AIG: equivalent. Netlist: [`data/ctrl_25lut.blif`](data/ctrl_25lut.blif). This **ties** the published 25 and cannot be beaten, so it is not a record. It improves our own earlier 26 (`abc_evolve`).
