@@ -1,0 +1,57 @@
+{
+  "updated_at": "2026-12-08T13:35:30-06:00",
+  "verified_bests": {
+    "priority": {
+      "lut6": 68,
+      "lev": 12,
+      "edges": 403,
+      "file": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\pr_staging\\benchmarks\\best_results\\size\\priority_size_2027.blif",
+      "commit": "1ef7c8af41c4b7a504cfe5af7b7592e0a9065838",
+      "pr": "https://github.com/lsils/benchmarks/pull/105"
+    },
+    "arbiter": {
+      "lut6": 237,
+      "lev": 35,
+      "file": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr104_arbiter_size_2027.blif"
+    },
+    "voter": {
+      "lut6": 980,
+      "lev": 12,
+      "file": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr45_voter_size_2027.blif"
+    },
+    "max": {
+      "lut6": 510,
+      "lev": 67,
+      "edges": 2681,
+      "file": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr106_max_size_2027.blif"
+    }
+  },
+  "tested_ideas": [
+    {"id": "antigravity_dc_sat_priority_p1", "circuit": "priority", "result": "WIN 69->68 LUT-6 (lev 12, 403E), ABC cec verified, pushed PR #105 1ef7c8a"},
+    {"id": "antigravity_dc_sat_priority_p2", "circuit": "priority", "result": "NO_WIN (543/543 convex cones UNSAT for 68->67; lev<=11 UNSAT on 69->68)"},
+    {"id": "grok_pre_oring_priority", "circuit": "priority", "result": "NO_WIN (73, 84, 105 LUT-6)"},
+    {"id": "grok_shared_6lut_pairs_priority", "circuit": "priority", "result": "TIE 69 / 74 LUT-6"},
+    {"id": "codex_3leaf_mixed_radix_priority", "circuit": "priority", "result": "NO_WIN (73..138 LUT-6)"},
+    {"id": "grok_asymmetric_mux_splits_priority", "circuit": "priority", "result": "NO_WIN (85..128 LUT-6)"},
+    {"id": "quinn_recursion_flattening_priority", "circuit": "priority", "result": "NO_WIN (74, 74, 81 LUT-6)"},
+    {"id": "arbiter_5ring_sweep", "circuit": "arbiter", "result": "TIE 237 LUT-6 (1234E, -19E vs PR #104; 26/26 equivalent)"},
+    {"id": "claude_code_voter_subcircuit_idea8", "circuit": "voter", "result": "NO_WIN (4528 windows, 980 LUT-6; trimmed 12 vacuous edges -> 5868E)"},
+    {"id": "voter_dc_sat_p1", "circuit": "voter", "result": "NO_WIN (53 nodes 0 ODC/SDC, 6 fanout-1 UNSAT, 326 windows 0 hits)"}
+  ],
+  "round1_poll": {
+    "claude_code_task_id": "TASK_CLAUDE-CODE_1796758402304",
+    "quinn_task_id": "TASK_QUINN_1796758402315 (timeout)",
+    "router_status": "HTTP 401 Unauthorized on :49994/delegate",
+    "kept": [
+      {"source": "claude-code + gemini", "circuit": "arbiter", "idea": "PO-output reuse (grant/anyGrant as helpers) + variable-span 4/5/6-in ILP/SAT overlapping cover", "worker_id": "e6e4c0d2-305b-4bee-b04a-9fa9d59e351d"},
+      {"source": "claude-code + gemini", "circuit": "voter", "idea": "Kumm/Zipf ILP-optimal GPC tree ((6;3),(1,5;3),(2,3;3)) + constant offset +11 + LSB slack", "worker_id": "d3faae14-9fd1-4d7d-9563-a7476347ca0c"},
+      {"source": "claude-code + gemini", "circuit": "max", "idea": "Top-of-chain signed comparator + select LUT 8->7 exact DC-SAT (exploiting transitivity SDCs & 5-in chain pins)", "worker_id": "pending_max_worker_id"}
+    ],
+    "dropped": []
+  },
+  "active_workers": [
+    {"id": "fe2b6504-81f0-44c9-aba3-18e9dcbfe164", "circuit": "arbiter", "idea": "DC-SAT collapse (237->236)"},
+    {"id": "e6e4c0d2-305b-4bee-b04a-9fa9d59e351d", "circuit": "arbiter", "idea": "R1 PO-reuse + mixed-span ILP/SAT cover (237->236)"},
+    {"id": "d3faae14-9fd1-4d7d-9563-a7476347ca0c", "circuit": "voter", "idea": "R1 Kumm/Zipf GPC ILP + constant offset (980->979)"}
+  ]
+}

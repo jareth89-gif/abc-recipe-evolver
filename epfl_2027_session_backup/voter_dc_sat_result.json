@@ -1,0 +1,1912 @@
+{
+  "baseline_blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr45_voter_size_2027.blif",
+  "baseline_luts": 980,
+  "trimmed_vacuous_edges": 12,
+  "pruned_edges": 5868,
+  "five_input_nodes": [
+    "v714",
+    "v936",
+    "v854",
+    "v857",
+    "v968",
+    "v939",
+    "v942",
+    "v945",
+    "v971",
+    "v948",
+    "v963",
+    "v974"
+  ],
+  "two_node_groups": [
+    [
+      "v599",
+      "v598"
+    ],
+    [
+      "v715",
+      "v716"
+    ],
+    [
+      "v938",
+      "v937"
+    ],
+    [
+      "v856",
+      "v855"
+    ],
+    [
+      "v859",
+      "v858"
+    ],
+    [
+      "v717",
+      "v718"
+    ],
+    [
+      "v970",
+      "v969"
+    ],
+    [
+      "v941",
+      "v940"
+    ],
+    [
+      "v944",
+      "v943"
+    ],
+    [
+      "v947",
+      "v946"
+    ],
+    [
+      "v861",
+      "v860"
+    ],
+    [
+      "v973",
+      "v972"
+    ],
+    [
+      "v950",
+      "v949"
+    ],
+    [
+      "v964",
+      "v965"
+    ],
+    [
+      "v910",
+      "v911"
+    ],
+    [
+      "v976",
+      "v975"
+    ],
+    [
+      "v953",
+      "v952"
+    ],
+    [
+      "v966",
+      "v967"
+    ],
+    [
+      "v978",
+      "v977"
+    ],
+    [
+      "v979",
+      "v980"
+    ]
+  ],
+  "fanout1_nodes": [
+    "v970",
+    "v973",
+    "v976",
+    "v978",
+    "v979",
+    "v980"
+  ],
+  "phase1_node_profiles": [
+    {
+      "node": "v599",
+      "num_fanins": 6,
+      "fanins": [
+        "v580",
+        "v583",
+        "v586",
+        "v589",
+        "v592",
+        "v595"
+      ],
+      "fanouts": [
+        "v859",
+        "v857",
+        "v858"
+      ],
+      "local_B": 203,
+      "local_T": 80,
+      "local_Z": 22,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v598",
+      "num_fanins": 6,
+      "fanins": [
+        "v580",
+        "v583",
+        "v586",
+        "v589",
+        "v592",
+        "v595"
+      ],
+      "fanouts": [
+        "v717",
+        "v718"
+      ],
+      "local_B": 210,
+      "local_T": 80,
+      "local_Z": 15,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v715",
+      "num_fanins": 6,
+      "fanins": [
+        "v687",
+        "v690",
+        "v693",
+        "v696",
+        "v699",
+        "v3"
+      ],
+      "fanouts": [
+        "v859",
+        "v857",
+        "v858"
+      ],
+      "local_B": 203,
+      "local_T": 80,
+      "local_Z": 22,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v716",
+      "num_fanins": 6,
+      "fanins": [
+        "v687",
+        "v690",
+        "v693",
+        "v696",
+        "v699",
+        "v3"
+      ],
+      "fanouts": [
+        "v905",
+        "v906",
+        "v904"
+      ],
+      "local_B": 221,
+      "local_T": 80,
+      "local_Z": 23,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v714",
+      "num_fanins": 5,
+      "fanins": [
+        "v687",
+        "v690",
+        "v693",
+        "v696",
+        "v699"
+      ],
+      "fanouts": [
+        "v717",
+        "v718"
+      ],
+      "local_B": 204,
+      "local_T": 80,
+      "local_Z": 15,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v938",
+      "num_fanins": 6,
+      "fanins": [
+        "v884",
+        "v912",
+        "v915",
+        "v918",
+        "v921",
+        "v864"
+      ],
+      "fanouts": [
+        "v973",
+        "v971",
+        "v972"
+      ],
+      "local_B": 224,
+      "local_T": 80,
+      "local_Z": 8,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v936",
+      "num_fanins": 5,
+      "fanins": [
+        "v884",
+        "v912",
+        "v915",
+        "v918",
+        "v921"
+      ],
+      "fanouts": [
+        "v947",
+        "v946",
+        "v945"
+      ],
+      "local_B": 172,
+      "local_T": 80,
+      "local_Z": 18,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v937",
+      "num_fanins": 6,
+      "fanins": [
+        "v884",
+        "v912",
+        "v915",
+        "v918",
+        "v921",
+        "v864"
+      ],
+      "fanouts": [
+        "v961",
+        "v960",
+        "v962"
+      ],
+      "local_B": 174,
+      "local_T": 80,
+      "local_Z": 10,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v856",
+      "num_fanins": 6,
+      "fanins": [
+        "v827",
+        "v830",
+        "v833",
+        "v836",
+        "v839",
+        "v602"
+      ],
+      "fanouts": [
+        "v941",
+        "v939",
+        "v940"
+      ],
+      "local_B": 202,
+      "local_T": 80,
+      "local_Z": 24,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v855",
+      "num_fanins": 6,
+      "fanins": [
+        "v827",
+        "v830",
+        "v833",
+        "v836",
+        "v839",
+        "v602"
+      ],
+      "fanouts": [
+        "v908",
+        "v909",
+        "v907"
+      ],
+      "local_B": 221,
+      "local_T": 80,
+      "local_Z": 23,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v854",
+      "num_fanins": 5,
+      "fanins": [
+        "v827",
+        "v830",
+        "v833",
+        "v836",
+        "v839"
+      ],
+      "fanouts": [
+        "v861",
+        "v860"
+      ],
+      "local_B": 200,
+      "local_T": 80,
+      "local_Z": 13,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v859",
+      "num_fanins": 6,
+      "fanins": [
+        "v599",
+        "v709",
+        "v712",
+        "v715",
+        "v842",
+        "v605"
+      ],
+      "fanouts": [
+        "v950",
+        "v948",
+        "v949"
+      ],
+      "local_B": 216,
+      "local_T": 80,
+      "local_Z": 15,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v857",
+      "num_fanins": 5,
+      "fanins": [
+        "v599",
+        "v709",
+        "v712",
+        "v715",
+        "v842"
+      ],
+      "fanouts": [
+        "v861",
+        "v860"
+      ],
+      "local_B": 176,
+      "local_T": 80,
+      "local_Z": 13,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v858",
+      "num_fanins": 6,
+      "fanins": [
+        "v599",
+        "v709",
+        "v712",
+        "v715",
+        "v842",
+        "v605"
+      ],
+      "fanouts": [
+        "v910",
+        "v911"
+      ],
+      "local_B": 178,
+      "local_T": 80,
+      "local_Z": 11,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v717",
+      "num_fanins": 6,
+      "fanins": [
+        "v702",
+        "v705",
+        "v598",
+        "v708",
+        "v711",
+        "v714"
+      ],
+      "fanouts": [
+        "v861",
+        "v860"
+      ],
+      "local_B": 176,
+      "local_T": 80,
+      "local_Z": 13,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v718",
+      "num_fanins": 6,
+      "fanins": [
+        "v702",
+        "v705",
+        "v598",
+        "v708",
+        "v711",
+        "v714"
+      ],
+      "fanouts": [
+        "v910",
+        "v911"
+      ],
+      "local_B": 178,
+      "local_T": 80,
+      "local_Z": 11,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v968",
+      "num_fanins": 5,
+      "fanins": [
+        "v917",
+        "v920",
+        "v923",
+        "v926",
+        "v929"
+      ],
+      "fanouts": [
+        "v976",
+        "v974",
+        "v975"
+      ],
+      "local_B": 176,
+      "local_T": 80,
+      "local_Z": 8,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v970",
+      "num_fanins": 6,
+      "fanins": [
+        "v917",
+        "v920",
+        "v923",
+        "v926",
+        "v929",
+        "v956"
+      ],
+      "fanouts": [
+        "maj"
+      ],
+      "local_B": 270,
+      "local_T": 71,
+      "local_Z": 1,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v969",
+      "num_fanins": 6,
+      "fanins": [
+        "v917",
+        "v920",
+        "v923",
+        "v926",
+        "v929",
+        "v956"
+      ],
+      "fanouts": [
+        "v976",
+        "v975"
+      ],
+      "local_B": 185,
+      "local_T": 80,
+      "local_Z": 5,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v941",
+      "num_fanins": 6,
+      "fanins": [
+        "v844",
+        "v847",
+        "v850",
+        "v853",
+        "v856",
+        "v867"
+      ],
+      "fanouts": [
+        "v973",
+        "v971",
+        "v972"
+      ],
+      "local_B": 260,
+      "local_T": 80,
+      "local_Z": 8,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v939",
+      "num_fanins": 5,
+      "fanins": [
+        "v844",
+        "v847",
+        "v850",
+        "v853",
+        "v856"
+      ],
+      "fanouts": [
+        "v950",
+        "v948",
+        "v949"
+      ],
+      "local_B": 199,
+      "local_T": 80,
+      "local_Z": 15,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v940",
+      "num_fanins": 6,
+      "fanins": [
+        "v844",
+        "v847",
+        "v850",
+        "v853",
+        "v856",
+        "v867"
+      ],
+      "fanouts": [
+        "v964",
+        "v963",
+        "v965"
+      ],
+      "local_B": 174,
+      "local_T": 80,
+      "local_Z": 10,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v944",
+      "num_fanins": 6,
+      "fanins": [
+        "v887",
+        "v890",
+        "v893",
+        "v896",
+        "v899",
+        "v870"
+      ],
+      "fanouts": [
+        "v976",
+        "v974",
+        "v975"
+      ],
+      "local_B": 176,
+      "local_T": 80,
+      "local_Z": 8,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v943",
+      "num_fanins": 6,
+      "fanins": [
+        "v887",
+        "v890",
+        "v893",
+        "v896",
+        "v899",
+        "v870"
+      ],
+      "fanouts": [
+        "v964",
+        "v963",
+        "v965"
+      ],
+      "local_B": 174,
+      "local_T": 80,
+      "local_Z": 10,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v942",
+      "num_fanins": 5,
+      "fanins": [
+        "v887",
+        "v890",
+        "v893",
+        "v896",
+        "v899"
+      ],
+      "fanouts": [
+        "v953",
+        "v952"
+      ],
+      "local_B": 156,
+      "local_T": 80,
+      "local_Z": 9,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v947",
+      "num_fanins": 6,
+      "fanins": [
+        "v924",
+        "v927",
+        "v930",
+        "v933",
+        "v936",
+        "v873"
+      ],
+      "fanouts": [
+        "v976",
+        "v974",
+        "v975"
+      ],
+      "local_B": 176,
+      "local_T": 80,
+      "local_Z": 8,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v946",
+      "num_fanins": 6,
+      "fanins": [
+        "v924",
+        "v927",
+        "v930",
+        "v933",
+        "v936",
+        "v873"
+      ],
+      "fanouts": [
+        "v964",
+        "v963",
+        "v965"
+      ],
+      "local_B": 180,
+      "local_T": 80,
+      "local_Z": 10,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v945",
+      "num_fanins": 5,
+      "fanins": [
+        "v924",
+        "v927",
+        "v930",
+        "v933",
+        "v936"
+      ],
+      "fanouts": [
+        "v953",
+        "v952"
+      ],
+      "local_B": 156,
+      "local_T": 80,
+      "local_Z": 9,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v861",
+      "num_fanins": 6,
+      "fanins": [
+        "v845",
+        "v848",
+        "v851",
+        "v854",
+        "v717",
+        "v857"
+      ],
+      "fanouts": [
+        "v953",
+        "v952"
+      ],
+      "local_B": 192,
+      "local_T": 80,
+      "local_Z": 9,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v860",
+      "num_fanins": 6,
+      "fanins": [
+        "v845",
+        "v848",
+        "v851",
+        "v854",
+        "v717",
+        "v857"
+      ],
+      "fanouts": [
+        "v910",
+        "v911"
+      ],
+      "local_B": 178,
+      "local_T": 80,
+      "local_Z": 11,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v971",
+      "num_fanins": 5,
+      "fanins": [
+        "v932",
+        "v935",
+        "v938",
+        "v955",
+        "v941"
+      ],
+      "fanouts": [
+        "v978",
+        "v977"
+      ],
+      "local_B": 203,
+      "local_T": 80,
+      "local_Z": 5,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v973",
+      "num_fanins": 6,
+      "fanins": [
+        "v932",
+        "v935",
+        "v938",
+        "v955",
+        "v941",
+        "v959"
+      ],
+      "fanouts": [
+        "maj"
+      ],
+      "local_B": 216,
+      "local_T": 71,
+      "local_Z": 1,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v972",
+      "num_fanins": 6,
+      "fanins": [
+        "v932",
+        "v935",
+        "v938",
+        "v955",
+        "v941",
+        "v959"
+      ],
+      "fanouts": [
+        "v979",
+        "v980"
+      ],
+      "local_B": 229,
+      "local_T": 80,
+      "local_Z": 3,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v950",
+      "num_fanins": 6,
+      "fanins": [
+        "v859",
+        "v902",
+        "v905",
+        "v908",
+        "v939",
+        "v876"
+      ],
+      "fanouts": [
+        "v976",
+        "v974",
+        "v975"
+      ],
+      "local_B": 206,
+      "local_T": 80,
+      "local_Z": 8,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v948",
+      "num_fanins": 5,
+      "fanins": [
+        "v859",
+        "v902",
+        "v905",
+        "v908",
+        "v939"
+      ],
+      "fanouts": [
+        "v953",
+        "v952"
+      ],
+      "local_B": 168,
+      "local_T": 80,
+      "local_Z": 9,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v949",
+      "num_fanins": 6,
+      "fanins": [
+        "v859",
+        "v902",
+        "v905",
+        "v908",
+        "v939",
+        "v876"
+      ],
+      "fanouts": [
+        "v966",
+        "v967"
+      ],
+      "local_B": 183,
+      "local_T": 80,
+      "local_Z": 7,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v964",
+      "num_fanins": 6,
+      "fanins": [
+        "v906",
+        "v909",
+        "v940",
+        "v943",
+        "v946",
+        "v914"
+      ],
+      "fanouts": [
+        "v978",
+        "v977"
+      ],
+      "local_B": 179,
+      "local_T": 80,
+      "local_Z": 5,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v963",
+      "num_fanins": 5,
+      "fanins": [
+        "v906",
+        "v909",
+        "v940",
+        "v943",
+        "v946"
+      ],
+      "fanouts": [
+        "v966",
+        "v967"
+      ],
+      "local_B": 171,
+      "local_T": 80,
+      "local_Z": 7,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v965",
+      "num_fanins": 6,
+      "fanins": [
+        "v906",
+        "v909",
+        "v940",
+        "v943",
+        "v946",
+        "v914"
+      ],
+      "fanouts": [
+        "v979",
+        "v980"
+      ],
+      "local_B": 181,
+      "local_T": 80,
+      "local_Z": 3,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v910",
+      "num_fanins": 6,
+      "fanins": [
+        "v718",
+        "v858",
+        "v901",
+        "v904",
+        "v860",
+        "v907"
+      ],
+      "fanouts": [
+        "v953",
+        "v952"
+      ],
+      "local_B": 180,
+      "local_T": 80,
+      "local_Z": 9,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v911",
+      "num_fanins": 6,
+      "fanins": [
+        "v718",
+        "v858",
+        "v901",
+        "v904",
+        "v860",
+        "v907"
+      ],
+      "fanouts": [
+        "v966",
+        "v967"
+      ],
+      "local_B": 170,
+      "local_T": 80,
+      "local_Z": 7,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v976",
+      "num_fanins": 6,
+      "fanins": [
+        "v944",
+        "v947",
+        "v958",
+        "v968",
+        "v950",
+        "v969"
+      ],
+      "fanouts": [
+        "maj"
+      ],
+      "local_B": 156,
+      "local_T": 59,
+      "local_Z": 1,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v974",
+      "num_fanins": 5,
+      "fanins": [
+        "v944",
+        "v947",
+        "v958",
+        "v968",
+        "v950"
+      ],
+      "fanouts": [
+        "v978",
+        "v977"
+      ],
+      "local_B": 156,
+      "local_T": 79,
+      "local_Z": 5,
+      "total_minterms": 32,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32
+    },
+    {
+      "node": "v975",
+      "num_fanins": 6,
+      "fanins": [
+        "v944",
+        "v947",
+        "v958",
+        "v968",
+        "v950",
+        "v969"
+      ],
+      "fanouts": [
+        "v979",
+        "v980"
+      ],
+      "local_B": 150,
+      "local_T": 75,
+      "local_Z": 3,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v953",
+      "num_fanins": 6,
+      "fanins": [
+        "v942",
+        "v945",
+        "v861",
+        "v948",
+        "v910",
+        "v879"
+      ],
+      "fanouts": [
+        "v978",
+        "v977"
+      ],
+      "local_B": 166,
+      "local_T": 80,
+      "local_Z": 5,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v952",
+      "num_fanins": 6,
+      "fanins": [
+        "v942",
+        "v945",
+        "v861",
+        "v948",
+        "v910",
+        "v879"
+      ],
+      "fanouts": [
+        "v966",
+        "v967"
+      ],
+      "local_B": 152,
+      "local_T": 80,
+      "local_Z": 7,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v966",
+      "num_fanins": 6,
+      "fanins": [
+        "v957",
+        "v949",
+        "v960",
+        "v911",
+        "v952",
+        "v963"
+      ],
+      "fanouts": [
+        "v978",
+        "v977"
+      ],
+      "local_B": 156,
+      "local_T": 73,
+      "local_Z": 5,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v967",
+      "num_fanins": 6,
+      "fanins": [
+        "v957",
+        "v949",
+        "v960",
+        "v911",
+        "v952",
+        "v963"
+      ],
+      "fanouts": [
+        "v979",
+        "v980"
+      ],
+      "local_B": 156,
+      "local_T": 75,
+      "local_Z": 3,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v978",
+      "num_fanins": 6,
+      "fanins": [
+        "v961",
+        "v964",
+        "v971",
+        "v953",
+        "v966",
+        "v974"
+      ],
+      "fanouts": [
+        "maj"
+      ],
+      "local_B": 126,
+      "local_T": 59,
+      "local_Z": 1,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v977",
+      "num_fanins": 6,
+      "fanins": [
+        "v961",
+        "v964",
+        "v971",
+        "v953",
+        "v966",
+        "v974"
+      ],
+      "fanouts": [
+        "v979",
+        "v980"
+      ],
+      "local_B": 126,
+      "local_T": 57,
+      "local_Z": 3,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v979",
+      "num_fanins": 6,
+      "fanins": [
+        "v962",
+        "v965",
+        "v972",
+        "v967",
+        "v975",
+        "v977"
+      ],
+      "fanouts": [
+        "maj"
+      ],
+      "local_B": 120,
+      "local_T": 53,
+      "local_Z": 1,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "v980",
+      "num_fanins": 6,
+      "fanins": [
+        "v962",
+        "v965",
+        "v972",
+        "v967",
+        "v975",
+        "v977"
+      ],
+      "fanouts": [
+        "maj"
+      ],
+      "local_B": 120,
+      "local_T": 53,
+      "local_Z": 1,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    },
+    {
+      "node": "maj",
+      "num_fanins": 6,
+      "fanins": [
+        "v970",
+        "v973",
+        "v976",
+        "v978",
+        "v979",
+        "v980"
+      ],
+      "fanouts": [],
+      "local_B": 108,
+      "local_T": 36,
+      "local_Z": 0,
+      "total_minterms": 64,
+      "local_tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64
+    }
+  ],
+  "phase1_support_reductions": [],
+  "phase2_2to1_collapse": [
+    {
+      "status": "UNSAT_ALL",
+      "target": "maj",
+      "window": [
+        "maj",
+        "v970"
+      ],
+      "tested_subsets": 1486,
+      "label": "v970->maj",
+      "X_size": 11
+    },
+    {
+      "status": "UNSAT_ALL",
+      "target": "maj",
+      "window": [
+        "maj",
+        "v973"
+      ],
+      "tested_subsets": 1486,
+      "label": "v973->maj",
+      "X_size": 11
+    },
+    {
+      "status": "UNSAT_ALL",
+      "target": "maj",
+      "window": [
+        "maj",
+        "v976"
+      ],
+      "tested_subsets": 1486,
+      "label": "v976->maj",
+      "X_size": 11
+    },
+    {
+      "status": "UNSAT_ALL",
+      "target": "maj",
+      "window": [
+        "maj",
+        "v978"
+      ],
+      "tested_subsets": 1486,
+      "label": "v978->maj",
+      "X_size": 11
+    },
+    {
+      "status": "UNSAT_ALL",
+      "target": "maj",
+      "window": [
+        "maj",
+        "v979"
+      ],
+      "tested_subsets": 1486,
+      "label": "v979->maj",
+      "X_size": 11
+    },
+    {
+      "status": "UNSAT_ALL",
+      "target": "maj",
+      "window": [
+        "maj",
+        "v980"
+      ],
+      "tested_subsets": 1486,
+      "label": "v980->maj",
+      "X_size": 11
+    }
+  ],
+  "phase3_cegar_summary": {
+    "total_windows": 326,
+    "status_counts": {
+      "UNSAT_PROVEN": 1,
+      "TIMEOUT": 325
+    },
+    "sample_windows": [
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 10,
+        "p": 1,
+        "iters": 66,
+        "num_cex": 119,
+        "elapsed_s": 6.071,
+        "idx": 0,
+        "window": [
+          "maj",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 1,
+        "Z_size": 0,
+        "T_size": 52
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 115,
+        "num_cex": 165,
+        "elapsed_s": 7.993,
+        "idx": 1,
+        "window": [
+          "v974",
+          "v977",
+          "v978"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 3,
+        "T_size": 79
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 115,
+        "num_cex": 174,
+        "elapsed_s": 8.099,
+        "idx": 2,
+        "window": [
+          "v971",
+          "v977",
+          "v978"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 3,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 110,
+        "num_cex": 165,
+        "elapsed_s": 7.976,
+        "idx": 3,
+        "window": [
+          "v963",
+          "v966",
+          "v967"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 5,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 111,
+        "num_cex": 164,
+        "elapsed_s": 8.098,
+        "idx": 4,
+        "window": [
+          "v945",
+          "v952",
+          "v953"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 7,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 111,
+        "num_cex": 161,
+        "elapsed_s": 8.114,
+        "idx": 5,
+        "window": [
+          "v942",
+          "v952",
+          "v953"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 7,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 118,
+        "num_cex": 177,
+        "elapsed_s": 8.149,
+        "idx": 6,
+        "window": [
+          "v948",
+          "v952",
+          "v953"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 7,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 111,
+        "num_cex": 169,
+        "elapsed_s": 8.18,
+        "idx": 7,
+        "window": [
+          "v857",
+          "v860",
+          "v861"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 11,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 117,
+        "num_cex": 174,
+        "elapsed_s": 8.033,
+        "idx": 8,
+        "window": [
+          "v854",
+          "v860",
+          "v861"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 11,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 10,
+        "p": 2,
+        "iters": 129,
+        "num_cex": 179,
+        "elapsed_s": 7.968,
+        "idx": 9,
+        "window": [
+          "v714",
+          "v717",
+          "v718"
+        ],
+        "k": 3,
+        "X_size": 10,
+        "Y_size": 2,
+        "Z_size": 13,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 90,
+        "num_cex": 151,
+        "elapsed_s": 8.088,
+        "idx": 10,
+        "window": [
+          "v965",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 1,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 101,
+        "num_cex": 162,
+        "elapsed_s": 8.018,
+        "idx": 12,
+        "window": [
+          "v977",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 1,
+        "T_size": 57
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 82,
+        "num_cex": 141,
+        "elapsed_s": 8.09,
+        "idx": 13,
+        "window": [
+          "v962",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 1,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 70,
+        "num_cex": 130,
+        "elapsed_s": 8.472,
+        "idx": 11,
+        "window": [
+          "v975",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 1,
+        "T_size": 75
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 87,
+        "num_cex": 150,
+        "elapsed_s": 8.145,
+        "idx": 14,
+        "window": [
+          "v967",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 1,
+        "T_size": 75
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 90,
+        "num_cex": 152,
+        "elapsed_s": 8.167,
+        "idx": 15,
+        "window": [
+          "v972",
+          "v979",
+          "v980"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 1,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 110,
+        "num_cex": 169,
+        "elapsed_s": 8.0,
+        "idx": 16,
+        "window": [
+          "v953",
+          "v977",
+          "v978"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 3,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 100,
+        "num_cex": 160,
+        "elapsed_s": 8.066,
+        "idx": 17,
+        "window": [
+          "v961",
+          "v977",
+          "v978"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 3,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 112,
+        "num_cex": 174,
+        "elapsed_s": 8.0,
+        "idx": 18,
+        "window": [
+          "v964",
+          "v977",
+          "v978"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 3,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 105,
+        "num_cex": 163,
+        "elapsed_s": 8.012,
+        "idx": 19,
+        "window": [
+          "v966",
+          "v977",
+          "v978"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 3,
+        "T_size": 73
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 103,
+        "num_cex": 163,
+        "elapsed_s": 8.045,
+        "idx": 20,
+        "window": [
+          "v911",
+          "v966",
+          "v967"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 5,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 110,
+        "num_cex": 168,
+        "elapsed_s": 7.962,
+        "idx": 22,
+        "window": [
+          "v960",
+          "v966",
+          "v967"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 5,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 108,
+        "num_cex": 164,
+        "elapsed_s": 8.038,
+        "idx": 21,
+        "window": [
+          "v949",
+          "v966",
+          "v967"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 5,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 109,
+        "num_cex": 165,
+        "elapsed_s": 8.05,
+        "idx": 23,
+        "window": [
+          "v952",
+          "v966",
+          "v967"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 5,
+        "T_size": 80
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 2,
+        "n": 11,
+        "p": 2,
+        "iters": 99,
+        "num_cex": 161,
+        "elapsed_s": 7.995,
+        "idx": 24,
+        "window": [
+          "v957",
+          "v966",
+          "v967"
+        ],
+        "k": 3,
+        "X_size": 11,
+        "Y_size": 2,
+        "Z_size": 5,
+        "T_size": 80
+      }
+    ]
+  },
+  "phase3_cegar_hits": [],
+  "best_luts": 980,
+  "target_achieved": false,
+  "best_blif": null,
+  "abc_verification": null,
+  "total_elapsed_s": 225.626
+}

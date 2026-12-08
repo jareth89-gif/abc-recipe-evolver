@@ -1,0 +1,19 @@
+{
+  "baseline_blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr45_voter_size_2027.blif",
+  "baseline_luts": 980,
+  "target_luts": 979,
+  "trimmed_vacuous_edges": 12,
+  "windows_extracted": 4528,
+  "tt_checked": 10,
+  "decomp_hits": 0,
+  "sat_checked": 0,
+  "sat_hits": 0,
+  "abc_checked": 4527,
+  "abc_hits": 0,
+  "best_luts": 980,
+  "target_achieved": false,
+  "best_blif": null,
+  "best_candidate_info": null,
+  "winning_windows": [],
+  "elapsed_sec": 218.36
+}

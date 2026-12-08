@@ -1,0 +1,1634 @@
+{
+  "depth11_search_on_orig69": [
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 2,
+      "n": 12,
+      "p": 2,
+      "iters": 0,
+      "num_cex": 48,
+      "elapsed_s": 0.212,
+      "label": "new_F_hi + P[3] + new_new_n185 (lev<=11)",
+      "k": 3
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 16,
+      "p": 2,
+      "iters": 57,
+      "num_cex": 105,
+      "elapsed_s": 30.347,
+      "label": "new_F_hi + F + P[3] + new_new_n185 (lev<=11)",
+      "k": 4
+    },
+    {
+      "status": "NON_CONVEX_SKIPPED",
+      "r": 3,
+      "n": 17,
+      "p": 3,
+      "iters": 0,
+      "num_cex": 0,
+      "elapsed_s": 0.0,
+      "label": "new_F_hi + P[3] + new_new_n185 + new_new_n166 (lev<=11)",
+      "k": 4
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 0,
+      "num_cex": 48,
+      "elapsed_s": 0.395,
+      "label": "new_F_hi + P[3] + new_new_n185 + P[4] (lev<=11)",
+      "k": 4
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 17,
+      "p": 2,
+      "iters": 9,
+      "num_cex": 57,
+      "elapsed_s": 25.66,
+      "label": "new_F_hi + P[3] + new_new_n185 + new_new_n176 (lev<=11)",
+      "k": 4
+    },
+    {
+      "status": "NON_CONVEX_SKIPPED",
+      "r": 3,
+      "n": 17,
+      "p": 3,
+      "iters": 0,
+      "num_cex": 0,
+      "elapsed_s": 0.0,
+      "label": "new_F_hi + P[3] + new_new_n185 + new_new_n182 (lev<=11)",
+      "k": 4
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 4,
+      "n": 18,
+      "p": 3,
+      "iters": 0,
+      "num_cex": 48,
+      "elapsed_s": 2.635,
+      "label": "new_F_hi + P[6] + P[5] + new_new_n148 + new_new_n154 (lev<=11)",
+      "k": 5
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 4,
+      "n": 21,
+      "p": 2,
+      "iters": 0,
+      "num_cex": 48,
+      "elapsed_s": 30.123,
+      "label": "Stage1+2: P[6] + P[5] + new_new_n142 + new_new_n148 + new_new_n154 (lev<=11)",
+      "k": 5
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 5,
+      "n": 24,
+      "p": 2,
+      "iters": 0,
+      "num_cex": 36,
+      "elapsed_s": 30.133,
+      "label": "Stage3+4: n166 + n176 + n182 + P[4] + n185 + P[3] (lev<=11)",
+      "k": 6
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 6,
+      "n": 21,
+      "p": 3,
+      "iters": 0,
+      "num_cex": 44,
+      "elapsed_s": 30.281,
+      "label": "Stage5+6: n192 + n194 + n197 + n199 + P[2] + P[1] + P[0] (lev<=11)",
+      "k": 7
+    }
+  ],
+  "pass2_68to67_on_best68": {
+    "underfilled_luts": {
+      "P[6]": [
+        "A[127]",
+        "A[95]",
+        "new_new_n148",
+        "new_new_n154"
+      ],
+      "P[2]": [
+        "new_new_n188",
+        "new_new_n197",
+        "new_new_n201",
+        "new_new_n199"
+      ],
+      "F": [
+        "new_F_hi",
+        "P[2]",
+        "P[1]",
+        "P[0]",
+        "A[0]"
+      ]
+    },
+    "fanout1_collapse": [
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n142",
+        "window": [
+          "new_new_n137",
+          "new_new_n142"
+        ],
+        "candidate_pool": [
+          "A[32]",
+          "A[33]",
+          "A[34]",
+          "A[35]",
+          "A[36]",
+          "A[37]",
+          "A[62]",
+          "new_new_n138",
+          "new_new_n139",
+          "new_new_n140",
+          "new_new_n141"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[32]",
+            "A[33]",
+            "A[34]",
+            "A[35]",
+            "A[36]",
+            "A[37]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n137",
+        "v": "new_new_n142"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n142",
+        "window": [
+          "new_new_n138",
+          "new_new_n142"
+        ],
+        "candidate_pool": [
+          "A[38]",
+          "A[39]",
+          "A[40]",
+          "A[41]",
+          "A[42]",
+          "A[43]",
+          "A[62]",
+          "new_new_n137",
+          "new_new_n139",
+          "new_new_n140",
+          "new_new_n141"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[38]",
+            "A[39]",
+            "A[40]",
+            "A[41]",
+            "A[42]",
+            "A[43]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n138",
+        "v": "new_new_n142"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n142",
+        "window": [
+          "new_new_n139",
+          "new_new_n142"
+        ],
+        "candidate_pool": [
+          "A[44]",
+          "A[45]",
+          "A[46]",
+          "A[47]",
+          "A[48]",
+          "A[49]",
+          "A[62]",
+          "new_new_n137",
+          "new_new_n138",
+          "new_new_n140",
+          "new_new_n141"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[44]",
+            "A[45]",
+            "A[46]",
+            "A[47]",
+            "A[48]",
+            "A[49]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n139",
+        "v": "new_new_n142"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n142",
+        "window": [
+          "new_new_n140",
+          "new_new_n142"
+        ],
+        "candidate_pool": [
+          "A[50]",
+          "A[51]",
+          "A[52]",
+          "A[53]",
+          "A[54]",
+          "A[55]",
+          "A[62]",
+          "new_new_n137",
+          "new_new_n138",
+          "new_new_n139",
+          "new_new_n141"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[50]",
+            "A[51]",
+            "A[52]",
+            "A[53]",
+            "A[54]",
+            "A[55]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n140",
+        "v": "new_new_n142"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n142",
+        "window": [
+          "new_new_n141",
+          "new_new_n142"
+        ],
+        "candidate_pool": [
+          "A[56]",
+          "A[57]",
+          "A[58]",
+          "A[59]",
+          "A[60]",
+          "A[61]",
+          "A[62]",
+          "new_new_n137",
+          "new_new_n138",
+          "new_new_n139",
+          "new_new_n140"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[56]",
+            "A[57]",
+            "A[58]",
+            "A[59]",
+            "A[60]",
+            "A[61]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n141",
+        "v": "new_new_n142"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n148",
+        "window": [
+          "new_new_n143",
+          "new_new_n148"
+        ],
+        "candidate_pool": [
+          "A[64]",
+          "A[65]",
+          "A[66]",
+          "A[67]",
+          "A[68]",
+          "A[69]",
+          "A[94]",
+          "new_new_n144",
+          "new_new_n145",
+          "new_new_n146",
+          "new_new_n147"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[64]",
+            "A[65]",
+            "A[66]",
+            "A[67]",
+            "A[68]",
+            "A[69]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n143",
+        "v": "new_new_n148"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n148",
+        "window": [
+          "new_new_n144",
+          "new_new_n148"
+        ],
+        "candidate_pool": [
+          "A[70]",
+          "A[71]",
+          "A[72]",
+          "A[73]",
+          "A[74]",
+          "A[75]",
+          "A[94]",
+          "new_new_n143",
+          "new_new_n145",
+          "new_new_n146",
+          "new_new_n147"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[70]",
+            "A[71]",
+            "A[72]",
+            "A[73]",
+            "A[74]",
+            "A[75]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n144",
+        "v": "new_new_n148"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n148",
+        "window": [
+          "new_new_n145",
+          "new_new_n148"
+        ],
+        "candidate_pool": [
+          "A[76]",
+          "A[77]",
+          "A[78]",
+          "A[79]",
+          "A[80]",
+          "A[81]",
+          "A[94]",
+          "new_new_n143",
+          "new_new_n144",
+          "new_new_n146",
+          "new_new_n147"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[76]",
+            "A[77]",
+            "A[78]",
+            "A[79]",
+            "A[80]",
+            "A[81]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n145",
+        "v": "new_new_n148"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n148",
+        "window": [
+          "new_new_n146",
+          "new_new_n148"
+        ],
+        "candidate_pool": [
+          "A[82]",
+          "A[83]",
+          "A[84]",
+          "A[85]",
+          "A[86]",
+          "A[87]",
+          "A[94]",
+          "new_new_n143",
+          "new_new_n144",
+          "new_new_n145",
+          "new_new_n147"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[82]",
+            "A[83]",
+            "A[84]",
+            "A[85]",
+            "A[86]",
+            "A[87]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n146",
+        "v": "new_new_n148"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n148",
+        "window": [
+          "new_new_n147",
+          "new_new_n148"
+        ],
+        "candidate_pool": [
+          "A[88]",
+          "A[89]",
+          "A[90]",
+          "A[91]",
+          "A[92]",
+          "A[93]",
+          "A[94]",
+          "new_new_n143",
+          "new_new_n144",
+          "new_new_n145",
+          "new_new_n146"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[88]",
+            "A[89]",
+            "A[90]",
+            "A[91]",
+            "A[92]",
+            "A[93]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n147",
+        "v": "new_new_n148"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n154",
+        "window": [
+          "new_new_n149",
+          "new_new_n154"
+        ],
+        "candidate_pool": [
+          "A[100]",
+          "A[101]",
+          "A[126]",
+          "A[96]",
+          "A[97]",
+          "A[98]",
+          "A[99]",
+          "new_new_n150",
+          "new_new_n151",
+          "new_new_n152",
+          "new_new_n153"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[100]",
+            "A[101]",
+            "A[126]",
+            "A[96]",
+            "A[97]",
+            "A[98]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n149",
+        "v": "new_new_n154"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n154",
+        "window": [
+          "new_new_n150",
+          "new_new_n154"
+        ],
+        "candidate_pool": [
+          "A[102]",
+          "A[103]",
+          "A[104]",
+          "A[105]",
+          "A[106]",
+          "A[107]",
+          "A[126]",
+          "new_new_n149",
+          "new_new_n151",
+          "new_new_n152",
+          "new_new_n153"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[102]",
+            "A[103]",
+            "A[104]",
+            "A[105]",
+            "A[106]",
+            "A[107]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n150",
+        "v": "new_new_n154"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n154",
+        "window": [
+          "new_new_n151",
+          "new_new_n154"
+        ],
+        "candidate_pool": [
+          "A[108]",
+          "A[109]",
+          "A[110]",
+          "A[111]",
+          "A[112]",
+          "A[113]",
+          "A[126]",
+          "new_new_n149",
+          "new_new_n150",
+          "new_new_n152",
+          "new_new_n153"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[108]",
+            "A[109]",
+            "A[110]",
+            "A[111]",
+            "A[112]",
+            "A[113]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n151",
+        "v": "new_new_n154"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n154",
+        "window": [
+          "new_new_n152",
+          "new_new_n154"
+        ],
+        "candidate_pool": [
+          "A[114]",
+          "A[115]",
+          "A[116]",
+          "A[117]",
+          "A[118]",
+          "A[119]",
+          "A[126]",
+          "new_new_n149",
+          "new_new_n150",
+          "new_new_n151",
+          "new_new_n153"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[114]",
+            "A[115]",
+            "A[116]",
+            "A[117]",
+            "A[118]",
+            "A[119]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n152",
+        "v": "new_new_n154"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n154",
+        "window": [
+          "new_new_n153",
+          "new_new_n154"
+        ],
+        "candidate_pool": [
+          "A[120]",
+          "A[121]",
+          "A[122]",
+          "A[123]",
+          "A[124]",
+          "A[125]",
+          "A[126]",
+          "new_new_n149",
+          "new_new_n150",
+          "new_new_n151",
+          "new_new_n152"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[120]",
+            "A[121]",
+            "A[122]",
+            "A[123]",
+            "A[124]",
+            "A[125]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n153",
+        "v": "new_new_n154"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "P[5]",
+        "window": [
+          "P[5]",
+          "new_new_n142"
+        ],
+        "candidate_pool": [
+          "A[127]",
+          "A[62]",
+          "A[63]",
+          "A[95]",
+          "new_new_n137",
+          "new_new_n138",
+          "new_new_n139",
+          "new_new_n140",
+          "new_new_n141",
+          "new_new_n148",
+          "new_new_n154"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[127]",
+            "A[62]",
+            "A[63]",
+            "A[95]",
+            "new_new_n137",
+            "new_new_n138"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n142",
+        "v": "P[5]"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n188",
+        "window": [
+          "new_new_n157",
+          "new_new_n188"
+        ],
+        "candidate_pool": [
+          "A[100]",
+          "A[36]",
+          "A[4]",
+          "A[68]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n158",
+          "new_new_n159",
+          "new_new_n160"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[100]",
+            "A[36]",
+            "A[4]",
+            "A[68]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n157",
+        "v": "new_new_n188"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n166",
+        "window": [
+          "new_new_n161",
+          "new_new_n166"
+        ],
+        "candidate_pool": [
+          "A[120]",
+          "A[24]",
+          "A[56]",
+          "A[88]",
+          "P[5]",
+          "P[6]",
+          "new_new_n160",
+          "new_new_n162",
+          "new_new_n163",
+          "new_new_n164",
+          "new_new_n165"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[120]",
+            "A[24]",
+            "A[56]",
+            "A[88]",
+            "P[5]",
+            "P[6]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n161",
+        "v": "new_new_n166"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n176",
+        "window": [
+          "new_new_n171",
+          "new_new_n176"
+        ],
+        "candidate_pool": [
+          "A[104]",
+          "A[40]",
+          "A[72]",
+          "A[8]",
+          "P[5]",
+          "P[6]",
+          "new_new_n159",
+          "new_new_n172",
+          "new_new_n173",
+          "new_new_n174",
+          "new_new_n175"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[104]",
+            "A[40]",
+            "A[72]",
+            "A[8]",
+            "P[5]",
+            "P[6]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "u": "new_new_n171",
+        "v": "new_new_n176"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n182",
+        "window": [
+          "new_new_n177",
+          "new_new_n182"
+        ],
+        "candidate_pool": [
+          "A[112]",
+          "A[16]",
+          "A[48]",
+          "A[80]",
+          "P[5]",
+          "P[6]",
+          "new_new_n158",
+          "new_new_n178",
+          "new_new_n179",
+          "new_new_n180",
+          "new_new_n181"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[112]",
+            "A[16]",
+            "A[48]",
+            "A[80]",
+            "P[5]",
+            "P[6]"
+          ],
+          "sub_vals": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n177",
+        "v": "new_new_n182"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n190",
+        "window": [
+          "new_new_n189",
+          "new_new_n190"
+        ],
+        "candidate_pool": [
+          "A[2]",
+          "A[34]",
+          "A[66]",
+          "A[98]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n163",
+          "new_new_n173",
+          "new_new_n179"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[2]",
+            "A[34]",
+            "A[66]",
+            "A[98]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "u": "new_new_n189",
+        "v": "new_new_n190"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n192",
+        "window": [
+          "new_new_n191",
+          "new_new_n192"
+        ],
+        "candidate_pool": [
+          "A[1]",
+          "A[33]",
+          "A[65]",
+          "A[97]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n162",
+          "new_new_n172",
+          "new_new_n178"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[1]",
+            "A[33]",
+            "A[65]",
+            "A[97]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n191",
+        "v": "new_new_n192"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n194",
+        "window": [
+          "new_new_n193",
+          "new_new_n194"
+        ],
+        "candidate_pool": [
+          "A[35]",
+          "A[3]",
+          "A[67]",
+          "A[99]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n164",
+          "new_new_n174",
+          "new_new_n180"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[35]",
+            "A[3]",
+            "A[67]",
+            "A[99]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n193",
+        "v": "new_new_n194"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n197",
+        "window": [
+          "new_new_n196",
+          "new_new_n197"
+        ],
+        "candidate_pool": [
+          "A[101]",
+          "A[37]",
+          "A[5]",
+          "A[69]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n165",
+          "new_new_n175",
+          "new_new_n181"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[101]",
+            "A[37]",
+            "A[5]",
+            "A[69]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "u": "new_new_n196",
+        "v": "new_new_n197"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n199",
+        "window": [
+          "new_new_n198",
+          "new_new_n199"
+        ],
+        "candidate_pool": [
+          "A[103]",
+          "A[39]",
+          "A[71]",
+          "A[7]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n168",
+          "new_new_n169",
+          "new_new_n184"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[103]",
+            "A[39]",
+            "A[71]",
+            "A[7]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "u": "new_new_n198",
+        "v": "new_new_n199"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "new_new_n201",
+        "window": [
+          "new_new_n200",
+          "new_new_n201"
+        ],
+        "candidate_pool": [
+          "A[102]",
+          "A[38]",
+          "A[6]",
+          "A[70]",
+          "P[3]",
+          "P[4]",
+          "P[5]",
+          "P[6]",
+          "new_new_n167",
+          "new_new_n170",
+          "new_new_n183"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "A[102]",
+            "A[38]",
+            "A[6]",
+            "A[70]",
+            "P[3]",
+            "P[4]"
+          ],
+          "sub_vals": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "u": "new_new_n200",
+        "v": "new_new_n201"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "P[4]",
+        "window": [
+          "P[4]",
+          "new_new_n182"
+        ],
+        "candidate_pool": [
+          "new_new_n158",
+          "new_new_n166",
+          "new_new_n167",
+          "new_new_n168",
+          "new_new_n177",
+          "new_new_n178",
+          "new_new_n179",
+          "new_new_n180",
+          "new_new_n181",
+          "new_new_n183",
+          "new_new_n184"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "new_new_n158",
+            "new_new_n166",
+            "new_new_n167",
+            "new_new_n168",
+            "new_new_n177",
+            "new_new_n178"
+          ],
+          "sub_vals": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n182",
+        "v": "P[4]"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "P[1]",
+        "window": [
+          "P[1]",
+          "new_new_n190"
+        ],
+        "candidate_pool": [
+          "P[3]",
+          "P[4]",
+          "new_new_n163",
+          "new_new_n173",
+          "new_new_n179",
+          "new_new_n188",
+          "new_new_n189",
+          "new_new_n194",
+          "new_new_n197",
+          "new_new_n199",
+          "new_new_n201"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "P[3]",
+            "P[4]",
+            "new_new_n163",
+            "new_new_n173",
+            "new_new_n179",
+            "new_new_n188"
+          ],
+          "sub_vals": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n190",
+        "v": "P[1]"
+      },
+      {
+        "status": "UNSAT_ALL",
+        "target": "P[0]",
+        "window": [
+          "P[0]",
+          "new_new_n192"
+        ],
+        "candidate_pool": [
+          "P[1]",
+          "P[2]",
+          "P[3]",
+          "P[4]",
+          "new_new_n162",
+          "new_new_n172",
+          "new_new_n178",
+          "new_new_n191",
+          "new_new_n194",
+          "new_new_n197",
+          "new_new_n199"
+        ],
+        "tested_subsets": 1486,
+        "sample_counterexample": {
+          "subset": [
+            "P[1]",
+            "P[2]",
+            "P[3]",
+            "P[4]",
+            "new_new_n162",
+            "new_new_n172"
+          ],
+          "sub_vals": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "u": "new_new_n192",
+        "v": "P[0]"
+      }
+    ],
+    "targeted_30s_windows": [
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 9,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 24,
+        "elapsed_s": 0.047,
+        "label": "F + P[2] + P[1] + P[0]",
+        "k": 4
+      },
+      {
+        "status": "NON_CONVEX_SKIPPED",
+        "r": 2,
+        "n": 13,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0,
+        "label": "F + new_F_hi + P[2]",
+        "k": 3
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 13,
+        "p": 2,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.084,
+        "label": "F + new_F_hi + P[3]",
+        "k": 3
+      },
+      {
+        "status": "NON_CONVEX_SKIPPED",
+        "r": 4,
+        "n": 14,
+        "p": 5,
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0,
+        "label": "F + new_F_hi + P[2] + P[1] + P[0]",
+        "k": 5
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 16,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.228,
+        "label": "F + new_F_hi + P[3] + P[2]",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 14,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 37,
+        "elapsed_s": 0.081,
+        "label": "P[6] + new_new_n148 + new_new_n154",
+        "k": 3
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 16,
+        "p": 2,
+        "iters": 0,
+        "num_cex": 44,
+        "elapsed_s": 0.499,
+        "label": "P[6] + P[5] + new_new_n148 + new_new_n154",
+        "k": 4
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 4,
+        "n": 21,
+        "p": 2,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 30.087,
+        "label": "P[6] + P[5] + new_new_n142 + new_new_n148 + new_new_n154",
+        "k": 5
+      },
+      {
+        "status": "NON_CONVEX_SKIPPED",
+        "r": 3,
+        "n": 14,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0,
+        "label": "P[6] + P[5] + new_F_hi + F",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 13,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.125,
+        "label": "P[6] + P[5] + new_F_hi + P[3]",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 4,
+        "n": 18,
+        "p": 5,
+        "iters": 0,
+        "num_cex": 31,
+        "elapsed_s": 0.811,
+        "label": "P[2] + new_new_n188 + new_new_n197 + new_new_n201 + new_new_n199",
+        "k": 5
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 11,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.08,
+        "label": "P[4] + P[3] + new_F_hi",
+        "k": 3
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 15,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.252,
+        "label": "P[4] + P[3] + new_F_hi + F",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 16,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.192,
+        "label": "new_new_n166 + P[4] + P[3] + new_F_hi",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 14,
+        "p": 2,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.123,
+        "label": "new_new_n176 + P[3] + new_F_hi",
+        "k": 3
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 15,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 41,
+        "elapsed_s": 0.675,
+        "label": "new_new_n169 + new_new_n170 + P[3] + new_F_hi",
+        "k": 4
+      },
+      {
+        "status": "NON_CONVEX_SKIPPED",
+        "r": 3,
+        "n": 15,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0,
+        "label": "new_new_n167 + new_new_n168 + P[3] + new_F_hi",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 3,
+        "n": 15,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 45,
+        "elapsed_s": 0.251,
+        "label": "new_new_n167 + new_new_n168 + P[4] + new_F_hi",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 14,
+        "p": 2,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.094,
+        "label": "new_new_n171 + new_new_n176 + new_F_hi",
+        "k": 3
+      },
+      {
+        "status": "TIMEOUT",
+        "r": 4,
+        "n": 19,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 30.161,
+        "label": "new_new_n177 + new_new_n182 + P[4] + P[3] + new_F_hi",
+        "k": 5
+      },
+      {
+        "status": "NON_CONVEX_SKIPPED",
+        "r": 3,
+        "n": 17,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0,
+        "label": "new_new_n161 + new_new_n166 + P[3] + new_F_hi",
+        "k": 4
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 11,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.114,
+        "label": "P[3] + new_F_hi + new_new_n199",
+        "k": 3
+      },
+      {
+        "status": "UNSAT_PROVEN",
+        "r": 2,
+        "n": 11,
+        "p": 3,
+        "iters": 0,
+        "num_cex": 48,
+        "elapsed_s": 0.104,
+        "label": "P[3] + new_F_hi + new_new_n201",
+        "k": 3
+      },
+      {
+        "status": "NON_CONVEX_SKIPPED",
+        "r": 3,
+        "n": 16,
+        "p": 4,
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0,
+        "label": "P[3] + new_F_hi + new_new_n188 + P[2]",
+        "k": 4
+      }
+    ],
+    "neighborhood_cones_summary": {
+      "total": 543,
+      "unsat_proven": 543,
+      "found": 0,
+      "timeout": 0,
+      "details": []
+    }
+  },
+  "best_lev11_68_candidate": null,
+  "best_67_candidate": null,
+  "abc_verification": null,
+  "total_elapsed_s": 268.508
+}

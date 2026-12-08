@@ -1,0 +1,3613 @@
+{
+  "total_jobs": 240,
+  "completed": 240,
+  "elapsed_s": 87.12,
+  "found": null,
+  "status_counts": {
+    "UNSAT_PROVEN": 217,
+    "MAX_ITERS": 22,
+    "TIMEOUT": 1
+  },
+  "results": [
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.037,
+      "window": [
+        "grant[46]",
+        "grant[47]",
+        "grant[48]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.058,
+      "window": [
+        "grant[62]",
+        "grant[6]",
+        "grant[7]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.113,
+      "window": [
+        "grant[46]",
+        "grant[47]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.152,
+      "window": [
+        "grant[6]",
+        "grant[7]",
+        "grant[8]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 10,
+      "p": 4,
+      "iters": 3,
+      "num_cex": 33,
+      "elapsed_s": 0.697,
+      "window": [
+        "anyGrant",
+        "grant[127]",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 12,
+      "num_cex": 44,
+      "elapsed_s": 1.044,
+      "window": [
+        "W0_9",
+        "grant[7]",
+        "grant[8]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 24,
+      "num_cex": 56,
+      "elapsed_s": 1.393,
+      "window": [
+        "grant[0]",
+        "grant[46]",
+        "grant[47]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 17,
+      "num_cex": 49,
+      "elapsed_s": 1.653,
+      "window": [
+        "anyGrant",
+        "grant[126]",
+        "grant[127]",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 7,
+      "num_cex": 39,
+      "elapsed_s": 0.644,
+      "window": [
+        "W0_3",
+        "grant[2]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 44,
+      "num_cex": 73,
+      "elapsed_s": 3.217,
+      "window": [
+        "anyGrant",
+        "grant[46]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 44,
+      "num_cex": 76,
+      "elapsed_s": 3.306,
+      "window": [
+        "grant[0]",
+        "grant[6]",
+        "grant[7]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 27,
+      "num_cex": 57,
+      "elapsed_s": 4.037,
+      "window": [
+        "anyGrant",
+        "grant[62]",
+        "wtrue_0",
+        "z0_61"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 61,
+      "num_cex": 91,
+      "elapsed_s": 4.298,
+      "window": [
+        "anyGrant",
+        "grant[0]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 29,
+      "num_cex": 57,
+      "elapsed_s": 2.886,
+      "window": [
+        "W0_3",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 49,
+      "num_cex": 76,
+      "elapsed_s": 4.401,
+      "window": [
+        "W0_49",
+        "grant[47]",
+        "grant[48]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 10,
+      "p": 4,
+      "iters": 61,
+      "num_cex": 88,
+      "elapsed_s": 4.868,
+      "window": [
+        "anyGrant",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 83,
+      "elapsed_s": 5.031,
+      "window": [
+        "anyGrant",
+        "grant[6]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 48,
+      "num_cex": 80,
+      "elapsed_s": 5.332,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[4]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 45,
+      "num_cex": 76,
+      "elapsed_s": 5.603,
+      "window": [
+        "anyGrant",
+        "grant[26]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 56,
+      "num_cex": 82,
+      "elapsed_s": 5.612,
+      "window": [
+        "anyGrant",
+        "grant[61]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 52,
+      "num_cex": 83,
+      "elapsed_s": 5.829,
+      "window": [
+        "W0_9",
+        "grant[6]",
+        "grant[7]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 84,
+      "elapsed_s": 6.149,
+      "window": [
+        "grant[46]",
+        "grant[47]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 54,
+      "num_cex": 85,
+      "elapsed_s": 5.571,
+      "window": [
+        "W0_3",
+        "grant[1]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 51,
+      "num_cex": 82,
+      "elapsed_s": 4.619,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[46]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 49,
+      "num_cex": 77,
+      "elapsed_s": 7.536,
+      "window": [
+        "anyGrant",
+        "grant[126]",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 48,
+      "num_cex": 77,
+      "elapsed_s": 2.741,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[26]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 58,
+      "num_cex": 85,
+      "elapsed_s": 7.686,
+      "window": [
+        "grant[6]",
+        "grant[7]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 63,
+      "num_cex": 92,
+      "elapsed_s": 7.906,
+      "window": [
+        "anyGrant",
+        "grant[127]",
+        "wtrue_1",
+        "z0_61"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 62,
+      "num_cex": 92,
+      "elapsed_s": 8.092,
+      "window": [
+        "W0_23",
+        "W0_3",
+        "grant[22]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 19,
+      "num_cex": 50,
+      "elapsed_s": 0.965,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 76,
+      "num_cex": 103,
+      "elapsed_s": 8.911,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 30,
+      "num_cex": 57,
+      "elapsed_s": 3.078,
+      "window": [
+        "W0_3",
+        "grant[2]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 94,
+      "num_cex": 113,
+      "elapsed_s": 10.093,
+      "window": [
+        "W0_49",
+        "grant[46]",
+        "grant[47]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 44,
+      "num_cex": 75,
+      "elapsed_s": 4.286,
+      "window": [
+        "W0_3",
+        "grant[1]",
+        "grant[2]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 83,
+      "num_cex": 108,
+      "elapsed_s": 11.181,
+      "window": [
+        "anyGrant",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 59,
+      "num_cex": 88,
+      "elapsed_s": 7.201,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 82,
+      "num_cex": 106,
+      "elapsed_s": 11.754,
+      "window": [
+        "W0_43",
+        "anyGrant",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 42,
+      "num_cex": 71,
+      "elapsed_s": 4.554,
+      "window": [
+        "grant[127]",
+        "grant[12]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 46,
+      "num_cex": 70,
+      "elapsed_s": 5.27,
+      "window": [
+        "W0_3",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 9,
+      "num_cex": 41,
+      "elapsed_s": 0.678,
+      "window": [
+        "grant[0]",
+        "grant[46]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 84,
+      "num_cex": 107,
+      "elapsed_s": 9.213,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[1]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 9,
+      "num_cex": 41,
+      "elapsed_s": 0.804,
+      "window": [
+        "grant[0]",
+        "grant[62]",
+        "u1_64",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 37,
+      "num_cex": 69,
+      "elapsed_s": 4.051,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 75,
+      "num_cex": 103,
+      "elapsed_s": 13.661,
+      "window": [
+        "anyGrant",
+        "u0_62",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 53,
+      "num_cex": 81,
+      "elapsed_s": 5.533,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "grant[23]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 140,
+      "elapsed_s": 11.484,
+      "window": [
+        "W0_23",
+        "W0_3",
+        "grant[0]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 79,
+      "num_cex": 106,
+      "elapsed_s": 9.705,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "grant[2]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 73,
+      "num_cex": 99,
+      "elapsed_s": 9.134,
+      "window": [
+        "W0_3",
+        "grant[2]",
+        "grant[3]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 41,
+      "num_cex": 68,
+      "elapsed_s": 3.813,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "grant[24]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 50,
+      "num_cex": 78,
+      "elapsed_s": 5.153,
+      "window": [
+        "W0_23",
+        "W0_43",
+        "grant[22]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 79,
+      "num_cex": 103,
+      "elapsed_s": 6.822,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "u1_64",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 13,
+      "num_cex": 45,
+      "elapsed_s": 0.847,
+      "window": [
+        "grant[0]",
+        "grant[26]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 14,
+      "num_cex": 46,
+      "elapsed_s": 2.021,
+      "window": [
+        "grant[0]",
+        "grant[62]",
+        "u0_62",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 24,
+      "num_cex": 56,
+      "elapsed_s": 1.754,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.061,
+      "window": [
+        "grant[62]",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 39,
+      "num_cex": 69,
+      "elapsed_s": 4.271,
+      "window": [
+        "grant[127]",
+        "grant[22]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 3,
+      "num_cex": 35,
+      "elapsed_s": 0.399,
+      "window": [
+        "grant[61]",
+        "grant[62]",
+        "u0_62",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 43,
+      "num_cex": 75,
+      "elapsed_s": 3.318,
+      "window": [
+        "grant[0]",
+        "grant[62]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 32,
+      "num_cex": 61,
+      "elapsed_s": 2.219,
+      "window": [
+        "grant[46]",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 34,
+      "num_cex": 66,
+      "elapsed_s": 2.799,
+      "window": [
+        "grant[0]",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 87,
+      "elapsed_s": 4.714,
+      "window": [
+        "grant[0]",
+        "grant[61]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 140,
+      "elapsed_s": 14.182,
+      "window": [
+        "W0_3",
+        "W0_43",
+        "grant[0]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 32,
+      "num_cex": 62,
+      "elapsed_s": 3.193,
+      "window": [
+        "grant[61]",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 97,
+      "num_cex": 121,
+      "elapsed_s": 14.689,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 85,
+      "elapsed_s": 5.657,
+      "window": [
+        "W0_43",
+        "grant[0]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 102,
+      "num_cex": 126,
+      "elapsed_s": 11.836,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "grant[46]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 97,
+      "num_cex": 126,
+      "elapsed_s": 12.603,
+      "window": [
+        "W0_23",
+        "grant[0]",
+        "grant[22]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.061,
+      "window": [
+        "grant[26]",
+        "grant[27]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 13,
+      "num_cex": 40,
+      "elapsed_s": 1.187,
+      "window": [
+        "grant[127]",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 45,
+      "num_cex": 76,
+      "elapsed_s": 3.44,
+      "window": [
+        "W0_9",
+        "grant[62]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 41,
+      "num_cex": 71,
+      "elapsed_s": 4.204,
+      "window": [
+        "grant[62]",
+        "grant[6]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 78,
+      "num_cex": 108,
+      "elapsed_s": 9.217,
+      "window": [
+        "W0_23",
+        "grant[0]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 43,
+      "num_cex": 71,
+      "elapsed_s": 4.084,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 136,
+      "elapsed_s": 18.672,
+      "window": [
+        "W0_3",
+        "grant[0]",
+        "u1_64",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 67,
+      "num_cex": 93,
+      "elapsed_s": 6.187,
+      "window": [
+        "W0_29",
+        "grant[28]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 97,
+      "num_cex": 126,
+      "elapsed_s": 22.69,
+      "window": [
+        "anyGrant",
+        "grant[126]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 63,
+      "num_cex": 90,
+      "elapsed_s": 6.832,
+      "window": [
+        "W0_49",
+        "grant[48]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 73,
+      "num_cex": 100,
+      "elapsed_s": 7.526,
+      "window": [
+        "grant[62]",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 25,
+      "num_cex": 57,
+      "elapsed_s": 1.904,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "grant[46]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 33,
+      "num_cex": 60,
+      "elapsed_s": 2.759,
+      "window": [
+        "W0_9",
+        "grant[62]",
+        "grant[8]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 116,
+      "num_cex": 136,
+      "elapsed_s": 24.288,
+      "window": [
+        "W0_3",
+        "anyGrant",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 71,
+      "num_cex": 99,
+      "elapsed_s": 7.958,
+      "window": [
+        "W0_29",
+        "grant[26]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 115,
+      "num_cex": 141,
+      "elapsed_s": 24.257,
+      "window": [
+        "W0_23",
+        "anyGrant",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 144,
+      "elapsed_s": 24.318,
+      "window": [
+        "anyGrant",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 47,
+      "num_cex": 75,
+      "elapsed_s": 4.91,
+      "window": [
+        "grant[26]",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 20,
+      "num_cex": 49,
+      "elapsed_s": 2.077,
+      "window": [
+        "grant[0]",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 11,
+      "num_cex": 43,
+      "elapsed_s": 0.681,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 47,
+      "num_cex": 76,
+      "elapsed_s": 5.606,
+      "window": [
+        "grant[126]",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 47,
+      "num_cex": 79,
+      "elapsed_s": 4.318,
+      "window": [
+        "grant[0]",
+        "grant[46]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 141,
+      "elapsed_s": 20.186,
+      "window": [
+        "W0_3",
+        "W0_43",
+        "grant[42]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 44,
+      "num_cex": 76,
+      "elapsed_s": 3.81,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "u1_64",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 63,
+      "num_cex": 90,
+      "elapsed_s": 7.125,
+      "window": [
+        "W0_43",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 103,
+      "num_cex": 133,
+      "elapsed_s": 16.425,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "grant[26]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 73,
+      "num_cex": 100,
+      "elapsed_s": 8.646,
+      "window": [
+        "grant[62]",
+        "u0_62",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 43,
+      "num_cex": 74,
+      "elapsed_s": 3.981,
+      "window": [
+        "grant[0]",
+        "grant[61]",
+        "u0_62",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 45,
+      "num_cex": 74,
+      "elapsed_s": 2.938,
+      "window": [
+        "W0_9",
+        "grant[0]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 9,
+      "num_cex": 41,
+      "elapsed_s": 0.405,
+      "window": [
+        "grant[0]",
+        "grant[26]",
+        "grant[27]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 20,
+      "num_cex": 50,
+      "elapsed_s": 1.762,
+      "window": [
+        "grant[0]",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 41,
+      "num_cex": 71,
+      "elapsed_s": 2.493,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 101,
+      "num_cex": 126,
+      "elapsed_s": 13.53,
+      "window": [
+        "W0_49",
+        "grant[46]",
+        "grant[62]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 24,
+      "num_cex": 52,
+      "elapsed_s": 1.771,
+      "window": [
+        "W0_49",
+        "grant[46]",
+        "grant[48]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 103,
+      "num_cex": 127,
+      "elapsed_s": 19.969,
+      "window": [
+        "W0_23",
+        "grant[22]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 34,
+      "num_cex": 61,
+      "elapsed_s": 2.13,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "grant[46]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 36,
+      "num_cex": 65,
+      "elapsed_s": 6.178,
+      "window": [
+        "grant[0]",
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 59,
+      "num_cex": 91,
+      "elapsed_s": 5.768,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "grant[26]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 148,
+      "elapsed_s": 26.522,
+      "window": [
+        "W0_3",
+        "grant[1]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 65,
+      "num_cex": 96,
+      "elapsed_s": 8.314,
+      "window": [
+        "grant[0]",
+        "grant[6]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 147,
+      "elapsed_s": 21.943,
+      "window": [
+        "W0_23",
+        "grant[21]",
+        "grant[22]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 37,
+      "num_cex": 67,
+      "elapsed_s": 3.509,
+      "window": [
+        "grant[127]",
+        "grant[46]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 65,
+      "num_cex": 91,
+      "elapsed_s": 13.284,
+      "window": [
+        "grant[62]",
+        "wtrue_0",
+        "wtrue_1",
+        "z0_61"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 110,
+      "num_cex": 124,
+      "elapsed_s": 13.961,
+      "window": [
+        "W0_49",
+        "grant[0]",
+        "grant[46]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 84,
+      "num_cex": 116,
+      "elapsed_s": 9.007,
+      "window": [
+        "grant[0]",
+        "grant[1]",
+        "grant[2]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.078,
+      "window": [
+        "grant[125]",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.065,
+      "window": [
+        "grant[126]",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 75,
+      "num_cex": 102,
+      "elapsed_s": 8.755,
+      "window": [
+        "W0_9",
+        "grant[0]",
+        "grant[8]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 97,
+      "num_cex": 124,
+      "elapsed_s": 12.952,
+      "window": [
+        "W0_29",
+        "grant[0]",
+        "grant[28]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 103,
+      "num_cex": 126,
+      "elapsed_s": 17.949,
+      "window": [
+        "grant[62]",
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 1,
+      "num_cex": 33,
+      "elapsed_s": 0.236,
+      "window": [
+        "grant[61]",
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 78,
+      "num_cex": 110,
+      "elapsed_s": 10.146,
+      "window": [
+        "grant[0]",
+        "grant[26]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 103,
+      "num_cex": 135,
+      "elapsed_s": 15.102,
+      "window": [
+        "grant[0]",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 84,
+      "num_cex": 114,
+      "elapsed_s": 10.929,
+      "window": [
+        "grant[0]",
+        "grant[126]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 117,
+      "num_cex": 140,
+      "elapsed_s": 16.504,
+      "window": [
+        "W0_23",
+        "grant[0]",
+        "grant[1]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 108,
+      "num_cex": 124,
+      "elapsed_s": 13.266,
+      "window": [
+        "W0_43",
+        "grant[0]",
+        "grant[1]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 108,
+      "num_cex": 136,
+      "elapsed_s": 16.243,
+      "window": [
+        "W0_23",
+        "grant[0]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 104,
+      "num_cex": 132,
+      "elapsed_s": 14.538,
+      "window": [
+        "W0_29",
+        "grant[0]",
+        "grant[26]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 100,
+      "num_cex": 125,
+      "elapsed_s": 14.321,
+      "window": [
+        "W0_43",
+        "grant[0]",
+        "grant[42]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 149,
+      "elapsed_s": 17.608,
+      "window": [
+        "W0_49",
+        "grant[0]",
+        "grant[48]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 80,
+      "num_cex": 98,
+      "elapsed_s": 9.976,
+      "window": [
+        "W0_23",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 83,
+      "elapsed_s": 4.55,
+      "window": [
+        "W0_29",
+        "grant[28]",
+        "grant[29]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 96,
+      "num_cex": 114,
+      "elapsed_s": 6.904,
+      "window": [
+        "W0_49",
+        "grant[48]",
+        "grant[49]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 19,
+      "num_cex": 48,
+      "elapsed_s": 0.962,
+      "window": [
+        "W0_9",
+        "grant[6]",
+        "grant[8]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 37,
+      "num_cex": 66,
+      "elapsed_s": 4.064,
+      "window": [
+        "grant[127]",
+        "grant[6]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 114,
+      "num_cex": 139,
+      "elapsed_s": 17.908,
+      "window": [
+        "grant[46]",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 90,
+      "num_cex": 116,
+      "elapsed_s": 15.032,
+      "window": [
+        "u1_62",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 96,
+      "num_cex": 123,
+      "elapsed_s": 9.339,
+      "window": [
+        "W0_29",
+        "grant[26]",
+        "grant[28]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 143,
+      "elapsed_s": 18.939,
+      "window": [
+        "W0_49",
+        "grant[46]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 146,
+      "elapsed_s": 22.367,
+      "window": [
+        "W0_43",
+        "grant[0]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 72,
+      "num_cex": 101,
+      "elapsed_s": 9.353,
+      "window": [
+        "W0_29",
+        "grant[27]",
+        "grant[28]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 81,
+      "num_cex": 109,
+      "elapsed_s": 10.031,
+      "window": [
+        "W0_29",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 6,
+      "num_cex": 36,
+      "elapsed_s": 0.737,
+      "window": [
+        "grant[127]",
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.057,
+      "window": [
+        "grant[26]",
+        "grant[27]",
+        "grant[28]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 87,
+      "num_cex": 111,
+      "elapsed_s": 12.194,
+      "window": [
+        "W0_29",
+        "grant[28]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 37,
+      "num_cex": 66,
+      "elapsed_s": 3.986,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "grant[44]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 66,
+      "num_cex": 94,
+      "elapsed_s": 8.343,
+      "window": [
+        "W0_9",
+        "grant[6]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 68,
+      "num_cex": 94,
+      "elapsed_s": 6.266,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 81,
+      "num_cex": 109,
+      "elapsed_s": 6.458,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "grant[43]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 110,
+      "num_cex": 130,
+      "elapsed_s": 45.087,
+      "window": [
+        "W0_3",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 98,
+      "num_cex": 124,
+      "elapsed_s": 12.089,
+      "window": [
+        "W0_29",
+        "grant[26]",
+        "grant[27]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 51,
+      "num_cex": 77,
+      "elapsed_s": 3.734,
+      "window": [
+        "grant[127]",
+        "grant[42]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 85,
+      "num_cex": 111,
+      "elapsed_s": 15.524,
+      "window": [
+        "grant[63]",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 110,
+      "num_cex": 138,
+      "elapsed_s": 35.954,
+      "window": [
+        "W0_23",
+        "grant[62]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 23,
+      "num_cex": 54,
+      "elapsed_s": 1.971,
+      "window": [
+        "grant[127]",
+        "grant[1]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 141,
+      "elapsed_s": 19.093,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "u1_64",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 15,
+      "num_cex": 45,
+      "elapsed_s": 1.215,
+      "window": [
+        "grant[127]",
+        "grant[32]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 92,
+      "num_cex": 121,
+      "elapsed_s": 19.563,
+      "window": [
+        "grant[6]",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 88,
+      "num_cex": 116,
+      "elapsed_s": 13.103,
+      "window": [
+        "W0_43",
+        "grant[42]",
+        "grant[6]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 143,
+      "elapsed_s": 22.163,
+      "window": [
+        "W0_23",
+        "W0_43",
+        "grant[42]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 9,
+      "num_cex": 41,
+      "elapsed_s": 1.1,
+      "window": [
+        "grant[124]",
+        "grant[127]",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 62,
+      "num_cex": 87,
+      "elapsed_s": 3.836,
+      "window": [
+        "grant[127]",
+        "grant[52]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.034,
+      "window": [
+        "grant[69]",
+        "grant[70]",
+        "grant[71]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 14,
+      "num_cex": 45,
+      "elapsed_s": 1.305,
+      "window": [
+        "W1_9",
+        "grant[69]",
+        "grant[71]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 50,
+      "num_cex": 78,
+      "elapsed_s": 7.303,
+      "window": [
+        "grant[63]",
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 65,
+      "num_cex": 85,
+      "elapsed_s": 5.358,
+      "window": [
+        "W0_9",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 36,
+      "num_cex": 64,
+      "elapsed_s": 3.309,
+      "window": [
+        "W1_9",
+        "grant[127]",
+        "grant[71]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 56,
+      "num_cex": 87,
+      "elapsed_s": 6.269,
+      "window": [
+        "grant[127]",
+        "grant[26]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 42,
+      "num_cex": 67,
+      "elapsed_s": 4.501,
+      "window": [
+        "W0_9",
+        "grant[8]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 1,
+      "num_cex": 33,
+      "elapsed_s": 0.087,
+      "window": [
+        "grant[109]",
+        "grant[110]",
+        "grant[111]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.055,
+      "window": [
+        "grant[109]",
+        "grant[110]",
+        "grant[127]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 104,
+      "num_cex": 127,
+      "elapsed_s": 19.813,
+      "window": [
+        "W0_49",
+        "grant[48]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 28,
+      "num_cex": 59,
+      "elapsed_s": 2.668,
+      "window": [
+        "W1_9",
+        "grant[127]",
+        "grant[69]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 135,
+      "elapsed_s": 26.611,
+      "window": [
+        "W0_23",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 31,
+      "num_cex": 63,
+      "elapsed_s": 1.466,
+      "window": [
+        "grant[109]",
+        "grant[110]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 75,
+      "num_cex": 98,
+      "elapsed_s": 10.685,
+      "window": [
+        "W0_43",
+        "grant[41]",
+        "grant[42]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 69,
+      "num_cex": 90,
+      "elapsed_s": 8.382,
+      "window": [
+        "W0_43",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 15,
+      "num_cex": 46,
+      "elapsed_s": 1.321,
+      "window": [
+        "W1_3",
+        "grant[64]",
+        "grant[65]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 41,
+      "num_cex": 70,
+      "elapsed_s": 4.832,
+      "window": [
+        "W1_9",
+        "grant[70]",
+        "grant[71]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 22,
+      "num_cex": 54,
+      "elapsed_s": 1.953,
+      "window": [
+        "grant[63]",
+        "grant[64]",
+        "grant[65]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 84,
+      "elapsed_s": 6.56,
+      "window": [
+        "W0_9",
+        "grant[8]",
+        "grant[9]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 15,
+      "num_cex": 47,
+      "elapsed_s": 1.446,
+      "window": [
+        "grant[63]",
+        "grant[64]",
+        "u0_62",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 144,
+      "elapsed_s": 22.404,
+      "window": [
+        "grant[61]",
+        "u0_62",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 136,
+      "elapsed_s": 25.266,
+      "window": [
+        "W0_43",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 10,
+      "num_cex": 41,
+      "elapsed_s": 0.981,
+      "window": [
+        "W1_3",
+        "grant[127]",
+        "grant[64]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 32,
+      "num_cex": 64,
+      "elapsed_s": 2.44,
+      "window": [
+        "grant[127]",
+        "grant[63]",
+        "grant[64]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 18,
+      "num_cex": 50,
+      "elapsed_s": 1.242,
+      "window": [
+        "grant[63]",
+        "grant[64]",
+        "grant[69]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 69,
+      "num_cex": 96,
+      "elapsed_s": 8.365,
+      "window": [
+        "grant[26]",
+        "grant[27]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 63,
+      "num_cex": 89,
+      "elapsed_s": 7.523,
+      "window": [
+        "W1_9",
+        "grant[63]",
+        "grant[71]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 119,
+      "num_cex": 144,
+      "elapsed_s": 21.295,
+      "window": [
+        "W0_29",
+        "grant[26]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 22,
+      "num_cex": 54,
+      "elapsed_s": 1.851,
+      "window": [
+        "grant[63]",
+        "grant[64]",
+        "grant[89]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 82,
+      "num_cex": 113,
+      "elapsed_s": 6.381,
+      "window": [
+        "W1_9",
+        "grant[63]",
+        "grant[69]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 10,
+      "p": 4,
+      "iters": 53,
+      "num_cex": 77,
+      "elapsed_s": 9.305,
+      "window": [
+        "grant[127]",
+        "wtrue_0",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 50,
+      "num_cex": 78,
+      "elapsed_s": 5.283,
+      "window": [
+        "W1_9",
+        "grant[69]",
+        "grant[70]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 40,
+      "num_cex": 72,
+      "elapsed_s": 2.819,
+      "window": [
+        "grant[109]",
+        "grant[63]",
+        "grant[64]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 9,
+      "num_cex": 41,
+      "elapsed_s": 0.864,
+      "window": [
+        "W1_23",
+        "grant[127]",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 68,
+      "num_cex": 87,
+      "elapsed_s": 4.98,
+      "window": [
+        "W1_49",
+        "grant[109]",
+        "grant[110]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 35,
+      "num_cex": 63,
+      "elapsed_s": 2.587,
+      "window": [
+        "W1_3",
+        "grant[127]",
+        "grant[65]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 98,
+      "num_cex": 121,
+      "elapsed_s": 14.933,
+      "window": [
+        "W0_49",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 119,
+      "num_cex": 136,
+      "elapsed_s": 29.222,
+      "window": [
+        "grant[127]",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 33,
+      "num_cex": 63,
+      "elapsed_s": 2.256,
+      "window": [
+        "W1_49",
+        "grant[109]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 50,
+      "num_cex": 80,
+      "elapsed_s": 5.237,
+      "window": [
+        "W1_43",
+        "grant[63]",
+        "grant[64]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 26,
+      "num_cex": 54,
+      "elapsed_s": 4.309,
+      "window": [
+        "W1_23",
+        "grant[85]",
+        "u0_62",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 115,
+      "num_cex": 143,
+      "elapsed_s": 18.972,
+      "window": [
+        "W0_43",
+        "grant[26]",
+        "grant[42]",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 56,
+      "num_cex": 84,
+      "elapsed_s": 5.889,
+      "window": [
+        "W1_3",
+        "grant[63]",
+        "grant[65]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 1,
+      "num_cex": 33,
+      "elapsed_s": 0.16,
+      "window": [
+        "grant[126]",
+        "grant[127]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 45,
+      "num_cex": 73,
+      "elapsed_s": 4.475,
+      "window": [
+        "W1_23",
+        "grant[109]",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 42,
+      "num_cex": 70,
+      "elapsed_s": 4.605,
+      "window": [
+        "W1_23",
+        "grant[85]",
+        "grant[87]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 49,
+      "num_cex": 78,
+      "elapsed_s": 3.508,
+      "window": [
+        "W1_29",
+        "grant[63]",
+        "grant[91]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 4,
+      "num_cex": 36,
+      "elapsed_s": 0.524,
+      "window": [
+        "grant[127]",
+        "grant[63]",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 0,
+      "num_cex": 32,
+      "elapsed_s": 0.036,
+      "window": [
+        "grant[127]",
+        "grant[63]",
+        "grant[89]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 9,
+      "num_cex": 41,
+      "elapsed_s": 0.603,
+      "window": [
+        "grant[109]",
+        "grant[127]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 20,
+      "num_cex": 52,
+      "elapsed_s": 2.187,
+      "window": [
+        "grant[127]",
+        "grant[63]",
+        "u0_62",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 11,
+      "num_cex": 43,
+      "elapsed_s": 0.593,
+      "window": [
+        "grant[127]",
+        "grant[63]",
+        "grant[69]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 51,
+      "num_cex": 77,
+      "elapsed_s": 7.018,
+      "window": [
+        "W1_3",
+        "grant[65]",
+        "grant[66]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 54,
+      "num_cex": 85,
+      "elapsed_s": 5.512,
+      "window": [
+        "W1_23",
+        "grant[69]",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 27,
+      "num_cex": 59,
+      "elapsed_s": 2.753,
+      "window": [
+        "grant[126]",
+        "grant[63]",
+        "u1_64",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 141,
+      "elapsed_s": 16.574,
+      "window": [
+        "grant[126]",
+        "grant[127]",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 85,
+      "num_cex": 115,
+      "elapsed_s": 14.037,
+      "window": [
+        "W1_9",
+        "grant[71]",
+        "grant[72]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 99,
+      "num_cex": 126,
+      "elapsed_s": 9.649,
+      "window": [
+        "W1_3",
+        "grant[63]",
+        "grant[64]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 63,
+      "num_cex": 94,
+      "elapsed_s": 7.34,
+      "window": [
+        "W1_23",
+        "grant[63]",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 59,
+      "num_cex": 87,
+      "elapsed_s": 7.697,
+      "window": [
+        "W1_23",
+        "grant[85]",
+        "grant[86]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 48,
+      "num_cex": 77,
+      "elapsed_s": 4.113,
+      "window": [
+        "W1_3",
+        "grant[127]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 66,
+      "num_cex": 94,
+      "elapsed_s": 8.105,
+      "window": [
+        "W1_23",
+        "grant[85]",
+        "grant[89]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 65,
+      "num_cex": 96,
+      "elapsed_s": 6.163,
+      "window": [
+        "W1_29",
+        "grant[63]",
+        "grant[89]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 96,
+      "num_cex": 125,
+      "elapsed_s": 11.799,
+      "window": [
+        "W1_23",
+        "grant[63]",
+        "grant[64]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 61,
+      "num_cex": 92,
+      "elapsed_s": 6.907,
+      "window": [
+        "grant[127]",
+        "grant[63]",
+        "u1_64",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 114,
+      "num_cex": 141,
+      "elapsed_s": 15.117,
+      "window": [
+        "W1_49",
+        "grant[110]",
+        "grant[111]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 86,
+      "num_cex": 116,
+      "elapsed_s": 7.011,
+      "window": [
+        "W1_43",
+        "grant[127]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 138,
+      "elapsed_s": 24.908,
+      "window": [
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 64,
+      "num_cex": 91,
+      "elapsed_s": 6.708,
+      "window": [
+        "W1_3",
+        "grant[63]",
+        "grant[89]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 80,
+      "num_cex": 105,
+      "elapsed_s": 7.991,
+      "window": [
+        "W1_3",
+        "grant[63]",
+        "grant[67]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 110,
+      "num_cex": 139,
+      "elapsed_s": 12.649,
+      "window": [
+        "W1_49",
+        "grant[111]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 140,
+      "elapsed_s": 38.784,
+      "window": [
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 89,
+      "num_cex": 114,
+      "elapsed_s": 9.105,
+      "window": [
+        "W1_3",
+        "grant[109]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 116,
+      "num_cex": 142,
+      "elapsed_s": 42.329,
+      "window": [
+        "grant[26]",
+        "u1_64",
+        "wtrue_0",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 109,
+      "num_cex": 135,
+      "elapsed_s": 17.766,
+      "window": [
+        "W1_23",
+        "grant[84]",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 148,
+      "elapsed_s": 12.947,
+      "window": [
+        "W1_23",
+        "grant[127]",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 146,
+      "elapsed_s": 12.622,
+      "window": [
+        "W1_23",
+        "W1_3",
+        "grant[63]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 107,
+      "num_cex": 134,
+      "elapsed_s": 19.546,
+      "window": [
+        "W1_23",
+        "W1_3",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 111,
+      "num_cex": 134,
+      "elapsed_s": 28.618,
+      "window": [
+        "grant[126]",
+        "wtrue_0",
+        "wtrue_1",
+        "z1_63"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 145,
+      "elapsed_s": 19.261,
+      "window": [
+        "W1_23",
+        "W1_43",
+        "grant[85]",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "MAX_ITERS",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 120,
+      "num_cex": 148,
+      "elapsed_s": 23.153,
+      "window": [
+        "W1_3",
+        "grant[63]",
+        "u0_62",
+        "wtrue_1"
+      ]
+    }
+  ]
+}

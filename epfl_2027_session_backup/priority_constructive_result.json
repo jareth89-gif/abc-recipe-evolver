@@ -1,0 +1,293 @@
+{
+  "baseline_target_nd": 68,
+  "pr106_nd": 69,
+  "best_equivalent": {
+    "idea": "Baseline",
+    "name": "baseline_4x4x8",
+    "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\baseline_4x4x8.blif",
+    "emitted_luts": 69,
+    "nd": 69,
+    "lev": 11,
+    "edge": 405,
+    "equivalent": true,
+    "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+  },
+  "saved_best_blif": null,
+  "results": [
+    {
+      "idea": "Baseline",
+      "name": "baseline_4x4x8",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\baseline_4x4x8.blif",
+      "emitted_luts": 69,
+      "nd": 69,
+      "lev": 11,
+      "edge": 405,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Grok 1",
+      "name": "grok1_pair_preor_2way",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok1_pair_preor_2way.blif",
+      "emitted_luts": 105,
+      "nd": 105,
+      "lev": 12,
+      "edge": 491,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 1",
+      "name": "grok1_mid_preor",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok1_mid_preor.blif",
+      "emitted_luts": 73,
+      "nd": 73,
+      "lev": 11,
+      "edge": 423,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 1",
+      "name": "grok1_nibble_preor",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok1_nibble_preor.blif",
+      "emitted_luts": 84,
+      "nd": 84,
+      "lev": 12,
+      "edge": 419,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 2",
+      "name": "grok2_shared_16bit_pairs",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok2_shared_16bit_pairs.blif",
+      "emitted_luts": 74,
+      "nd": 74,
+      "lev": 11,
+      "edge": 425,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 2",
+      "name": "grok2_shared_8bit_pairs",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok2_shared_8bit_pairs.blif",
+      "emitted_luts": 69,
+      "nd": 69,
+      "lev": 11,
+      "edge": 405,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Codex/Claude Code",
+      "name": "codex_3leaf_43groups",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\codex_3leaf_43groups.blif",
+      "emitted_luts": 133,
+      "nd": 133,
+      "lev": 18,
+      "edge": 530,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.05 sec"
+    },
+    {
+      "idea": "Codex/Claude Code",
+      "name": "codex_mixed_radix_4_4_3_3",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\codex_mixed_radix_4_4_3_3.blif",
+      "emitted_luts": 73,
+      "nd": 73,
+      "lev": 12,
+      "edge": 415,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Codex/Claude Code",
+      "name": "codex_mixed_radix_5_24_28",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\codex_mixed_radix_5_24_28.blif",
+      "emitted_luts": 104,
+      "nd": 104,
+      "lev": 13,
+      "edge": 490,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Codex/Claude Code",
+      "name": "codex_mixed_radix_5_28_25",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\codex_mixed_radix_5_28_25.blif",
+      "emitted_luts": 115,
+      "nd": 115,
+      "lev": 20,
+      "edge": 507,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Codex/Claude Code",
+      "name": "codex_mixed_radix_6_22",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\codex_mixed_radix_6_22.blif",
+      "emitted_luts": 138,
+      "nd": 138,
+      "lev": 21,
+      "edge": 536,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Codex/Claude Code",
+      "name": "codex_radix_3_top",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\codex_radix_3_top.blif",
+      "emitted_luts": 131,
+      "nd": 131,
+      "lev": 20,
+      "edge": 542,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.05 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_30_32_33_33",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_30_32_33_33.blif",
+      "emitted_luts": 124,
+      "nd": 124,
+      "lev": 21,
+      "edge": 524,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_24_32_36_36",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_24_32_36_36.blif",
+      "emitted_luts": 114,
+      "nd": 114,
+      "lev": 14,
+      "edge": 524,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_35_31_31_31",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_35_31_31_31.blif",
+      "emitted_luts": 124,
+      "nd": 124,
+      "lev": 21,
+      "edge": 519,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_50_26_26_26",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_50_26_26_26.blif",
+      "emitted_luts": 120,
+      "nd": 120,
+      "lev": 20,
+      "edge": 532,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_64_32_32",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_64_32_32.blif",
+      "emitted_luts": 122,
+      "nd": 122,
+      "lev": 13,
+      "edge": 539,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.09 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_32_32_64",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_32_32_64.blif",
+      "emitted_luts": 128,
+      "nd": 128,
+      "lev": 14,
+      "edge": 577,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_asym_64_64",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_asym_64_64.blif",
+      "emitted_luts": 121,
+      "nd": 121,
+      "lev": 14,
+      "edge": 473,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.10 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_stage3_14_6_6_6",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_stage3_14_6_6_6.blif",
+      "emitted_luts": 86,
+      "nd": 86,
+      "lev": 14,
+      "edge": 448,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_stage3_11_7_7_7",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_stage3_11_7_7_7.blif",
+      "emitted_luts": 85,
+      "nd": 85,
+      "lev": 15,
+      "edge": 457,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Grok 3",
+      "name": "grok3_stage3_16_6_5_5",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\grok3_stage3_16_6_5_5.blif",
+      "emitted_luts": 88,
+      "nd": 88,
+      "lev": 14,
+      "edge": 463,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.07 sec"
+    },
+    {
+      "idea": "Quinn",
+      "name": "quinn_flat_8x16",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\quinn_flat_8x16.blif",
+      "emitted_luts": 81,
+      "nd": 81,
+      "lev": 11,
+      "edge": 417,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.05 sec"
+    },
+    {
+      "idea": "Quinn",
+      "name": "quinn_flat_32_tail",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\quinn_flat_32_tail.blif",
+      "emitted_luts": 74,
+      "nd": 74,
+      "lev": 11,
+      "edge": 407,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    },
+    {
+      "idea": "Quinn",
+      "name": "quinn_flat_f_direct",
+      "blif_path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\quinn_flat_f_direct.blif",
+      "emitted_luts": 74,
+      "nd": 74,
+      "lev": 10,
+      "edge": 436,
+      "equivalent": true,
+      "cec_line": "Networks are equivalent.  Time =     0.06 sec"
+    }
+  ]
+}

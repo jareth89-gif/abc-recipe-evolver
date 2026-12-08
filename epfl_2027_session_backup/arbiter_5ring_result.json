@@ -1,0 +1,1361 @@
+{
+  "benchmark": "arbiter",
+  "baseline_blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr104_arbiter_size_2027.blif",
+  "baseline_abc": {
+    "returncode": 0,
+    "equivalent": true,
+    "nd": 237,
+    "edge": 1253,
+    "lev": 35,
+    "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1253  cube =  3362  lev = 35",
+    "cec": "Networks are equivalent.  Time =     2.43 sec",
+    "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/peer_pr_baselines/pr104_arbiter_size_2027.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/peer_pr_baselines/pr104_arbiter_size_2027.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1253  cube =  3362  lev = 35\nNetworks are equivalent.  Time =     2.43 sec"
+  },
+  "target_lut6": 236,
+  "dissection": {
+    "total_nodes": 237,
+    "po_count": 129,
+    "helper_count": 108,
+    "helper_categories": {
+      "z": 13,
+      "zb": 12,
+      "u": 63,
+      "ring": 2,
+      "W": 18
+    },
+    "fanin_histogram_all": {
+      "3": 3,
+      "4": 32,
+      "5": 96,
+      "6": 106
+    },
+    "fanin_histogram_helpers": {
+      "3": 1,
+      "4": 8,
+      "5": 65,
+      "6": 34
+    },
+    "max_level": 35,
+    "underfilled_le4_count": 35,
+    "underfilled_le4_helpers": [
+      {
+        "node": "u0_2",
+        "is_po": false,
+        "fanins": [
+          "priority[0]",
+          "priority[1]",
+          "req[0]",
+          "req[1]"
+        ],
+        "fanouts": [
+          "u0_4",
+          "grant[2]",
+          "grant[3]"
+        ]
+      },
+      {
+        "node": "u1_2",
+        "is_po": false,
+        "fanins": [
+          "priority[63]",
+          "priority[64]",
+          "req[63]",
+          "req[64]"
+        ],
+        "fanouts": [
+          "u1_4",
+          "grant[65]",
+          "grant[66]"
+        ]
+      },
+      {
+        "node": "z1_63",
+        "is_po": false,
+        "fanins": [
+          "z1_61",
+          "req[124]",
+          "req[125]"
+        ],
+        "fanouts": [
+          "anyGrant",
+          "wtrue_0",
+          "grant[126]",
+          "grant[127]"
+        ]
+      },
+      {
+        "node": "W0_3",
+        "is_po": false,
+        "fanins": [
+          "wtrue_0",
+          "req[0]",
+          "req[1]",
+          "req[2]"
+        ],
+        "fanouts": [
+          "grant[3]",
+          "grant[4]",
+          "grant[5]"
+        ]
+      },
+      {
+        "node": "W0_23",
+        "is_po": false,
+        "fanins": [
+          "wtrue_0",
+          "z0_21",
+          "req[21]",
+          "req[22]"
+        ],
+        "fanouts": [
+          "grant[23]",
+          "grant[24]",
+          "grant[25]"
+        ]
+      },
+      {
+        "node": "W0_43",
+        "is_po": false,
+        "fanins": [
+          "wtrue_0",
+          "z0_41",
+          "req[41]",
+          "req[42]"
+        ],
+        "fanouts": [
+          "grant[43]",
+          "grant[44]",
+          "grant[45]"
+        ]
+      },
+      {
+        "node": "W1_3",
+        "is_po": false,
+        "fanins": [
+          "wtrue_1",
+          "req[63]",
+          "req[64]",
+          "req[65]"
+        ],
+        "fanouts": [
+          "grant[66]",
+          "grant[67]",
+          "grant[68]"
+        ]
+      },
+      {
+        "node": "W1_23",
+        "is_po": false,
+        "fanins": [
+          "wtrue_1",
+          "z1_21",
+          "req[84]",
+          "req[85]"
+        ],
+        "fanouts": [
+          "grant[86]",
+          "grant[87]",
+          "grant[88]"
+        ]
+      },
+      {
+        "node": "W1_43",
+        "is_po": false,
+        "fanins": [
+          "wtrue_1",
+          "z1_41",
+          "req[104]",
+          "req[105]"
+        ],
+        "fanouts": [
+          "grant[106]",
+          "grant[107]",
+          "grant[108]"
+        ]
+      }
+    ],
+    "readme_exists": true
+  },
+  "ring_sweep_count": 26,
+  "ring_results": [
+    {
+      "status": "BUILT",
+      "partition": [
+        63,
+        65
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 237,
+      "helper_luts": 108,
+      "breakdown": {
+        "u": 63,
+        "z": 13,
+        "zb": 12,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_63_65_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 237,
+        "edge": 1234,
+        "lev": 35,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 35",
+        "cec": "Networks are equivalent.  Time =     1.98 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_63_65_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_63_65_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 35\nNetworks are equivalent.  Time =     1.98 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        63,
+        65
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 237,
+      "helper_luts": 108,
+      "breakdown": {
+        "u": 63,
+        "z": 13,
+        "zb": 12,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_63_65_fixed.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 237,
+        "edge": 1235,
+        "lev": 35,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1235  cube =   558  lev = 35",
+        "cec": "Networks are equivalent.  Time =     1.52 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_63_65_fixed.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_63_65_fixed.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1235  cube =   558  lev = 35\nNetworks are equivalent.  Time =     1.52 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        64,
+        64
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 239,
+      "helper_luts": 110,
+      "breakdown": {
+        "u": 64,
+        "z": 18,
+        "zb": 8,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_64_64_t22_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 239,
+        "edge": 1230,
+        "lev": 35,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1230  cube =   565  lev = 35",
+        "cec": "Networks are equivalent.  Time =     1.62 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_64_64_t22_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_64_64_t22_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1230  cube =   565  lev = 35\nNetworks are equivalent.  Time =     1.62 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        64,
+        64
+      ],
+      "tails": [
+        1,
+        3
+      ],
+      "S": 2,
+      "total_luts": 239,
+      "helper_luts": 110,
+      "breakdown": {
+        "u": 64,
+        "z": 10,
+        "zb": 15,
+        "ring": 2,
+        "W": 19,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_64_64_t13_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 239,
+        "edge": 1242,
+        "lev": 35,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1242  cube =   565  lev = 35",
+        "cec": "Networks are equivalent.  Time =     1.43 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_64_64_t13_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_64_64_t13_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1242  cube =   565  lev = 35\nNetworks are equivalent.  Time =     1.43 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        64,
+        64
+      ],
+      "tails": [
+        3,
+        1
+      ],
+      "S": 2,
+      "total_luts": 239,
+      "helper_luts": 110,
+      "breakdown": {
+        "u": 64,
+        "z": 10,
+        "zb": 15,
+        "ring": 2,
+        "W": 19,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_64_64_t31_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 239,
+        "edge": 1242,
+        "lev": 35,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1242  cube =   565  lev = 35",
+        "cec": "Networks are equivalent.  Time =     1.42 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_64_64_t31_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_64_64_t31_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1242  cube =   565  lev = 35\nNetworks are equivalent.  Time =     1.42 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        65,
+        63
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 237,
+      "helper_luts": 108,
+      "breakdown": {
+        "u": 63,
+        "z": 13,
+        "zb": 12,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_65_63_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 237,
+        "edge": 1234,
+        "lev": 35,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 35",
+        "cec": "Networks are equivalent.  Time =     1.18 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_65_63_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_65_63_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 35\nNetworks are equivalent.  Time =     1.18 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        61,
+        67
+      ],
+      "tails": [
+        0,
+        2
+      ],
+      "S": 2,
+      "total_luts": 238,
+      "helper_luts": 109,
+      "breakdown": {
+        "u": 63,
+        "z": 12,
+        "zb": 14,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_61_67_t02_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 238,
+        "edge": 1237,
+        "lev": 36,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   238  edge =   1237  cube =   559  lev = 36",
+        "cec": "Networks are equivalent.  Time =     1.96 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_61_67_t02_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_61_67_t02_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   238  edge =   1237  cube =   559  lev = 36\nNetworks are equivalent.  Time =     1.96 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        60,
+        68
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 239,
+      "helper_luts": 110,
+      "breakdown": {
+        "u": 64,
+        "z": 16,
+        "zb": 10,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_60_68_t22_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 239,
+        "edge": 1229,
+        "lev": 37,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1229  cube =   565  lev = 37",
+        "cec": "Networks are equivalent.  Time =     1.44 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_60_68_t22_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_60_68_t22_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1229  cube =   565  lev = 37\nNetworks are equivalent.  Time =     1.44 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        55,
+        73
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 238,
+      "helper_luts": 109,
+      "breakdown": {
+        "u": 63,
+        "z": 16,
+        "zb": 11,
+        "ring": 2,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_55_73_t22_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 238,
+        "edge": 1229,
+        "lev": 39,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   238  edge =   1229  cube =   559  lev = 39",
+        "cec": "Networks are equivalent.  Time =     1.35 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_55_73_t22_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_55_73_t22_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   238  edge =   1229  cube =   559  lev = 39\nNetworks are equivalent.  Time =     1.35 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        53,
+        75
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 238,
+      "helper_luts": 109,
+      "breakdown": {
+        "u": 63,
+        "z": 19,
+        "zb": 8,
+        "ring": 2,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_53_75_t22_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 238,
+        "edge": 1225,
+        "lev": 40,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   238  edge =   1225  cube =   559  lev = 40",
+        "cec": "Networks are equivalent.  Time =     1.21 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_53_75_t22_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_53_75_t22_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   238  edge =   1225  cube =   559  lev = 40\nNetworks are equivalent.  Time =     1.21 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        51,
+        77
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 237,
+      "helper_luts": 108,
+      "breakdown": {
+        "u": 63,
+        "z": 13,
+        "zb": 12,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_51_77_t22_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 237,
+        "edge": 1234,
+        "lev": 41,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 41",
+        "cec": "Networks are equivalent.  Time =     1.22 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_51_77_t22_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_51_77_t22_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 41\nNetworks are equivalent.  Time =     1.22 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        45,
+        83
+      ],
+      "tails": [
+        2,
+        2
+      ],
+      "S": 2,
+      "total_luts": 237,
+      "helper_luts": 108,
+      "breakdown": {
+        "u": 63,
+        "z": 13,
+        "zb": 12,
+        "ring": 2,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_45_83_t22_dp.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 237,
+        "edge": 1234,
+        "lev": 44,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 44",
+        "cec": "Networks are equivalent.  Time =     1.28 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_45_83_t22_dp.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S2_45_83_t22_dp.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 44\nNetworks are equivalent.  Time =     1.28 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        43,
+        43,
+        42
+      ],
+      "tails": [
+        1,
+        1,
+        1
+      ],
+      "S": 3,
+      "total_luts": 240,
+      "helper_luts": 111,
+      "breakdown": {
+        "u": 63,
+        "z": 16,
+        "zb": 10,
+        "ring": 4,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S3_43_43_42_t111.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 240,
+        "edge": 1229,
+        "lev": 27,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1229  cube =   564  lev = 27",
+        "cec": "Networks are equivalent.  Time =     1.01 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_43_43_42_t111.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_43_43_42_t111.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1229  cube =   564  lev = 27\nNetworks are equivalent.  Time =     1.01 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        43,
+        43,
+        42
+      ],
+      "tails": [
+        0,
+        2,
+        1
+      ],
+      "S": 3,
+      "total_luts": 239,
+      "helper_luts": 110,
+      "breakdown": {
+        "u": 63,
+        "z": 14,
+        "zb": 11,
+        "ring": 4,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S3_43_43_42_t021.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 239,
+        "edge": 1237,
+        "lev": 27,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1237  cube =   563  lev = 27",
+        "cec": "Networks are equivalent.  Time =     1.18 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_43_43_42_t021.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_43_43_42_t021.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   239  edge =   1237  cube =   563  lev = 27\nNetworks are equivalent.  Time =     1.18 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        41,
+        41,
+        46
+      ],
+      "tails": [
+        0,
+        0,
+        1
+      ],
+      "S": 3,
+      "total_luts": 240,
+      "helper_luts": 111,
+      "breakdown": {
+        "u": 63,
+        "z": 12,
+        "zb": 14,
+        "ring": 4,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S3_41_41_46_t001.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 240,
+        "edge": 1241,
+        "lev": 28,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1241  cube =   564  lev = 28",
+        "cec": "Networks are equivalent.  Time =     1.00 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_41_41_46_t001.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_41_41_46_t001.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1241  cube =   564  lev = 28\nNetworks are equivalent.  Time =     1.00 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        45,
+        45,
+        38
+      ],
+      "tails": [
+        0,
+        0,
+        2
+      ],
+      "S": 3,
+      "total_luts": 241,
+      "helper_luts": 112,
+      "breakdown": {
+        "u": 63,
+        "z": 19,
+        "zb": 9,
+        "ring": 4,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S3_45_45_38_t002.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 241,
+        "edge": 1230,
+        "lev": 28,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   241  edge =   1230  cube =   566  lev = 28",
+        "cec": "Networks are equivalent.  Time =     1.14 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_45_45_38_t002.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_45_45_38_t002.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   241  edge =   1230  cube =   566  lev = 28\nNetworks are equivalent.  Time =     1.14 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        43,
+        45,
+        40
+      ],
+      "tails": [
+        2,
+        0,
+        1
+      ],
+      "S": 3,
+      "total_luts": 240,
+      "helper_luts": 111,
+      "breakdown": {
+        "u": 63,
+        "z": 16,
+        "zb": 11,
+        "ring": 4,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S3_43_45_40_t201.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 240,
+        "edge": 1232,
+        "lev": 28,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1232  cube =   564  lev = 28",
+        "cec": "Networks are equivalent.  Time =     0.94 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_43_45_40_t201.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S3_43_45_40_t201.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1232  cube =   564  lev = 28\nNetworks are equivalent.  Time =     0.94 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "tails": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "S": 4,
+      "total_luts": 245,
+      "helper_luts": 116,
+      "breakdown": {
+        "u": 64,
+        "z": 24,
+        "zb": 6,
+        "ring": 6,
+        "W": 16,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S4_32_32_32_32_t1100.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 245,
+        "edge": 1229,
+        "lev": 24,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   245  edge =   1229  cube =   574  lev = 24",
+        "cec": "Networks are equivalent.  Time =     1.22 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_32_32_32_32_t1100.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_32_32_32_32_t1100.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   245  edge =   1229  cube =   574  lev = 24\nNetworks are equivalent.  Time =     1.22 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        31,
+        31,
+        33,
+        33
+      ],
+      "tails": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "S": 4,
+      "total_luts": 243,
+      "helper_luts": 114,
+      "breakdown": {
+        "u": 62,
+        "z": 22,
+        "zb": 8,
+        "ring": 6,
+        "W": 16,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S4_31_31_33_33_t0011.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 243,
+        "edge": 1225,
+        "lev": 23,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   243  edge =   1225  cube =   567  lev = 23",
+        "cec": "Networks are equivalent.  Time =     1.01 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_31_31_33_33_t0011.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_31_31_33_33_t0011.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   243  edge =   1225  cube =   567  lev = 23\nNetworks are equivalent.  Time =     1.01 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        31,
+        31,
+        31,
+        35
+      ],
+      "tails": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "S": 4,
+      "total_luts": 242,
+      "helper_luts": 113,
+      "breakdown": {
+        "u": 62,
+        "z": 21,
+        "zb": 8,
+        "ring": 6,
+        "W": 16,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S4_31_31_31_35_t0002.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 242,
+        "edge": 1229,
+        "lev": 23,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   242  edge =   1229  cube =   566  lev = 23",
+        "cec": "Networks are equivalent.  Time =     1.20 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_31_31_31_35_t0002.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_31_31_31_35_t0002.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   242  edge =   1229  cube =   566  lev = 23\nNetworks are equivalent.  Time =     1.20 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        35,
+        35,
+        35,
+        23
+      ],
+      "tails": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "S": 4,
+      "total_luts": 240,
+      "helper_luts": 111,
+      "breakdown": {
+        "u": 62,
+        "z": 11,
+        "zb": 14,
+        "ring": 6,
+        "W": 18,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S4_35_35_35_23_t0002.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 240,
+        "edge": 1238,
+        "lev": 25,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1238  cube =   564  lev = 25",
+        "cec": "Networks are equivalent.  Time =     0.94 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_35_35_35_23_t0002.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_35_35_35_23_t0002.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   240  edge =   1238  cube =   564  lev = 25\nNetworks are equivalent.  Time =     0.94 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        30,
+        30,
+        35,
+        33
+      ],
+      "tails": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "S": 4,
+      "total_luts": 244,
+      "helper_luts": 115,
+      "breakdown": {
+        "u": 63,
+        "z": 19,
+        "zb": 10,
+        "ring": 6,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S4_30_30_35_33_t0001.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 244,
+        "edge": 1229,
+        "lev": 24,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   244  edge =   1229  cube =   569  lev = 24",
+        "cec": "Networks are equivalent.  Time =     1.22 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_30_30_35_33_t0001.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S4_30_30_35_33_t0001.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   244  edge =   1229  cube =   569  lev = 24\nNetworks are equivalent.  Time =     1.22 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        25,
+        25,
+        25,
+        25,
+        28
+      ],
+      "tails": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "S": 5,
+      "total_luts": 245,
+      "helper_luts": 116,
+      "breakdown": {
+        "u": 62,
+        "z": 21,
+        "zb": 10,
+        "ring": 8,
+        "W": 15,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S5_25_25_25_25_28_t00001.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 245,
+        "edge": 1231,
+        "lev": 22,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   245  edge =   1231  cube =   572  lev = 22",
+        "cec": "Networks are equivalent.  Time =     1.62 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_25_25_25_28_t00001.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_25_25_25_28_t00001.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   245  edge =   1231  cube =   572  lev = 22\nNetworks are equivalent.  Time =     1.62 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        25,
+        25,
+        25,
+        27,
+        26
+      ],
+      "tails": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "S": 5,
+      "total_luts": 244,
+      "helper_luts": 115,
+      "breakdown": {
+        "u": 62,
+        "z": 16,
+        "zb": 12,
+        "ring": 8,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S5_25_25_25_27_26_t00010.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 244,
+        "edge": 1236,
+        "lev": 22,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   244  edge =   1236  cube =   570  lev = 22",
+        "cec": "Networks are equivalent.  Time =     1.43 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_25_25_27_26_t00010.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_25_25_27_26_t00010.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   244  edge =   1236  cube =   570  lev = 22\nNetworks are equivalent.  Time =     1.43 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        25,
+        25,
+        27,
+        25,
+        26
+      ],
+      "tails": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "S": 5,
+      "total_luts": 244,
+      "helper_luts": 115,
+      "breakdown": {
+        "u": 62,
+        "z": 16,
+        "zb": 12,
+        "ring": 8,
+        "W": 17,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S5_25_25_27_25_26_t00100.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 244,
+        "edge": 1236,
+        "lev": 22,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   244  edge =   1236  cube =   570  lev = 22",
+        "cec": "Networks are equivalent.  Time =     1.27 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_25_27_25_26_t00100.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_25_27_25_26_t00100.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   244  edge =   1236  cube =   570  lev = 22\nNetworks are equivalent.  Time =     1.27 sec"
+      }
+    },
+    {
+      "status": "BUILT",
+      "partition": [
+        25,
+        30,
+        25,
+        25,
+        23
+      ],
+      "tails": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "S": 5,
+      "total_luts": 245,
+      "helper_luts": 116,
+      "breakdown": {
+        "u": 62,
+        "z": 20,
+        "zb": 10,
+        "ring": 8,
+        "W": 16,
+        "anyGrant_helpers": 0
+      },
+      "path": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S5_25_30_25_25_23_t00001.blif",
+      "abc": {
+        "returncode": 0,
+        "equivalent": true,
+        "nd": 245,
+        "edge": 1230,
+        "lev": 25,
+        "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   245  edge =   1230  cube =   572  lev = 25",
+        "cec": "Networks are equivalent.  Time =     1.01 sec",
+        "raw_tail": "======== ABC command line \"read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_30_25_25_23_t00001.blif; print_stats; cec C:/Users/jaret/.gemini/antigravity/scratch/syndicate-chip-synth/lsils-benchmarks/random_control/arbiter.aig C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/candidates/ring_S5_25_30_25_25_23_t00001.blif\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\narbiter                       : i/o =  256/  129  lat =    0  nd =   245  edge =   1230  cube =   572  lev = 25\nNetworks are equivalent.  Time =     1.01 sec"
+      }
+    }
+  ],
+  "abc_probes": [
+    {
+      "probe": "mfs2_deep",
+      "nd": 237,
+      "lev": 35,
+      "equivalent": true,
+      "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1253  cube =   556  lev = 35",
+      "cec": "Networks are equivalent.  Time =     1.38 sec",
+      "blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\abc_mfs2_deep.blif"
+    },
+    {
+      "probe": "lutpack_n6_z",
+      "nd": 237,
+      "lev": 35,
+      "equivalent": false,
+      "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1253  aig  =  1605  lev = 35",
+      "cec": "",
+      "blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\abc_lutpack_n6_z.blif"
+    },
+    {
+      "probe": "mfs2_then_lutpack",
+      "nd": 237,
+      "lev": 35,
+      "equivalent": false,
+      "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1253  aig  =  1016  lev = 35",
+      "cec": "",
+      "blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\abc_mfs2_then_lutpack.blif"
+    },
+    {
+      "probe": "if_k6_a",
+      "nd": 237,
+      "lev": 35,
+      "equivalent": false,
+      "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1253  aig  =  1605  lev = 35",
+      "cec": "",
+      "blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\abc_if_k6_a.blif"
+    },
+    {
+      "probe": "resyn2_if_k6",
+      "nd": null,
+      "lev": null,
+      "equivalent": false,
+      "print_stats": "",
+      "cec": "",
+      "blif": null
+    }
+  ],
+  "pysat_seam_resynthesis": {
+    "elapsed_s": 29.09,
+    "cegar_windows_tested": 11,
+    "cegar_results": [
+      {
+        "window_name": "seam_z1_63_ring",
+        "nodes": [
+          "anyGrant",
+          "wtrue_0",
+          "wtrue_1",
+          "z1_63"
+        ],
+        "k": 4,
+        "target_r": 3,
+        "n_inputs": 10,
+        "p_outputs": 4,
+        "is_convex": true,
+        "status": "TIMEOUT",
+        "iters": 22,
+        "num_cex": 42,
+        "elapsed_s": 6.055
+      },
+      {
+        "window_name": "seam_z1_63_g127",
+        "nodes": [
+          "grant[126]",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "k": 4,
+        "target_r": 3,
+        "n_inputs": 11,
+        "p_outputs": 4,
+        "is_convex": true,
+        "status": "UNSAT_PROVEN",
+        "iters": 11,
+        "num_cex": 31,
+        "elapsed_s": 1.154
+      },
+      {
+        "window_name": "seam_wtrue0_g0_g1",
+        "nodes": [
+          "grant[0]",
+          "grant[1]",
+          "wtrue_0"
+        ],
+        "k": 3,
+        "target_r": 2,
+        "n_inputs": 10,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "UNSAT_PROVEN",
+        "iters": 22,
+        "num_cex": 41,
+        "elapsed_s": 1.644
+      },
+      {
+        "window_name": "seam_wtrue1_g63_g64",
+        "nodes": [
+          "grant[63]",
+          "grant[64]",
+          "wtrue_1"
+        ],
+        "k": 3,
+        "target_r": 2,
+        "n_inputs": 10,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "UNSAT_PROVEN",
+        "iters": 1,
+        "num_cex": 21,
+        "elapsed_s": 0.179
+      },
+      {
+        "window_name": "seam_u0_2_W0_3",
+        "nodes": [
+          "W0_3",
+          "grant[3]",
+          "grant[4]",
+          "u0_2"
+        ],
+        "k": 4,
+        "target_r": 3,
+        "n_inputs": 11,
+        "p_outputs": 4,
+        "is_convex": false,
+        "status": "NON_CONVEX_SKIPPED",
+        "iters": 0,
+        "num_cex": 0,
+        "elapsed_s": 0.0
+      },
+      {
+        "window_name": "seam_W0_3_g3_g4_g5",
+        "nodes": [
+          "W0_3",
+          "grant[3]",
+          "grant[4]",
+          "grant[5]"
+        ],
+        "k": 4,
+        "target_r": 3,
+        "n_inputs": 12,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "MAX_ITERS",
+        "iters": 60,
+        "num_cex": 77,
+        "elapsed_s": 5.342
+      },
+      {
+        "window_name": "seam_W0_23_g23_g24",
+        "nodes": [
+          "W0_23",
+          "grant[23]",
+          "grant[24]"
+        ],
+        "k": 3,
+        "target_r": 2,
+        "n_inputs": 9,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "UNSAT_PROVEN",
+        "iters": 52,
+        "num_cex": 65,
+        "elapsed_s": 2.722
+      },
+      {
+        "window_name": "seam_W1_3_g66_g67",
+        "nodes": [
+          "W1_3",
+          "grant[66]",
+          "grant[67]"
+        ],
+        "k": 3,
+        "target_r": 2,
+        "n_inputs": 10,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "MAX_ITERS",
+        "iters": 60,
+        "num_cex": 74,
+        "elapsed_s": 3.753
+      },
+      {
+        "window_name": "seam_z0_6_W0_3_g6",
+        "nodes": [
+          "W0_3",
+          "grant[6]",
+          "z0_6"
+        ],
+        "k": 3,
+        "target_r": 2,
+        "n_inputs": 9,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "UNSAT_PROVEN",
+        "iters": 4,
+        "num_cex": 19,
+        "elapsed_s": 1.673
+      },
+      {
+        "window_name": "seam_z1_61_z1_63_anyGrant",
+        "nodes": [
+          "anyGrant",
+          "z1_61",
+          "z1_63"
+        ],
+        "k": 3,
+        "target_r": 2,
+        "n_inputs": 13,
+        "p_outputs": 3,
+        "is_convex": true,
+        "status": "UNSAT_PROVEN",
+        "iters": 0,
+        "num_cex": 20,
+        "elapsed_s": 0.303
+      },
+      {
+        "window_name": "seam_z0_61_z1_63_w0_w1_ag",
+        "nodes": [
+          "anyGrant",
+          "wtrue_0",
+          "wtrue_1",
+          "z0_61",
+          "z1_63"
+        ],
+        "k": 5,
+        "target_r": 4,
+        "n_inputs": 15,
+        "p_outputs": 5,
+        "is_convex": true,
+        "status": "TIMEOUT",
+        "iters": 10,
+        "num_cex": 44,
+        "elapsed_s": 6.003
+      }
+    ],
+    "found_improvements": []
+  },
+  "best_equivalent_candidate": {
+    "source": "ring_generator",
+    "partition": [
+      63,
+      65
+    ],
+    "tails": [
+      2,
+      2
+    ],
+    "nd": 237,
+    "lev": 35,
+    "blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\epfl_idea_workers\\candidates\\ring_S2_63_65_dp.blif",
+    "print_stats": "arbiter                       : i/o =  256/  129  lat =    0  nd =   237  edge =   1234  cube =   558  lev = 35",
+    "cec": "Networks are equivalent.  Time =     1.98 sec"
+  },
+  "achieved_le_236": false,
+  "best_blif_saved": null,
+  "best_blif_abc_verify": null,
+  "total_elapsed_s": 79.563
+}

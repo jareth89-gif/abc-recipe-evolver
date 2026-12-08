@@ -1,0 +1,1560 @@
+{
+  "baseline_blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr106_max_size_2027.blif",
+  "baseline_lut_count": 510,
+  "inputs": 512,
+  "outputs": 130,
+  "fanin_hist": {
+    "3": 1,
+    "4": 1,
+    "5": 374,
+    "6": 134
+  },
+  "chain_summary": {
+    "c01": {
+      "count": 63,
+      "first": "c01_0",
+      "first_fanins": [
+        "in0[0]",
+        "in1[0]",
+        "in0[1]",
+        "in1[1]",
+        "in0[2]",
+        "in1[2]"
+      ],
+      "last": "c01_62",
+      "last_fanins": [
+        "c01_61",
+        "in0[125]",
+        "in1[125]",
+        "in0[126]",
+        "in1[126]"
+      ],
+      "last_fanouts": [
+        "c01_full"
+      ]
+    },
+    "c02": {
+      "count": 63,
+      "first": "c02_0",
+      "first_fanins": [
+        "in0[0]",
+        "in2[0]",
+        "in0[1]",
+        "in2[1]",
+        "in0[2]",
+        "in2[2]"
+      ],
+      "last": "c02_62",
+      "last_fanins": [
+        "c02_61",
+        "in0[125]",
+        "in2[125]",
+        "in0[126]",
+        "in2[126]"
+      ],
+      "last_fanouts": [
+        "w2"
+      ]
+    },
+    "c03": {
+      "count": 63,
+      "first": "c03_0",
+      "first_fanins": [
+        "in0[0]",
+        "in3[0]",
+        "in0[1]",
+        "in3[1]",
+        "in0[2]",
+        "in3[2]"
+      ],
+      "last": "c03_62",
+      "last_fanins": [
+        "c03_61",
+        "in0[125]",
+        "in3[125]",
+        "in0[126]",
+        "in3[126]"
+      ],
+      "last_fanouts": [
+        "address[1]"
+      ]
+    },
+    "c12": {
+      "count": 63,
+      "first": "c12_0",
+      "first_fanins": [
+        "in1[0]",
+        "in2[0]",
+        "in1[1]",
+        "in2[1]",
+        "in1[2]",
+        "in2[2]"
+      ],
+      "last": "c12_62",
+      "last_fanins": [
+        "c12_61",
+        "in1[125]",
+        "in2[125]",
+        "in1[126]",
+        "in2[126]"
+      ],
+      "last_fanouts": [
+        "w2"
+      ]
+    },
+    "c13": {
+      "count": 63,
+      "first": "c13_0",
+      "first_fanins": [
+        "in1[0]",
+        "in3[0]",
+        "in1[1]",
+        "in3[1]",
+        "in1[2]",
+        "in3[2]"
+      ],
+      "last": "c13_62",
+      "last_fanins": [
+        "c13_61",
+        "in1[125]",
+        "in3[125]",
+        "in1[126]",
+        "in3[126]"
+      ],
+      "last_fanouts": [
+        "address[1]"
+      ]
+    },
+    "c23": {
+      "count": 63,
+      "first": "c23_0",
+      "first_fanins": [
+        "in2[0]",
+        "in3[0]",
+        "in2[1]",
+        "in3[1]",
+        "in2[2]",
+        "in3[2]"
+      ],
+      "last": "c23_62",
+      "last_fanins": [
+        "c23_61",
+        "in2[125]",
+        "in3[125]",
+        "in2[126]",
+        "in3[126]"
+      ],
+      "last_fanouts": [
+        "address[0]"
+      ]
+    }
+  },
+  "underfilled_lt5": {
+    "result[127]": {
+      "num_fanins": 4,
+      "fanins": [
+        "in0[127]",
+        "in1[127]",
+        "in2[127]",
+        "in3[127]"
+      ],
+      "fanouts": []
+    },
+    "c01_full": {
+      "num_fanins": 3,
+      "fanins": [
+        "c01_62",
+        "in0[127]",
+        "in1[127]"
+      ],
+      "fanouts": [
+        "address[0]"
+      ]
+    }
+  },
+  "seam_info": {
+    "c01_full": {
+      "level": 64,
+      "num_fanins": 3,
+      "fanins": [
+        "c01_62",
+        "in0[127]",
+        "in1[127]"
+      ],
+      "num_fanouts": 1,
+      "fanouts_head": [
+        "address[0]"
+      ],
+      "tt_hex": "0x8e"
+    },
+    "w2": {
+      "level": 64,
+      "num_fanins": 5,
+      "fanins": [
+        "c02_62",
+        "c12_62",
+        "in0[127]",
+        "in1[127]",
+        "in2[127]"
+      ],
+      "num_fanouts": 1,
+      "fanouts_head": [
+        "address[1]"
+      ],
+      "tt_hex": "0x8000fac8"
+    },
+    "address[1]": {
+      "level": 65,
+      "num_fanins": 6,
+      "fanins": [
+        "w2",
+        "c03_62",
+        "c13_62",
+        "in0[127]",
+        "in1[127]",
+        "in3[127]"
+      ],
+      "num_fanouts": 128,
+      "fanouts_head": [
+        "result[0]",
+        "result[1]",
+        "result[2]",
+        "result[3]",
+        "result[4]",
+        "result[5]"
+      ],
+      "tt_hex": "0xeaaaaaaaffeefaea"
+    },
+    "address[0]": {
+      "level": 66,
+      "num_fanins": 5,
+      "fanins": [
+        "address[1]",
+        "c01_full",
+        "c23_62",
+        "in2[127]",
+        "in3[127]"
+      ],
+      "num_fanouts": 127,
+      "fanouts_head": [
+        "result[0]",
+        "result[1]",
+        "result[2]",
+        "result[3]",
+        "result[4]",
+        "result[5]"
+      ],
+      "tt_hex": "0xe444eee4"
+    }
+  },
+  "reachability_cuts": {
+    "level_0": {
+      "wires": [
+        "c01_0",
+        "c02_0",
+        "c03_0",
+        "c12_0",
+        "c13_0",
+        "c23_0"
+      ],
+      "reachable_count": 24,
+      "total_states": 64,
+      "sdc_fraction": 0.625,
+      "reachable_masks": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        10,
+        11,
+        15,
+        24,
+        26,
+        30,
+        31,
+        32,
+        33,
+        37,
+        39,
+        48,
+        52,
+        53,
+        55,
+        56,
+        60,
+        62,
+        63
+      ]
+    },
+    "level_61": {
+      "wires": [
+        "c01_61",
+        "c02_61",
+        "c03_61",
+        "c12_61",
+        "c13_61",
+        "c23_61"
+      ],
+      "reachable_count": 24,
+      "total_states": 64,
+      "sdc_fraction": 0.625,
+      "reachable_masks": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        10,
+        11,
+        15,
+        24,
+        26,
+        30,
+        31,
+        32,
+        33,
+        37,
+        39,
+        48,
+        52,
+        53,
+        55,
+        56,
+        60,
+        62,
+        63
+      ]
+    },
+    "level_62": {
+      "wires": [
+        "c01_62",
+        "c02_62",
+        "c03_62",
+        "c12_62",
+        "c13_62",
+        "c23_62"
+      ],
+      "reachable_count": 24,
+      "total_states": 64,
+      "sdc_fraction": 0.625,
+      "reachable_masks": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        10,
+        11,
+        15,
+        24,
+        26,
+        30,
+        31,
+        32,
+        33,
+        37,
+        39,
+        48,
+        52,
+        53,
+        55,
+        56,
+        60,
+        62,
+        63
+      ]
+    }
+  },
+  "node_dc_profiles": [
+    {
+      "node": "c01_full",
+      "fanins": [
+        "c01_62",
+        "in0[127]",
+        "in1[127]"
+      ],
+      "num_fanins": 3,
+      "fanouts": [
+        "address[0]"
+      ],
+      "total_minterms": 8,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 8,
+      "forced_0": 4,
+      "forced_1": 4
+    },
+    {
+      "node": "w2",
+      "fanins": [
+        "c02_62",
+        "c12_62",
+        "in0[127]",
+        "in1[127]",
+        "in2[127]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "address[1]"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 22,
+      "forced_1": 10
+    },
+    {
+      "node": "address[1]",
+      "fanins": [
+        "w2",
+        "c03_62",
+        "c13_62",
+        "in0[127]",
+        "in1[127]",
+        "in3[127]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [
+        "result[0]",
+        "result[1]",
+        "result[2]",
+        "result[3]",
+        "result[4]",
+        "result[5]",
+        "result[6]",
+        "result[7]",
+        "result[8]",
+        "result[9]",
+        "result[10]",
+        "result[11]",
+        "result[12]",
+        "result[13]",
+        "result[14]",
+        "result[15]",
+        "result[16]",
+        "result[17]",
+        "result[18]",
+        "result[19]",
+        "result[20]",
+        "result[21]",
+        "result[22]",
+        "result[23]",
+        "result[24]",
+        "result[25]",
+        "result[26]",
+        "result[27]",
+        "result[28]",
+        "result[29]",
+        "result[30]",
+        "result[31]",
+        "result[32]",
+        "result[33]",
+        "result[34]",
+        "result[35]",
+        "result[36]",
+        "result[37]",
+        "result[38]",
+        "result[39]",
+        "result[40]",
+        "result[41]",
+        "result[42]",
+        "result[43]",
+        "result[44]",
+        "result[45]",
+        "result[46]",
+        "result[47]",
+        "result[48]",
+        "result[49]",
+        "result[50]",
+        "result[51]",
+        "result[52]",
+        "result[53]",
+        "result[54]",
+        "result[55]",
+        "result[56]",
+        "result[57]",
+        "result[58]",
+        "result[59]",
+        "result[60]",
+        "result[61]",
+        "result[62]",
+        "result[63]",
+        "result[64]",
+        "result[65]",
+        "result[66]",
+        "result[67]",
+        "result[68]",
+        "result[69]",
+        "result[70]",
+        "result[71]",
+        "result[72]",
+        "result[73]",
+        "result[74]",
+        "result[75]",
+        "result[76]",
+        "result[77]",
+        "result[78]",
+        "result[79]",
+        "result[80]",
+        "result[81]",
+        "result[82]",
+        "result[83]",
+        "result[84]",
+        "result[85]",
+        "result[86]",
+        "result[87]",
+        "result[88]",
+        "result[89]",
+        "result[90]",
+        "result[91]",
+        "result[92]",
+        "result[93]",
+        "result[94]",
+        "result[95]",
+        "result[96]",
+        "result[97]",
+        "result[98]",
+        "result[99]",
+        "result[100]",
+        "result[101]",
+        "result[102]",
+        "result[103]",
+        "result[104]",
+        "result[105]",
+        "result[106]",
+        "result[107]",
+        "result[108]",
+        "result[109]",
+        "result[110]",
+        "result[111]",
+        "result[112]",
+        "result[113]",
+        "result[114]",
+        "result[115]",
+        "result[116]",
+        "result[117]",
+        "result[118]",
+        "result[119]",
+        "result[120]",
+        "result[121]",
+        "result[122]",
+        "result[123]",
+        "result[124]",
+        "result[125]",
+        "result[126]",
+        "address[0]"
+      ],
+      "total_minterms": 64,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64,
+      "forced_0": 22,
+      "forced_1": 42
+    },
+    {
+      "node": "address[0]",
+      "fanins": [
+        "address[1]",
+        "c01_full",
+        "c23_62",
+        "in2[127]",
+        "in3[127]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "result[0]",
+        "result[1]",
+        "result[2]",
+        "result[3]",
+        "result[4]",
+        "result[5]",
+        "result[6]",
+        "result[7]",
+        "result[8]",
+        "result[9]",
+        "result[10]",
+        "result[11]",
+        "result[12]",
+        "result[13]",
+        "result[14]",
+        "result[15]",
+        "result[16]",
+        "result[17]",
+        "result[18]",
+        "result[19]",
+        "result[20]",
+        "result[21]",
+        "result[22]",
+        "result[23]",
+        "result[24]",
+        "result[25]",
+        "result[26]",
+        "result[27]",
+        "result[28]",
+        "result[29]",
+        "result[30]",
+        "result[31]",
+        "result[32]",
+        "result[33]",
+        "result[34]",
+        "result[35]",
+        "result[36]",
+        "result[37]",
+        "result[38]",
+        "result[39]",
+        "result[40]",
+        "result[41]",
+        "result[42]",
+        "result[43]",
+        "result[44]",
+        "result[45]",
+        "result[46]",
+        "result[47]",
+        "result[48]",
+        "result[49]",
+        "result[50]",
+        "result[51]",
+        "result[52]",
+        "result[53]",
+        "result[54]",
+        "result[55]",
+        "result[56]",
+        "result[57]",
+        "result[58]",
+        "result[59]",
+        "result[60]",
+        "result[61]",
+        "result[62]",
+        "result[63]",
+        "result[64]",
+        "result[65]",
+        "result[66]",
+        "result[67]",
+        "result[68]",
+        "result[69]",
+        "result[70]",
+        "result[71]",
+        "result[72]",
+        "result[73]",
+        "result[74]",
+        "result[75]",
+        "result[76]",
+        "result[77]",
+        "result[78]",
+        "result[79]",
+        "result[80]",
+        "result[81]",
+        "result[82]",
+        "result[83]",
+        "result[84]",
+        "result[85]",
+        "result[86]",
+        "result[87]",
+        "result[88]",
+        "result[89]",
+        "result[90]",
+        "result[91]",
+        "result[92]",
+        "result[93]",
+        "result[94]",
+        "result[95]",
+        "result[96]",
+        "result[97]",
+        "result[98]",
+        "result[99]",
+        "result[100]",
+        "result[101]",
+        "result[102]",
+        "result[103]",
+        "result[104]",
+        "result[105]",
+        "result[106]",
+        "result[107]",
+        "result[108]",
+        "result[109]",
+        "result[110]",
+        "result[111]",
+        "result[112]",
+        "result[113]",
+        "result[114]",
+        "result[115]",
+        "result[116]",
+        "result[117]",
+        "result[118]",
+        "result[119]",
+        "result[120]",
+        "result[121]",
+        "result[122]",
+        "result[123]",
+        "result[124]",
+        "result[125]",
+        "result[126]"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c01_62",
+      "fanins": [
+        "c01_61",
+        "in0[125]",
+        "in1[125]",
+        "in0[126]",
+        "in1[126]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "c01_full"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c02_62",
+      "fanins": [
+        "c02_61",
+        "in0[125]",
+        "in2[125]",
+        "in0[126]",
+        "in2[126]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "w2"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c03_62",
+      "fanins": [
+        "c03_61",
+        "in0[125]",
+        "in3[125]",
+        "in0[126]",
+        "in3[126]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "address[1]"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c12_62",
+      "fanins": [
+        "c12_61",
+        "in1[125]",
+        "in2[125]",
+        "in1[126]",
+        "in2[126]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "w2"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c13_62",
+      "fanins": [
+        "c13_61",
+        "in1[125]",
+        "in3[125]",
+        "in1[126]",
+        "in3[126]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "address[1]"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c23_62",
+      "fanins": [
+        "c23_61",
+        "in2[125]",
+        "in3[125]",
+        "in2[126]",
+        "in3[126]"
+      ],
+      "num_fanins": 5,
+      "fanouts": [
+        "address[0]"
+      ],
+      "total_minterms": 32,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 32,
+      "forced_0": 16,
+      "forced_1": 16
+    },
+    {
+      "node": "c01_0",
+      "fanins": [
+        "in0[0]",
+        "in1[0]",
+        "in0[1]",
+        "in1[1]",
+        "in0[2]",
+        "in1[2]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [
+        "c01_1"
+      ],
+      "total_minterms": 64,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64,
+      "forced_0": 28,
+      "forced_1": 36
+    },
+    {
+      "node": "c02_0",
+      "fanins": [
+        "in0[0]",
+        "in2[0]",
+        "in0[1]",
+        "in2[1]",
+        "in0[2]",
+        "in2[2]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [
+        "c02_1"
+      ],
+      "total_minterms": 64,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64,
+      "forced_0": 28,
+      "forced_1": 36
+    },
+    {
+      "node": "result[0]",
+      "fanins": [
+        "address[1]",
+        "address[0]",
+        "in0[0]",
+        "in1[0]",
+        "in2[0]",
+        "in3[0]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64,
+      "forced_0": 32,
+      "forced_1": 32
+    },
+    {
+      "node": "result[126]",
+      "fanins": [
+        "address[1]",
+        "address[0]",
+        "in0[126]",
+        "in1[126]",
+        "in2[126]",
+        "in3[126]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 64,
+      "forced_0": 32,
+      "forced_1": 32
+    },
+    {
+      "node": "result[127]",
+      "fanins": [
+        "in0[127]",
+        "in1[127]",
+        "in2[127]",
+        "in3[127]"
+      ],
+      "num_fanins": 4,
+      "fanouts": [],
+      "total_minterms": 16,
+      "tfi_sdc": 0,
+      "tfo_odc": 0,
+      "exact_care": 16,
+      "forced_0": 15,
+      "forced_1": 1
+    }
+  ],
+  "support_reduction_checks": [
+    {
+      "node": "c01_full",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 3
+    },
+    {
+      "node": "w2",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "address[1]",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 6
+    },
+    {
+      "node": "address[0]",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c01_62",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c02_62",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c03_62",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c12_62",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c13_62",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c23_62",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 5
+    },
+    {
+      "node": "c01_0",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 6
+    },
+    {
+      "node": "c02_0",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 6
+    },
+    {
+      "node": "result[0]",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 6
+    },
+    {
+      "node": "result[126]",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 6
+    },
+    {
+      "node": "result[127]",
+      "status": "UNSAT_ALL",
+      "orig_fanins": 4
+    }
+  ],
+  "fanout1_2to1_checks": [
+    {
+      "u": "c01_62",
+      "v": "c01_full",
+      "X_size": 7,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 127
+    },
+    {
+      "u": "c01_full",
+      "v": "address[0]",
+      "X_size": 7,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 127
+    },
+    {
+      "u": "c23_62",
+      "v": "address[0]",
+      "X_size": 9,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 466
+    },
+    {
+      "u": "c02_62",
+      "v": "w2",
+      "X_size": 9,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 466
+    },
+    {
+      "u": "c12_62",
+      "v": "w2",
+      "X_size": 9,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 466
+    },
+    {
+      "u": "w2",
+      "v": "address[1]",
+      "X_size": 8,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 247
+    },
+    {
+      "u": "c03_62",
+      "v": "address[1]",
+      "X_size": 10,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 848
+    },
+    {
+      "u": "c13_62",
+      "v": "address[1]",
+      "X_size": 10,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 848
+    },
+    {
+      "u": "c01_0",
+      "v": "c01_1",
+      "X_size": 10,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 848
+    },
+    {
+      "u": "c01_61",
+      "v": "c01_62",
+      "X_size": 9,
+      "status": "UNSAT_ALL",
+      "tested_subsets": 466
+    }
+  ],
+  "target_a_top_seam": [
+    {
+      "label": "A_3to2_c02_c12_w2",
+      "k": 3,
+      "r": 2,
+      "X_size": 11,
+      "Y": [
+        "w2"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 11,
+      "p": 1,
+      "iters": 11,
+      "num_cex": 135,
+      "elapsed_s": 12.287
+    },
+    {
+      "label": "A_3to2_c01_61_62_full",
+      "k": 3,
+      "r": 2,
+      "X_size": 11,
+      "Y": [
+        "c01_full"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 11,
+      "p": 1,
+      "iters": 23,
+      "num_cex": 125,
+      "elapsed_s": 12.2
+    },
+    {
+      "label": "A_4to3_seam_core",
+      "k": 4,
+      "r": 3,
+      "X_size": 10,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 10,
+      "p": 2,
+      "iters": 7,
+      "num_cex": 105,
+      "elapsed_s": 15.271
+    },
+    {
+      "label": "A_4to3_c01_62_full_c23_addr0",
+      "k": 4,
+      "r": 3,
+      "X_size": 15,
+      "Y": [
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 15,
+      "p": 1,
+      "iters": 12,
+      "num_cex": 157,
+      "elapsed_s": 12.176
+    },
+    {
+      "label": "A_4to3_c02_c12_w2_addr1",
+      "k": 4,
+      "r": 3,
+      "X_size": 14,
+      "Y": [
+        "address[1]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 1,
+      "iters": 14,
+      "num_cex": 178,
+      "elapsed_s": 12.004
+    },
+    {
+      "label": "A_4to3_c03_c13_w2_addr1",
+      "k": 4,
+      "r": 3,
+      "X_size": 14,
+      "Y": [
+        "address[1]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 1,
+      "iters": 14,
+      "num_cex": 178,
+      "elapsed_s": 12.192
+    },
+    {
+      "label": "A_5to4_c01_62_seam",
+      "k": 5,
+      "r": 4,
+      "X_size": 14,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 2,
+      "iters": 6,
+      "num_cex": 98,
+      "elapsed_s": 12.211
+    },
+    {
+      "label": "A_5to4_c23_62_seam",
+      "k": 5,
+      "r": 4,
+      "X_size": 14,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 2,
+      "iters": 6,
+      "num_cex": 98,
+      "elapsed_s": 12.206
+    },
+    {
+      "label": "A_5to4_c03_c13_w2_addr1_addr0",
+      "k": 5,
+      "r": 4,
+      "X_size": 16,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 16,
+      "p": 2,
+      "iters": 9,
+      "num_cex": 128,
+      "elapsed_s": 12.228
+    },
+    {
+      "label": "A_5to4_c02_c12_c03_w2_addr1",
+      "k": 5,
+      "r": 4,
+      "X_size": 16,
+      "Y": [
+        "address[1]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 16,
+      "p": 1,
+      "iters": 13,
+      "num_cex": 168,
+      "elapsed_s": 12.429
+    },
+    {
+      "label": "A_6to5_addr1_cone",
+      "k": 6,
+      "r": 5,
+      "X_size": 16,
+      "Y": [
+        "address[1]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 16,
+      "p": 1,
+      "iters": 12,
+      "num_cex": 158,
+      "elapsed_s": 12.546
+    },
+    {
+      "label": "A_6to5_c01_c23_seam",
+      "k": 6,
+      "r": 5,
+      "X_size": 18,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 18,
+      "p": 2,
+      "iters": 6,
+      "num_cex": 98,
+      "elapsed_s": 12.213
+    },
+    {
+      "label": "A_6to5_c03_c13_c23_full_addrs",
+      "k": 6,
+      "r": 5,
+      "X_size": 17,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 17,
+      "p": 2,
+      "iters": 8,
+      "num_cex": 117,
+      "elapsed_s": 12.653
+    },
+    {
+      "label": "A_7to6_c02_c12_c03_c13_w2_addr1_addr0",
+      "k": 7,
+      "r": 6,
+      "X_size": 18,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 18,
+      "p": 2,
+      "iters": 7,
+      "num_cex": 108,
+      "elapsed_s": 12.557
+    },
+    {
+      "label": "A_7to6_c01_c02_c12_seam",
+      "k": 7,
+      "r": 6,
+      "X_size": 16,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 16,
+      "p": 2,
+      "iters": 6,
+      "num_cex": 98,
+      "elapsed_s": 12.665
+    },
+    {
+      "label": "A_7to6_c01_c03_c13_c23_full_addrs",
+      "k": 7,
+      "r": 6,
+      "X_size": 17,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 17,
+      "p": 2,
+      "iters": 7,
+      "num_cex": 107,
+      "elapsed_s": 12.833
+    },
+    {
+      "label": "A_8to7_c02_c12_c03_c13_c23_seam",
+      "k": 8,
+      "r": 7,
+      "X_size": 18,
+      "Y": [
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 18,
+      "p": 2,
+      "iters": 6,
+      "num_cex": 98,
+      "elapsed_s": 12.578
+    },
+    {
+      "label": "A_8to7_top10_minus_c23_addr0",
+      "k": 8,
+      "r": 7,
+      "X_size": 17,
+      "Y": [
+        "c01_full",
+        "address[1]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 17,
+      "p": 2,
+      "iters": 7,
+      "num_cex": 108,
+      "elapsed_s": 12.634
+    }
+  ],
+  "target_b_bottom_and_absorption": [
+    {
+      "label": "B_3to2_addr1_addr0_res127",
+      "k": 3,
+      "r": 2,
+      "X_size": 9,
+      "Y": [
+        "result[127]",
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "UNSAT_PROVEN",
+      "n": 9,
+      "p": 3,
+      "iters": 0,
+      "num_cex": 34,
+      "elapsed_s": 0.725
+    },
+    {
+      "label": "B_5to4_seam_plus_res127",
+      "k": 5,
+      "r": 4,
+      "X_size": 10,
+      "Y": [
+        "result[127]",
+        "address[1]",
+        "address[0]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 10,
+      "p": 3,
+      "iters": 8,
+      "num_cex": 115,
+      "elapsed_s": 25.309
+    },
+    {
+      "label": "B_5to4_seam_plus_res126",
+      "k": 5,
+      "r": 4,
+      "X_size": 14,
+      "Y": [
+        "address[1]",
+        "address[0]",
+        "result[126]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 3,
+      "iters": 6,
+      "num_cex": 97,
+      "elapsed_s": 20.637
+    },
+    {
+      "label": "B_6to5_seam_plus_res126_res127",
+      "k": 6,
+      "r": 5,
+      "X_size": 14,
+      "Y": [
+        "result[127]",
+        "address[1]",
+        "address[0]",
+        "result[126]"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 4,
+      "iters": 6,
+      "num_cex": 97,
+      "elapsed_s": 20.806
+    },
+    {
+      "label": "B_4to3_c01_60_61_62_full",
+      "k": 4,
+      "r": 3,
+      "X_size": 15,
+      "Y": [
+        "c01_full"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 15,
+      "p": 1,
+      "iters": 20,
+      "num_cex": 144,
+      "elapsed_s": 15.41
+    },
+    {
+      "label": "B_3to2_lsb_3op_c01_c02_c12_0",
+      "k": 3,
+      "r": 2,
+      "X_size": 9,
+      "Y": [
+        "c01_0",
+        "c02_0",
+        "c12_0"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 9,
+      "p": 3,
+      "iters": 10,
+      "num_cex": 48,
+      "elapsed_s": 9.901
+    },
+    {
+      "label": "B_6to5_lsb_3op_lvl0_lvl1",
+      "k": 6,
+      "r": 5,
+      "X_size": 15,
+      "Y": [
+        "c01_1",
+        "c02_1",
+        "c12_1"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 15,
+      "p": 3,
+      "iters": 26,
+      "num_cex": 64,
+      "elapsed_s": 20.35
+    },
+    {
+      "label": "B_6to5_lsb_all6_lvl0",
+      "k": 6,
+      "r": 5,
+      "X_size": 12,
+      "Y": [
+        "c01_0",
+        "c23_0",
+        "c02_0",
+        "c03_0",
+        "c12_0",
+        "c13_0"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 12,
+      "p": 6,
+      "iters": 24,
+      "num_cex": 60,
+      "elapsed_s": 15.372
+    },
+    {
+      "label": "B_3to2_c01_0_1_2",
+      "k": 3,
+      "r": 2,
+      "X_size": 14,
+      "Y": [
+        "c01_2"
+      ],
+      "is_convex": true,
+      "status": "TIMEOUT",
+      "n": 14,
+      "p": 1,
+      "iters": 35,
+      "num_cex": 75,
+      "elapsed_s": 9.963
+    }
+  ],
+  "target_c_abc_polish": [
+    {
+      "recipe": "mfs2_lutpack",
+      "returncode": 0,
+      "timed_out": false,
+      "nd_count": 510,
+      "stdout": "======== ABC command line \"read_lut C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/_tmp_lut6.lib; read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/peer_pr_baselines/pr106_max_size_2027.blif; mfs2 -W 20 -F 500 -M 5000; lutpack -S 2; write_blif C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/_tmp_abc_max_cand.blif; topo; print_stats; print_fanio\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\nmax                           : i/o =  512/  130  lat =    0  nd =   510  edge =   2681  aig  =  7797  lev = 67\nThe distribution of fanins and fanouts in the network:\n         Number   Nodes with fanin  Nodes with fanout\n              1 :                            508  \n              3 :            1                    \n              4 :            1                    \n              5 :          374                    \n              6 :          134                    \n      100 - 199 :                              2  \nFanins: Max = 6. Ave = 5.26.  Fanouts: Max = 129. Ave =  1.50.\n"
+    },
+    {
+      "recipe": "satlut_N48_C500",
+      "returncode": 0,
+      "timed_out": false,
+      "nd_count": 510,
+      "stdout": "======== ABC command line \"read_lut C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/_tmp_lut6.lib; read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/peer_pr_baselines/pr106_max_size_2027.blif; &get -m; &satlut -N 48 -C 500 -v; &put; write_blif C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/_tmp_abc_max_cand.blif; topo; print_stats; print_fanio\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\nParameters: WinSize = 48 AIG nodes.  Conf = 500.  DelayMax = 0.\nTried = 510. Used = 0. HashWin = 6. SmallWin = 0. LargeWin = 0. IterOut = 0.  SAT runs = 1006.\nRuntime breakdown:\nWin    =     0.00 sec (  1.55 %)\nCut    =     0.07 sec ( 26.74 %)\nSat    =     0.11 sec ( 43.41 %)\n Sat   =     0.03 sec ( 10.85 %)\n Unsat =     0.08 sec ( 32.56 %)\n Undec =     0.00 sec (  0.00 %)\nTiming =     0.00 sec (  0.00 %)\nOther  =     0.07 sec ( 28.29 %)\nALL    =     0.26 sec (100.00 %)\nmax                           : i/o =  512/  130  lat =    0  nd =   510  edge =   2681  aig  =  7797  lev = 67\nThe distribution of fanins and fanouts in the network:\n         Number   Nodes with fanin  Nodes with fanout\n              1 :                            508  \n              3 :            1                    \n              4 :            1                    \n              5 :          374                    \n              6 :          134                    \n      100 - 199 :                              2  \nFanins: Max = 6. Ave = 5.26.  Fanouts: Max = 129. Ave =  1.50.\n"
+    },
+    {
+      "recipe": "satlut_N64_C1000_r",
+      "returncode": 0,
+      "timed_out": false,
+      "nd_count": 510,
+      "stdout": "======== ABC command line \"read_lut C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/_tmp_lut6.lib; read C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/peer_pr_baselines/pr106_max_size_2027.blif; &get -m; &satlut -N 64 -C 1000 -r -v; &put; write_blif C:/Users/jaret/.gemini/antigravity/scratch/syndicate-evolution/epfl_idea_workers/_tmp_abc_max_cand.blif; topo; print_stats; print_fanio\"\nCannot open file \"abc.rc\".\nCannot open file \"..\\abc.rc\".\nCannot open file \"..\\..\\abc.rc\".\nParameters: WinSize = 64 AIG nodes.  Conf = 1000.  DelayMax = 0.\nTried = 510. Used = 0. HashWin = 7. SmallWin = 0. LargeWin = 0. IterOut = 0.  SAT runs = 1004.\nRuntime breakdown:\nWin    =     0.01 sec (  1.04 %)\nCut    =     0.13 sec ( 19.23 %)\nSat    =     0.43 sec ( 64.23 %)\n Sat   =     0.06 sec (  8.49 %)\n Unsat =     0.37 sec ( 55.74 %)\n Undec =     0.00 sec (  0.00 %)\nTiming =     0.00 sec (  0.00 %)\nOther  =     0.10 sec ( 15.50 %)\nALL    =     0.67 sec (100.00 %)\nmax                           : i/o =  512/  130  lat =    0  nd =   510  edge =   2681  aig  =  7797  lev = 67\nThe distribution of fanins and fanouts in the network:\n         Number   Nodes with fanin  Nodes with fanout\n              1 :                            508  \n              3 :            1                    \n              4 :            1                    \n              5 :          374                    \n              6 :          134                    \n      100 - 199 :                              2  \nFanins: Max = 6. Ave = 5.26.  Fanouts: Max = 129. Ave =  1.50.\n"
+    }
+  ],
+  "best_candidate": null,
+  "abc_verification": null,
+  "total_elapsed_s": 454.381
+}

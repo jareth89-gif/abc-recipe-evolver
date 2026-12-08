@@ -1,0 +1,5690 @@
+{
+  "baseline_blif": "C:\\Users\\jaret\\.gemini\\antigravity\\scratch\\syndicate-evolution\\peer_pr_baselines\\pr104_arbiter_size_2027.blif",
+  "baseline_lut_count": 237,
+  "baseline_max_level": 35,
+  "fanin_histogram": {
+    "3": 3,
+    "4": 32,
+    "5": 96,
+    "6": 106
+  },
+  "underfilled_count": 131,
+  "underfilled_luts": {
+    "u0_2": [
+      "priority[0]",
+      "priority[1]",
+      "req[0]",
+      "req[1]"
+    ],
+    "u1_2": [
+      "priority[63]",
+      "priority[64]",
+      "req[63]",
+      "req[64]"
+    ],
+    "u0_6": [
+      "priority[5]",
+      "priority[6]",
+      "req[4]",
+      "req[5]",
+      "u0_4"
+    ],
+    "u1_6": [
+      "priority[68]",
+      "priority[69]",
+      "req[67]",
+      "req[68]",
+      "u1_4"
+    ],
+    "u0_8": [
+      "priority[7]",
+      "priority[8]",
+      "req[6]",
+      "req[7]",
+      "u0_6"
+    ],
+    "u1_8": [
+      "priority[70]",
+      "priority[71]",
+      "req[69]",
+      "req[70]",
+      "u1_6"
+    ],
+    "u0_10": [
+      "priority[9]",
+      "priority[10]",
+      "req[8]",
+      "req[9]",
+      "u0_8"
+    ],
+    "u1_10": [
+      "priority[72]",
+      "priority[73]",
+      "req[71]",
+      "req[72]",
+      "u1_8"
+    ],
+    "u0_12": [
+      "priority[11]",
+      "priority[12]",
+      "req[10]",
+      "req[11]",
+      "u0_10"
+    ],
+    "u1_12": [
+      "priority[74]",
+      "priority[75]",
+      "req[73]",
+      "req[74]",
+      "u1_10"
+    ],
+    "z1_63": [
+      "z1_61",
+      "req[124]",
+      "req[125]"
+    ],
+    "u0_14": [
+      "priority[13]",
+      "priority[14]",
+      "req[12]",
+      "req[13]",
+      "u0_12"
+    ],
+    "u1_14": [
+      "priority[76]",
+      "priority[77]",
+      "req[75]",
+      "req[76]",
+      "u1_12"
+    ],
+    "u0_16": [
+      "priority[15]",
+      "priority[16]",
+      "req[14]",
+      "req[15]",
+      "u0_14"
+    ],
+    "u1_16": [
+      "priority[78]",
+      "priority[79]",
+      "req[77]",
+      "req[78]",
+      "u1_14"
+    ],
+    "u0_18": [
+      "priority[17]",
+      "priority[18]",
+      "req[16]",
+      "req[17]",
+      "u0_16"
+    ],
+    "u1_18": [
+      "priority[80]",
+      "priority[81]",
+      "req[79]",
+      "req[80]",
+      "u1_16"
+    ],
+    "u0_20": [
+      "priority[19]",
+      "priority[20]",
+      "req[18]",
+      "req[19]",
+      "u0_18"
+    ],
+    "u1_20": [
+      "priority[82]",
+      "priority[83]",
+      "req[81]",
+      "req[82]",
+      "u1_18"
+    ],
+    "u0_22": [
+      "priority[21]",
+      "priority[22]",
+      "req[20]",
+      "req[21]",
+      "u0_20"
+    ],
+    "u1_22": [
+      "priority[84]",
+      "priority[85]",
+      "req[83]",
+      "req[84]",
+      "u1_20"
+    ],
+    "u0_24": [
+      "priority[23]",
+      "priority[24]",
+      "req[22]",
+      "req[23]",
+      "u0_22"
+    ],
+    "u1_24": [
+      "priority[86]",
+      "priority[87]",
+      "req[85]",
+      "req[86]",
+      "u1_22"
+    ],
+    "u0_26": [
+      "priority[25]",
+      "priority[26]",
+      "req[24]",
+      "req[25]",
+      "u0_24"
+    ],
+    "u1_26": [
+      "priority[88]",
+      "priority[89]",
+      "req[87]",
+      "req[88]",
+      "u1_24"
+    ],
+    "u0_28": [
+      "priority[27]",
+      "priority[28]",
+      "req[26]",
+      "req[27]",
+      "u0_26"
+    ],
+    "u1_28": [
+      "priority[90]",
+      "priority[91]",
+      "req[89]",
+      "req[90]",
+      "u1_26"
+    ],
+    "u0_30": [
+      "priority[29]",
+      "priority[30]",
+      "req[28]",
+      "req[29]",
+      "u0_28"
+    ],
+    "u1_30": [
+      "priority[92]",
+      "priority[93]",
+      "req[91]",
+      "req[92]",
+      "u1_28"
+    ],
+    "u0_32": [
+      "priority[31]",
+      "priority[32]",
+      "req[30]",
+      "req[31]",
+      "u0_30"
+    ],
+    "u1_32": [
+      "priority[94]",
+      "priority[95]",
+      "req[93]",
+      "req[94]",
+      "u1_30"
+    ],
+    "u0_34": [
+      "priority[33]",
+      "priority[34]",
+      "req[32]",
+      "req[33]",
+      "u0_32"
+    ],
+    "u1_34": [
+      "priority[96]",
+      "priority[97]",
+      "req[95]",
+      "req[96]",
+      "u1_32"
+    ],
+    "u0_36": [
+      "priority[35]",
+      "priority[36]",
+      "req[34]",
+      "req[35]",
+      "u0_34"
+    ],
+    "u1_36": [
+      "priority[98]",
+      "priority[99]",
+      "req[97]",
+      "req[98]",
+      "u1_34"
+    ],
+    "u0_38": [
+      "priority[37]",
+      "priority[38]",
+      "req[36]",
+      "req[37]",
+      "u0_36"
+    ],
+    "u1_38": [
+      "priority[100]",
+      "priority[101]",
+      "req[99]",
+      "req[100]",
+      "u1_36"
+    ],
+    "u0_40": [
+      "priority[39]",
+      "priority[40]",
+      "req[38]",
+      "req[39]",
+      "u0_38"
+    ],
+    "u1_40": [
+      "priority[102]",
+      "priority[103]",
+      "req[101]",
+      "req[102]",
+      "u1_38"
+    ],
+    "u0_42": [
+      "priority[41]",
+      "priority[42]",
+      "req[40]",
+      "req[41]",
+      "u0_40"
+    ],
+    "u1_42": [
+      "priority[104]",
+      "priority[105]",
+      "req[103]",
+      "req[104]",
+      "u1_40"
+    ],
+    "u0_44": [
+      "priority[43]",
+      "priority[44]",
+      "req[42]",
+      "req[43]",
+      "u0_42"
+    ],
+    "u1_44": [
+      "priority[106]",
+      "priority[107]",
+      "req[105]",
+      "req[106]",
+      "u1_42"
+    ],
+    "u0_46": [
+      "priority[45]",
+      "priority[46]",
+      "req[44]",
+      "req[45]",
+      "u0_44"
+    ],
+    "u1_46": [
+      "priority[108]",
+      "priority[109]",
+      "req[107]",
+      "req[108]",
+      "u1_44"
+    ],
+    "u0_48": [
+      "priority[47]",
+      "priority[48]",
+      "req[46]",
+      "req[47]",
+      "u0_46"
+    ],
+    "u1_48": [
+      "priority[110]",
+      "priority[111]",
+      "req[109]",
+      "req[110]",
+      "u1_46"
+    ],
+    "u0_50": [
+      "priority[49]",
+      "priority[50]",
+      "req[48]",
+      "req[49]",
+      "u0_48"
+    ],
+    "u1_50": [
+      "priority[112]",
+      "priority[113]",
+      "req[111]",
+      "req[112]",
+      "u1_48"
+    ],
+    "u0_52": [
+      "priority[51]",
+      "priority[52]",
+      "req[50]",
+      "req[51]",
+      "u0_50"
+    ],
+    "u1_52": [
+      "priority[114]",
+      "priority[115]",
+      "req[113]",
+      "req[114]",
+      "u1_50"
+    ],
+    "u0_54": [
+      "priority[53]",
+      "priority[54]",
+      "req[52]",
+      "req[53]",
+      "u0_52"
+    ],
+    "u1_54": [
+      "priority[116]",
+      "priority[117]",
+      "req[115]",
+      "req[116]",
+      "u1_52"
+    ],
+    "u0_56": [
+      "priority[55]",
+      "priority[56]",
+      "req[54]",
+      "req[55]",
+      "u0_54"
+    ],
+    "u1_56": [
+      "priority[118]",
+      "priority[119]",
+      "req[117]",
+      "req[118]",
+      "u1_54"
+    ],
+    "u0_58": [
+      "priority[57]",
+      "priority[58]",
+      "req[56]",
+      "req[57]",
+      "u0_56"
+    ],
+    "u1_58": [
+      "priority[120]",
+      "priority[121]",
+      "req[119]",
+      "req[120]",
+      "u1_56"
+    ],
+    "u0_60": [
+      "priority[59]",
+      "priority[60]",
+      "req[58]",
+      "req[59]",
+      "u0_58"
+    ],
+    "u1_60": [
+      "priority[122]",
+      "priority[123]",
+      "req[121]",
+      "req[122]",
+      "u1_58"
+    ],
+    "u0_62": [
+      "priority[61]",
+      "priority[62]",
+      "req[60]",
+      "req[61]",
+      "u0_60"
+    ],
+    "u1_62": [
+      "priority[124]",
+      "priority[125]",
+      "req[123]",
+      "req[124]",
+      "u1_60"
+    ],
+    "u1_64": [
+      "priority[126]",
+      "priority[127]",
+      "req[125]",
+      "req[126]",
+      "u1_62"
+    ],
+    "grant[0]": [
+      "priority[0]",
+      "req[0]",
+      "wtrue_0"
+    ],
+    "grant[1]": [
+      "priority[0]",
+      "priority[1]",
+      "req[0]",
+      "req[1]",
+      "wtrue_0"
+    ],
+    "grant[6]": [
+      "req[6]",
+      "u0_6",
+      "wtrue_0",
+      "z0_6"
+    ],
+    "grant[12]": [
+      "req[12]",
+      "u0_12",
+      "wtrue_0",
+      "z0_6",
+      "zb0_6"
+    ],
+    "grant[22]": [
+      "req[22]",
+      "u0_22",
+      "wtrue_0",
+      "z0_21",
+      "req[21]"
+    ],
+    "grant[26]": [
+      "req[26]",
+      "u0_26",
+      "wtrue_0",
+      "z0_26"
+    ],
+    "grant[32]": [
+      "req[32]",
+      "u0_32",
+      "wtrue_0",
+      "z0_26",
+      "zb0_26"
+    ],
+    "grant[42]": [
+      "req[42]",
+      "u0_42",
+      "wtrue_0",
+      "z0_41",
+      "req[41]"
+    ],
+    "grant[46]": [
+      "req[46]",
+      "u0_46",
+      "wtrue_0",
+      "z0_46"
+    ],
+    "grant[52]": [
+      "req[52]",
+      "u0_52",
+      "wtrue_0",
+      "z0_46",
+      "zb0_46"
+    ],
+    "grant[62]": [
+      "req[62]",
+      "u0_62",
+      "wtrue_0",
+      "z0_61",
+      "req[61]"
+    ],
+    "W0_3": [
+      "wtrue_0",
+      "req[0]",
+      "req[1]",
+      "req[2]"
+    ],
+    "W0_9": [
+      "wtrue_0",
+      "z0_6",
+      "req[6]",
+      "req[7]",
+      "req[8]"
+    ],
+    "W0_23": [
+      "wtrue_0",
+      "z0_21",
+      "req[21]",
+      "req[22]"
+    ],
+    "W0_29": [
+      "wtrue_0",
+      "z0_26",
+      "req[26]",
+      "req[27]",
+      "req[28]"
+    ],
+    "W0_43": [
+      "wtrue_0",
+      "z0_41",
+      "req[41]",
+      "req[42]"
+    ],
+    "W0_49": [
+      "wtrue_0",
+      "z0_46",
+      "req[46]",
+      "req[47]",
+      "req[48]"
+    ],
+    "grant[63]": [
+      "priority[63]",
+      "req[63]",
+      "wtrue_1"
+    ],
+    "grant[64]": [
+      "priority[63]",
+      "priority[64]",
+      "req[63]",
+      "req[64]",
+      "wtrue_1"
+    ],
+    "grant[69]": [
+      "req[69]",
+      "u1_6",
+      "wtrue_1",
+      "z1_6"
+    ],
+    "grant[75]": [
+      "req[75]",
+      "u1_12",
+      "wtrue_1",
+      "z1_6",
+      "zb1_6"
+    ],
+    "grant[85]": [
+      "req[85]",
+      "u1_22",
+      "wtrue_1",
+      "z1_21",
+      "req[84]"
+    ],
+    "grant[89]": [
+      "req[89]",
+      "u1_26",
+      "wtrue_1",
+      "z1_26"
+    ],
+    "grant[95]": [
+      "req[95]",
+      "u1_32",
+      "wtrue_1",
+      "z1_26",
+      "zb1_26"
+    ],
+    "grant[105]": [
+      "req[105]",
+      "u1_42",
+      "wtrue_1",
+      "z1_41",
+      "req[104]"
+    ],
+    "grant[109]": [
+      "req[109]",
+      "u1_46",
+      "wtrue_1",
+      "z1_46"
+    ],
+    "grant[115]": [
+      "req[115]",
+      "u1_52",
+      "wtrue_1",
+      "z1_46",
+      "zb1_46"
+    ],
+    "grant[125]": [
+      "req[125]",
+      "u1_62",
+      "wtrue_1",
+      "z1_61",
+      "req[124]"
+    ],
+    "grant[127]": [
+      "req[127]",
+      "u1_64",
+      "wtrue_1",
+      "z1_63",
+      "req[126]"
+    ],
+    "W1_3": [
+      "wtrue_1",
+      "req[63]",
+      "req[64]",
+      "req[65]"
+    ],
+    "W1_9": [
+      "wtrue_1",
+      "z1_6",
+      "req[69]",
+      "req[70]",
+      "req[71]"
+    ],
+    "W1_23": [
+      "wtrue_1",
+      "z1_21",
+      "req[84]",
+      "req[85]"
+    ],
+    "W1_29": [
+      "wtrue_1",
+      "z1_26",
+      "req[89]",
+      "req[90]",
+      "req[91]"
+    ],
+    "W1_43": [
+      "wtrue_1",
+      "z1_41",
+      "req[104]",
+      "req[105]"
+    ],
+    "W1_49": [
+      "wtrue_1",
+      "z1_46",
+      "req[109]",
+      "req[110]",
+      "req[111]"
+    ],
+    "grant[4]": [
+      "req[4]",
+      "u0_4",
+      "W0_3",
+      "req[3]"
+    ],
+    "grant[9]": [
+      "priority[9]",
+      "req[8]",
+      "req[9]",
+      "u0_8",
+      "W0_9"
+    ],
+    "grant[10]": [
+      "req[10]",
+      "u0_10",
+      "W0_9",
+      "req[9]"
+    ],
+    "grant[15]": [
+      "priority[15]",
+      "req[14]",
+      "req[15]",
+      "u0_14",
+      "W0_15"
+    ],
+    "grant[16]": [
+      "req[16]",
+      "u0_16",
+      "W0_15",
+      "req[15]"
+    ],
+    "grant[23]": [
+      "priority[23]",
+      "req[22]",
+      "req[23]",
+      "u0_22",
+      "W0_23"
+    ],
+    "grant[24]": [
+      "req[24]",
+      "u0_24",
+      "W0_23",
+      "req[23]"
+    ],
+    "grant[29]": [
+      "priority[29]",
+      "req[28]",
+      "req[29]",
+      "u0_28",
+      "W0_29"
+    ],
+    "grant[30]": [
+      "req[30]",
+      "u0_30",
+      "W0_29",
+      "req[29]"
+    ],
+    "grant[35]": [
+      "priority[35]",
+      "req[34]",
+      "req[35]",
+      "u0_34",
+      "W0_35"
+    ],
+    "grant[36]": [
+      "req[36]",
+      "u0_36",
+      "W0_35",
+      "req[35]"
+    ],
+    "grant[43]": [
+      "priority[43]",
+      "req[42]",
+      "req[43]",
+      "u0_42",
+      "W0_43"
+    ],
+    "grant[44]": [
+      "req[44]",
+      "u0_44",
+      "W0_43",
+      "req[43]"
+    ],
+    "grant[49]": [
+      "priority[49]",
+      "req[48]",
+      "req[49]",
+      "u0_48",
+      "W0_49"
+    ],
+    "grant[50]": [
+      "req[50]",
+      "u0_50",
+      "W0_49",
+      "req[49]"
+    ],
+    "grant[55]": [
+      "priority[55]",
+      "req[54]",
+      "req[55]",
+      "u0_54",
+      "W0_55"
+    ],
+    "grant[56]": [
+      "req[56]",
+      "u0_56",
+      "W0_55",
+      "req[55]"
+    ],
+    "grant[67]": [
+      "req[67]",
+      "u1_4",
+      "W1_3",
+      "req[66]"
+    ],
+    "grant[72]": [
+      "priority[72]",
+      "req[71]",
+      "req[72]",
+      "u1_8",
+      "W1_9"
+    ],
+    "grant[73]": [
+      "req[73]",
+      "u1_10",
+      "W1_9",
+      "req[72]"
+    ],
+    "grant[78]": [
+      "priority[78]",
+      "req[77]",
+      "req[78]",
+      "u1_14",
+      "W1_15"
+    ],
+    "grant[79]": [
+      "req[79]",
+      "u1_16",
+      "W1_15",
+      "req[78]"
+    ],
+    "grant[86]": [
+      "priority[86]",
+      "req[85]",
+      "req[86]",
+      "u1_22",
+      "W1_23"
+    ],
+    "grant[87]": [
+      "req[87]",
+      "u1_24",
+      "W1_23",
+      "req[86]"
+    ],
+    "grant[92]": [
+      "priority[92]",
+      "req[91]",
+      "req[92]",
+      "u1_28",
+      "W1_29"
+    ],
+    "grant[93]": [
+      "req[93]",
+      "u1_30",
+      "W1_29",
+      "req[92]"
+    ],
+    "grant[98]": [
+      "priority[98]",
+      "req[97]",
+      "req[98]",
+      "u1_34",
+      "W1_35"
+    ],
+    "grant[99]": [
+      "req[99]",
+      "u1_36",
+      "W1_35",
+      "req[98]"
+    ],
+    "grant[106]": [
+      "priority[106]",
+      "req[105]",
+      "req[106]",
+      "u1_42",
+      "W1_43"
+    ],
+    "grant[107]": [
+      "req[107]",
+      "u1_44",
+      "W1_43",
+      "req[106]"
+    ],
+    "grant[112]": [
+      "priority[112]",
+      "req[111]",
+      "req[112]",
+      "u1_48",
+      "W1_49"
+    ],
+    "grant[113]": [
+      "req[113]",
+      "u1_50",
+      "W1_49",
+      "req[112]"
+    ],
+    "grant[118]": [
+      "priority[118]",
+      "req[117]",
+      "req[118]",
+      "u1_54",
+      "W1_55"
+    ],
+    "grant[119]": [
+      "req[119]",
+      "u1_56",
+      "W1_55",
+      "req[118]"
+    ]
+  },
+  "fanout1_internal_nodes": [],
+  "nodes_with_dcs": [
+    {
+      "node": "grant[2]",
+      "fanins": [
+        "priority[2]",
+        "req[2]",
+        "u0_2",
+        "wtrue_0",
+        "req[0]",
+        "req[1]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[21]",
+      "fanins": [
+        "priority[21]",
+        "req[20]",
+        "req[21]",
+        "u0_20",
+        "wtrue_0",
+        "z0_21"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[41]",
+      "fanins": [
+        "priority[41]",
+        "req[40]",
+        "req[41]",
+        "u0_40",
+        "wtrue_0",
+        "z0_41"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[61]",
+      "fanins": [
+        "priority[61]",
+        "req[60]",
+        "req[61]",
+        "u0_60",
+        "wtrue_0",
+        "z0_61"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[65]",
+      "fanins": [
+        "priority[65]",
+        "req[65]",
+        "u1_2",
+        "wtrue_1",
+        "req[63]",
+        "req[64]"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[84]",
+      "fanins": [
+        "priority[84]",
+        "req[83]",
+        "req[84]",
+        "u1_20",
+        "wtrue_1",
+        "z1_21"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[104]",
+      "fanins": [
+        "priority[104]",
+        "req[103]",
+        "req[104]",
+        "u1_40",
+        "wtrue_1",
+        "z1_41"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[124]",
+      "fanins": [
+        "priority[124]",
+        "req[123]",
+        "req[124]",
+        "u1_60",
+        "wtrue_1",
+        "z1_61"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[126]",
+      "fanins": [
+        "priority[126]",
+        "req[125]",
+        "req[126]",
+        "u1_62",
+        "wtrue_1",
+        "z1_63"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 31,
+      "forced_1": 17
+    },
+    {
+      "node": "grant[3]",
+      "fanins": [
+        "priority[2]",
+        "priority[3]",
+        "req[2]",
+        "req[3]",
+        "u0_2",
+        "W0_3"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 29,
+      "forced_1": 19
+    },
+    {
+      "node": "grant[9]",
+      "fanins": [
+        "priority[9]",
+        "req[8]",
+        "req[9]",
+        "u0_8",
+        "W0_9"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[15]",
+      "fanins": [
+        "priority[15]",
+        "req[14]",
+        "req[15]",
+        "u0_14",
+        "W0_15"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[23]",
+      "fanins": [
+        "priority[23]",
+        "req[22]",
+        "req[23]",
+        "u0_22",
+        "W0_23"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[29]",
+      "fanins": [
+        "priority[29]",
+        "req[28]",
+        "req[29]",
+        "u0_28",
+        "W0_29"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[35]",
+      "fanins": [
+        "priority[35]",
+        "req[34]",
+        "req[35]",
+        "u0_34",
+        "W0_35"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[43]",
+      "fanins": [
+        "priority[43]",
+        "req[42]",
+        "req[43]",
+        "u0_42",
+        "W0_43"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[49]",
+      "fanins": [
+        "priority[49]",
+        "req[48]",
+        "req[49]",
+        "u0_48",
+        "W0_49"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[55]",
+      "fanins": [
+        "priority[55]",
+        "req[54]",
+        "req[55]",
+        "u0_54",
+        "W0_55"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[66]",
+      "fanins": [
+        "priority[65]",
+        "priority[66]",
+        "req[65]",
+        "req[66]",
+        "u1_2",
+        "W1_3"
+      ],
+      "num_fanins": 6,
+      "fanouts": [],
+      "total_minterms": 64,
+      "tfi_sdc": 16,
+      "tfo_odc": 0,
+      "exact_care": 48,
+      "forced_0": 29,
+      "forced_1": 19
+    },
+    {
+      "node": "grant[72]",
+      "fanins": [
+        "priority[72]",
+        "req[71]",
+        "req[72]",
+        "u1_8",
+        "W1_9"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[78]",
+      "fanins": [
+        "priority[78]",
+        "req[77]",
+        "req[78]",
+        "u1_14",
+        "W1_15"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[86]",
+      "fanins": [
+        "priority[86]",
+        "req[85]",
+        "req[86]",
+        "u1_22",
+        "W1_23"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[92]",
+      "fanins": [
+        "priority[92]",
+        "req[91]",
+        "req[92]",
+        "u1_28",
+        "W1_29"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[98]",
+      "fanins": [
+        "priority[98]",
+        "req[97]",
+        "req[98]",
+        "u1_34",
+        "W1_35"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[106]",
+      "fanins": [
+        "priority[106]",
+        "req[105]",
+        "req[106]",
+        "u1_42",
+        "W1_43"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[112]",
+      "fanins": [
+        "priority[112]",
+        "req[111]",
+        "req[112]",
+        "u1_48",
+        "W1_49"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    },
+    {
+      "node": "grant[118]",
+      "fanins": [
+        "priority[118]",
+        "req[117]",
+        "req[118]",
+        "u1_54",
+        "W1_55"
+      ],
+      "num_fanins": 5,
+      "fanouts": [],
+      "total_minterms": 32,
+      "tfi_sdc": 8,
+      "tfo_odc": 0,
+      "exact_care": 24,
+      "forced_0": 15,
+      "forced_1": 9
+    }
+  ],
+  "single_node_support_reduction": [],
+  "dc_equiv_pair_candidates_checked": 51,
+  "dc_equiv_merges": [],
+  "fanout1_collapse_tests": [],
+  "targeted_cegar_windows": [
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 2,
+      "n": 10,
+      "p": 3,
+      "iters": 35,
+      "num_cex": 63,
+      "elapsed_s": 4.946,
+      "label": "seam_z1_63_anyGrant_wtrue_0",
+      "k": 3,
+      "X": [
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[61]",
+        "req[62]",
+        "u0_62",
+        "u1_64",
+        "z0_61",
+        "z1_61"
+      ],
+      "Y": [
+        "z1_63",
+        "anyGrant",
+        "wtrue_0"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 2,
+      "n": 9,
+      "p": 3,
+      "iters": 7,
+      "num_cex": 37,
+      "elapsed_s": 0.497,
+      "label": "seam_z1_63_grant126_grant127",
+      "k": 3,
+      "X": [
+        "priority[126]",
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "u1_62",
+        "u1_64",
+        "wtrue_1",
+        "z1_61"
+      ],
+      "Y": [
+        "z1_63",
+        "grant[126]",
+        "grant[127]"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 2,
+      "n": 13,
+      "p": 3,
+      "iters": 11,
+      "num_cex": 43,
+      "elapsed_s": 1.434,
+      "label": "seam_z1_61_z1_63_anyGrant",
+      "k": 3,
+      "X": [
+        "req[121]",
+        "req[122]",
+        "req[123]",
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[61]",
+        "req[62]",
+        "z0_61",
+        "z1_46",
+        "zb1_46",
+        "zb1_52"
+      ],
+      "Y": [
+        "z1_61",
+        "z1_63",
+        "anyGrant"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 12,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 79,
+      "elapsed_s": 15.106,
+      "label": "seam_z1_63_u1_64_wtrue0_wtrue1",
+      "k": 4,
+      "X": [
+        "priority[126]",
+        "priority[127]",
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[61]",
+        "req[62]",
+        "u0_62",
+        "u1_62",
+        "z0_61",
+        "z1_61"
+      ],
+      "Y": [
+        "z1_63",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 14,
+      "p": 4,
+      "iters": 20,
+      "num_cex": 51,
+      "elapsed_s": 4.252,
+      "label": "seam_u0_62_u1_64_wtrue0_wtrue1",
+      "k": 4,
+      "X": [
+        "priority[126]",
+        "priority[127]",
+        "priority[61]",
+        "priority[62]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[60]",
+        "req[61]",
+        "req[62]",
+        "u0_60",
+        "u1_62",
+        "z0_61",
+        "z1_63"
+      ],
+      "Y": [
+        "u0_62",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 80,
+      "num_cex": 112,
+      "elapsed_s": 15.281,
+      "label": "seam_wtrue0_grant0_1_2",
+      "k": 4,
+      "X": [
+        "priority[0]",
+        "priority[1]",
+        "priority[2]",
+        "req[0]",
+        "req[126]",
+        "req[127]",
+        "req[1]",
+        "req[2]",
+        "req[62]",
+        "u0_2",
+        "u0_62",
+        "u1_64",
+        "z1_63"
+      ],
+      "Y": [
+        "wtrue_0",
+        "grant[0]",
+        "grant[1]",
+        "grant[2]"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 13,
+      "p": 4,
+      "iters": 22,
+      "num_cex": 54,
+      "elapsed_s": 4.989,
+      "label": "seam_wtrue1_grant63_64_65",
+      "k": 4,
+      "X": [
+        "priority[63]",
+        "priority[64]",
+        "priority[65]",
+        "req[127]",
+        "req[61]",
+        "req[62]",
+        "req[63]",
+        "req[64]",
+        "req[65]",
+        "u0_62",
+        "u1_2",
+        "u1_64",
+        "z0_61"
+      ],
+      "Y": [
+        "wtrue_1",
+        "grant[63]",
+        "grant[64]",
+        "grant[65]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 14,
+      "p": 4,
+      "iters": 26,
+      "num_cex": 58,
+      "elapsed_s": 10.386,
+      "label": "seam_z0_61_wtrue1_grant61_62",
+      "k": 4,
+      "X": [
+        "priority[61]",
+        "req[127]",
+        "req[58]",
+        "req[59]",
+        "req[60]",
+        "req[61]",
+        "req[62]",
+        "u0_60",
+        "u0_62",
+        "u1_64",
+        "wtrue_0",
+        "z0_46",
+        "zb0_46",
+        "zb0_52"
+      ],
+      "Y": [
+        "z0_61",
+        "wtrue_1",
+        "grant[61]",
+        "grant[62]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 12,
+      "p": 3,
+      "iters": 61,
+      "num_cex": 93,
+      "elapsed_s": 15.052,
+      "label": "seam_z1_61_z1_63_grant124_125",
+      "k": 4,
+      "X": [
+        "priority[124]",
+        "req[121]",
+        "req[122]",
+        "req[123]",
+        "req[124]",
+        "req[125]",
+        "u1_60",
+        "u1_62",
+        "wtrue_1",
+        "z1_46",
+        "zb1_46",
+        "zb1_52"
+      ],
+      "Y": [
+        "z1_63",
+        "grant[124]",
+        "grant[125]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 11,
+      "p": 4,
+      "iters": 55,
+      "num_cex": 83,
+      "elapsed_s": 15.04,
+      "label": "seam_z1_63_wtrue0_grant126_127",
+      "k": 4,
+      "X": [
+        "priority[126]",
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[62]",
+        "u0_62",
+        "u1_62",
+        "u1_64",
+        "wtrue_1",
+        "z1_61"
+      ],
+      "Y": [
+        "z1_63",
+        "wtrue_0",
+        "grant[126]",
+        "grant[127]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 12,
+      "p": 3,
+      "iters": 67,
+      "num_cex": 99,
+      "elapsed_s": 15.215,
+      "label": "W0_3_fos",
+      "k": 4,
+      "X": [
+        "priority[2]",
+        "priority[3]",
+        "priority[5]",
+        "req[0]",
+        "req[1]",
+        "req[2]",
+        "req[3]",
+        "req[4]",
+        "req[5]",
+        "u0_2",
+        "u0_4",
+        "wtrue_0"
+      ],
+      "Y": [
+        "grant[3]",
+        "grant[4]",
+        "grant[5]"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 38,
+      "num_cex": 70,
+      "elapsed_s": 4.412,
+      "label": "W0_23_fos",
+      "k": 4,
+      "X": [
+        "priority[23]",
+        "priority[25]",
+        "req[21]",
+        "req[22]",
+        "req[23]",
+        "req[24]",
+        "req[25]",
+        "u0_22",
+        "u0_24",
+        "wtrue_0",
+        "z0_21"
+      ],
+      "Y": [
+        "grant[23]",
+        "grant[24]",
+        "grant[25]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 104,
+      "num_cex": 136,
+      "elapsed_s": 15.564,
+      "label": "W0_43_fos",
+      "k": 4,
+      "X": [
+        "priority[43]",
+        "priority[45]",
+        "req[41]",
+        "req[42]",
+        "req[43]",
+        "req[44]",
+        "req[45]",
+        "u0_42",
+        "u0_44",
+        "wtrue_0",
+        "z0_41"
+      ],
+      "Y": [
+        "grant[43]",
+        "grant[44]",
+        "grant[45]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 12,
+      "p": 3,
+      "iters": 64,
+      "num_cex": 96,
+      "elapsed_s": 15.391,
+      "label": "W1_3_fos",
+      "k": 4,
+      "X": [
+        "priority[65]",
+        "priority[66]",
+        "priority[68]",
+        "req[63]",
+        "req[64]",
+        "req[65]",
+        "req[66]",
+        "req[67]",
+        "req[68]",
+        "u1_2",
+        "u1_4",
+        "wtrue_1"
+      ],
+      "Y": [
+        "grant[66]",
+        "grant[67]",
+        "grant[68]"
+      ]
+    },
+    {
+      "status": "UNSAT_PROVEN",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 53,
+      "num_cex": 85,
+      "elapsed_s": 9.264,
+      "label": "W1_23_fos",
+      "k": 4,
+      "X": [
+        "priority[86]",
+        "priority[88]",
+        "req[84]",
+        "req[85]",
+        "req[86]",
+        "req[87]",
+        "req[88]",
+        "u1_22",
+        "u1_24",
+        "wtrue_1",
+        "z1_21"
+      ],
+      "Y": [
+        "grant[86]",
+        "grant[87]",
+        "grant[88]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 3,
+      "n": 11,
+      "p": 3,
+      "iters": 75,
+      "num_cex": 107,
+      "elapsed_s": 15.181,
+      "label": "W1_43_fos",
+      "k": 4,
+      "X": [
+        "priority[106]",
+        "priority[108]",
+        "req[104]",
+        "req[105]",
+        "req[106]",
+        "req[107]",
+        "req[108]",
+        "u1_42",
+        "u1_44",
+        "wtrue_1",
+        "z1_41"
+      ],
+      "Y": [
+        "grant[106]",
+        "grant[107]",
+        "grant[108]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 4,
+      "n": 17,
+      "p": 5,
+      "iters": 21,
+      "num_cex": 47,
+      "elapsed_s": 10.023,
+      "label": "seam_5to4_z1_61_63_u1_64_wt0_wt1",
+      "k": 5,
+      "X": [
+        "priority[126]",
+        "priority[127]",
+        "req[121]",
+        "req[122]",
+        "req[123]",
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[61]",
+        "req[62]",
+        "u0_62",
+        "u1_62",
+        "z0_61",
+        "z1_46",
+        "zb1_46",
+        "zb1_52"
+      ],
+      "Y": [
+        "z1_61",
+        "z1_63",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 4,
+      "n": 12,
+      "p": 5,
+      "iters": 33,
+      "num_cex": 60,
+      "elapsed_s": 15.203,
+      "label": "seam_5to4_z1_63_u1_64_wt0_wt1_any",
+      "k": 5,
+      "X": [
+        "priority[126]",
+        "priority[127]",
+        "req[124]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[61]",
+        "req[62]",
+        "u0_62",
+        "u1_62",
+        "z0_61",
+        "z1_61"
+      ],
+      "Y": [
+        "z1_63",
+        "anyGrant",
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 4,
+      "n": 14,
+      "p": 4,
+      "iters": 17,
+      "num_cex": 48,
+      "elapsed_s": 10.28,
+      "label": "seam_5to4_u0_62_u1_64_wt0_wt1_g127",
+      "k": 5,
+      "X": [
+        "priority[126]",
+        "priority[127]",
+        "priority[61]",
+        "priority[62]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[60]",
+        "req[61]",
+        "req[62]",
+        "u0_60",
+        "u1_62",
+        "z0_61",
+        "z1_63"
+      ],
+      "Y": [
+        "u0_62",
+        "wtrue_0",
+        "wtrue_1",
+        "grant[127]"
+      ]
+    },
+    {
+      "status": "TIMEOUT",
+      "r": 4,
+      "n": 14,
+      "p": 4,
+      "iters": 25,
+      "num_cex": 55,
+      "elapsed_s": 10.527,
+      "label": "seam_5to4_u0_62_u1_64_wt0_wt1_g62",
+      "k": 5,
+      "X": [
+        "priority[126]",
+        "priority[127]",
+        "priority[61]",
+        "priority[62]",
+        "req[125]",
+        "req[126]",
+        "req[127]",
+        "req[60]",
+        "req[61]",
+        "req[62]",
+        "u0_60",
+        "u1_62",
+        "z0_61",
+        "z1_63"
+      ],
+      "Y": [
+        "u1_64",
+        "wtrue_0",
+        "wtrue_1",
+        "grant[62]"
+      ]
+    }
+  ],
+  "exhaustive_2to1_summary": {
+    "total": 346,
+    "unsat_proven": 249,
+    "found": 0,
+    "other": 97,
+    "other_details": [
+      {
+        "window": [
+          "W0_29",
+          "grant[29]"
+        ],
+        "status": "TIMEOUT",
+        "n": 8,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[49]"
+        ],
+        "status": "TIMEOUT",
+        "n": 8,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[92]"
+        ],
+        "status": "TIMEOUT",
+        "n": 8,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_61",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 8,
+        "p": 2
+      },
+      {
+        "window": [
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 8,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_38",
+          "u0_40"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_28",
+          "u0_30"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_10",
+          "u0_12"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_26",
+          "u0_28"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_36",
+          "u0_38"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_42",
+          "u0_44"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u0_54",
+          "u0_56"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u1_10",
+          "u1_12"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u1_18",
+          "u1_20"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u1_60",
+          "u1_62"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u1_58",
+          "u1_60"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "u1_30",
+          "u1_32"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_15",
+          "grant[15]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_23",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_35",
+          "grant[35]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[45]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_23",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_3",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_43",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_55",
+          "grant[55]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_15",
+          "grant[78]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_43",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_23",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_23",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_3",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_35",
+          "grant[98]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_43",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_43",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_55",
+          "grant[118]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_29",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[53]"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_29",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_49",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_49",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_9",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_9",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_29",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_29",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_49",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_9",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_49",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_9",
+          "z1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[52]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[124]",
+          "z1_61"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "u1_4",
+          "u1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_15",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_35",
+          "grant[37]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_15",
+          "zb0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_15",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_35",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_35",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_35",
+          "zb0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_55",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_15",
+          "grant[80]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W0_55",
+          "zb0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_15",
+          "z1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_15",
+          "zb1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_35",
+          "grant[102]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_15",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_35",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_35",
+          "zb1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_35",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_55",
+          "grant[120]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_55",
+          "grant[122]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_55",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_55",
+          "zb1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "W1_55",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[110]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[121]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[123]",
+          "zb1_52"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[38]",
+          "zb0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[48]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[58]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "grant[58]",
+          "zb0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_21",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_21",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "wtrue_1",
+          "z0_61"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_21",
+          "zb0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_41",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_26",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_21",
+          "zb0_12"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_41",
+          "zb0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_41",
+          "zb0_32"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_61",
+          "zb0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z0_61",
+          "zb0_52"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_21",
+          "z1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_21",
+          "zb1_12"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_41",
+          "zb1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_26",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_61",
+          "zb1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_61",
+          "zb1_52"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      },
+      {
+        "window": [
+          "z1_46",
+          "z1_61"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 2
+      }
+    ]
+  },
+  "exhaustive_3to2_summary": {
+    "total": 359,
+    "unsat_proven": 173,
+    "found": 0,
+    "other": 186,
+    "other_details": [
+      {
+        "window": [
+          "W0_43",
+          "grant[43]",
+          "grant[44]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[106]",
+          "grant[107]"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 9,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[29]",
+          "grant[30]"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[49]",
+          "grant[50]"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[92]",
+          "grant[93]"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[112]",
+          "grant[113]"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[22]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[0]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[22]",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[42]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[42]",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[85]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[85]",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[105]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[113]",
+          "grant[114]"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[105]",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[1]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[0]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[125]",
+          "z1_61",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[127]",
+          "wtrue_1",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[62]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "u1_64",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "anyGrant",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[0]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[23]",
+          "grant[25]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[26]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[26]",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[1]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_35",
+          "grant[35]",
+          "grant[36]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[0]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[43]",
+          "grant[45]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[46]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[46]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[6]",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_15",
+          "grant[78]",
+          "grant[79]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[127]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[86]",
+          "grant[88]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[89]",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[127]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[106]",
+          "grant[108]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[64]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[127]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[109]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[69]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[109]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[69]",
+          "z1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[46]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[26]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[62]",
+          "u0_62",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[28]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[21]",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[63]",
+          "u0_62",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[41]",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[2]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[48]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[48]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[8]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[8]",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[84]",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[91]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[91]",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[65]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[104]",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[111]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[71]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[126]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[124]",
+          "z1_61",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "u0_62",
+          "wtrue_0",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "W0_3",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "W0_43",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[23]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[24]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[24]",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[26]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[46]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[23]",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[6]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[0]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "u1_64",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[29]",
+          "grant[31]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "W0_43",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "u1_64",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[26]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[43]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[44]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[44]",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[46]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[6]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "u1_64",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[49]",
+          "grant[51]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[0]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "W1_3",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "W1_43",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[109]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[69]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[86]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[87]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[86]",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[87]",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[89]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "u0_62",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[127]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[92]",
+          "grant[94]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "W1_43",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[109]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[67]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[89]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[69]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[106]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[106]",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "u0_62",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[107]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[107]",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[109]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[69]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[89]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "u0_62",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[112]",
+          "grant[114]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[127]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[72]",
+          "grant[74]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[12]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[1]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[12]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[32]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[42]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[63]",
+          "u1_64",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "u0_62",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_15",
+          "grant[12]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_15",
+          "grant[12]",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_15",
+          "grant[12]",
+          "zb0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[21]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "z0_21",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[27]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[27]",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[33]",
+          "zb0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[3]",
+          "grant[5]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_35",
+          "grant[32]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_35",
+          "grant[32]",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_35",
+          "grant[32]",
+          "zb0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[41]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "z0_41",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[47]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[47]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[53]",
+          "zb0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_55",
+          "grant[52]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[14]",
+          "zb0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[7]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_15",
+          "grant[75]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[7]",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_15",
+          "grant[75]",
+          "z1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_15",
+          "grant[75]",
+          "zb1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "z1_21",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[84]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[90]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[90]",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[96]",
+          "zb1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[66]",
+          "grant[68]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_35",
+          "grant[95]",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[104]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_43",
+          "z1_41",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[110]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[110]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_55",
+          "grant[115]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_55",
+          "grant[115]",
+          "zb1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[70]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[70]",
+          "z1_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[2]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[126]",
+          "z1_61",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      }
+    ]
+  },
+  "exhaustive_4to3_summary": {
+    "total": 403,
+    "unsat_proven": 18,
+    "found": 0,
+    "other": 83,
+    "other_details": [
+      {
+        "window": [
+          "anyGrant",
+          "grant[62]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[86]",
+          "grant[87]",
+          "grant[88]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[43]",
+          "grant[44]",
+          "grant[45]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[23]",
+          "grant[24]",
+          "grant[25]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[127]",
+          "wtrue_0",
+          "wtrue_1",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 10,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[106]",
+          "grant[107]",
+          "grant[108]"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[63]",
+          "grant[64]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[62]",
+          "u0_62",
+          "wtrue_0",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[0]",
+          "grant[1]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[127]",
+          "u1_64",
+          "wtrue_0",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 3
+      },
+      {
+        "window": [
+          "anyGrant",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[126]",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 11,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[66]",
+          "grant[67]",
+          "grant[68]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "grant[124]",
+          "grant[125]",
+          "z1_61",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[3]",
+          "grant[4]",
+          "grant[5]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 3
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[0]",
+          "grant[22]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[22]",
+          "grant[23]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[22]",
+          "grant[23]",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[29]",
+          "grant[30]",
+          "grant[31]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[22]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[0]",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[0]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[0]",
+          "grant[42]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[42]",
+          "grant[43]",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[127]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[42]",
+          "grant[43]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[42]",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[42]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[49]",
+          "grant[50]",
+          "grant[51]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[10]",
+          "grant[11]",
+          "grant[9]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[63]",
+          "grant[85]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[85]",
+          "grant[86]",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[85]",
+          "grant[86]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[105]",
+          "grant[106]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[127]",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[92]",
+          "grant[93]",
+          "grant[94]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[112]",
+          "grant[113]",
+          "grant[114]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[105]",
+          "grant[106]",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[105]",
+          "grant[127]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[72]",
+          "grant[73]",
+          "grant[74]"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[105]",
+          "grant[63]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[1]",
+          "grant[62]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[1]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[0]",
+          "grant[62]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[0]",
+          "u1_64",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[127]",
+          "grant[46]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[127]",
+          "grant[63]",
+          "grant[64]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[127]",
+          "u1_64",
+          "wtrue_1",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[127]",
+          "grant[26]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[127]",
+          "grant[6]",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "grant[62]",
+          "u1_64",
+          "wtrue_0",
+          "z1_63"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[26]",
+          "grant[27]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_23",
+          "grant[21]",
+          "grant[22]",
+          "z0_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[26]",
+          "grant[27]",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[26]",
+          "grant[28]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_29",
+          "grant[26]",
+          "grant[28]",
+          "z0_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_3",
+          "grant[0]",
+          "grant[2]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_43",
+          "grant[41]",
+          "grant[42]",
+          "z0_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[46]",
+          "grant[47]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[46]",
+          "grant[47]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[46]",
+          "grant[48]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[46]",
+          "grant[48]",
+          "z0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_49",
+          "grant[52]",
+          "grant[53]",
+          "zb0_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[6]",
+          "grant[7]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[6]",
+          "grant[7]",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[6]",
+          "grant[8]",
+          "wtrue_0"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_23",
+          "grant[84]",
+          "grant[85]",
+          "z1_21"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[89]",
+          "grant[90]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W0_9",
+          "grant[6]",
+          "grant[8]",
+          "z0_6"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[89]",
+          "grant[91]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[89]",
+          "grant[90]",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[89]",
+          "grant[91]",
+          "z1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_29",
+          "grant[95]",
+          "grant[96]",
+          "zb1_26"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_3",
+          "grant[63]",
+          "grant[65]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_43",
+          "grant[104]",
+          "grant[105]",
+          "z1_41"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[109]",
+          "grant[110]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[109]",
+          "grant[110]",
+          "z1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[109]",
+          "grant[111]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_9",
+          "grant[69]",
+          "grant[70]",
+          "wtrue_1"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      },
+      {
+        "window": [
+          "W1_49",
+          "grant[115]",
+          "grant[116]",
+          "zb1_46"
+        ],
+        "status": "TIMEOUT",
+        "n": 12,
+        "p": 4
+      }
+    ]
+  },
+  "best_candidate": null,
+  "abc_verification": null,
+  "total_elapsed_s": 560.82
+}
